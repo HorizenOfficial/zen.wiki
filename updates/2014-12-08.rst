@@ -1,0 +1,61 @@
+2014-12-08 ZECC+7S Engineering Update
+=====================================
+
+Current High-Level Goals
+------------------------
+
+* Create a Roadmap.
+* Create a Desired Feature list.
+
+  - Begin distinguishing between features necessary for Minimum Viable
+    Product, and definite-future, maybe-future, never, etc...
+
+* Prepare for a public announcement.
+* Hire more engineers.
+
+Past Week / Next Week
+---------------------
+
+Hurdles
+~~~~~~~
+
+* I (Nathan) am running into build problems with `zerocashd`, which I described in `zerocash issue #10`_.
+
+.. _`zerocash issue #10`: https://github.com/Electric-Coin-Company/zerocashd/issues/10#
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* Created a `zerocashd Public Announcement milestone`_ to distinguish which tickets are prerequisite.
+* Got the latest/greatest `libzerocash` branch (now ``master``), built `libzerocash` and dependencies, ran automated tests.  (Thanks to Madars, Ian, and Christina!)
+* Started a `proposed glossary`_.  No developer consensus yet.
+* Read over the hackfest notes and read the 2014 Zerocash Oakland paper. (Nathan)
+* Zooko introduced Nathan to our lawyers (Eric Benisek and Marco Santori).
+* Added build instructions for Debian in `libzerocash #11`_ and testing instructions in `libzerocash #12`_.
+
+.. _`zerocashd Public Announcement milestone`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Public%20Announcement
+
+.. _`proposed glossary`: https://github.com/Electric-Coin-Company/zerocashd/blob/nathan-glossary/doc/glossary.md
+
+.. _`libzerocash #11`: https://github.com/Electric-Coin-Company/libzerocash/pull/11
+
+.. _`libzerocash #12`: https://github.com/Electric-Coin-Company/libzerocash/pull/12
+
+Tasks This Week
+~~~~~~~~~~~~~~~
+
+* Build `zerocashd` against `libzerocash`; test interactively.
+* Find/build/run automated tests in `zerocashd`.
+* Deploy a test network.
+
+  - This will be an "experimental / dev" network, not a QA staging network.
+
+* Write a `libzerocash` unit test to expose the colliding sn security issue (and to learn that test framework).
+
+  - It should fail, indicating the security issue exists and should hopfully only pass when the security issue is remediated.
+
+* Learn enough about `zerocashd` automated tests and upstream `bitcoin-core` and automated tests to decide between:
+
+  - Adding thorough test coverage to the existing revision prior to rebasing atop `bitcoin-core`, or:
+  - Rebase atop `bitcoin-core` prior to adding more thorough test coverage, or:
+  - Not rebase atop `bitcoin-core` and use a different maintenance design.
