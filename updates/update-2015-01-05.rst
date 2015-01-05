@@ -1,0 +1,42 @@
+2015-01-05 ZECC+7S Engineering Update
+=====================================
+
+Current High-Level Goals
+------------------------
+
+* Create a Roadmap.
+* Create a Desired Feature list.
+
+  - Begin distinguishing between features necessary for Minimum Viable
+    Product, and definite-future, maybe-future, never, etc...
+
+* Prepare for a public announcement.
+* Hire more engineers.
+
+Past Two Weeks / Next Week
+--------------------------
+
+Friction
+~~~~~~~~
+
+Standard holiday schedule contention, along with:
+
+- Nathan had surgery last week and will be dopey for another week (and is in a new incomplete house).
+- Daira's engaged in other LeastAuthority engineering tasks.
+- Zooko's focused on legal / negotiations.
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* We've decided to combine all eventually-public issues into a single issue tracker for `zerocashd`_.
+* We'd like to combine the `libzerocash`_ source into the `zerocashd`_ repository, unless there are snags we're unaware of or serious objections.  See `zerocashd #33`_.
+
+Tasks This Week
+~~~~~~~~~~~~~~~
+
+* Create a milestone for continuous integration, start sorting tickets into it.
+* Build `zerocashd` against `libzerocash`; test interactively.
+
+.. _`libzerocash`: https://github.com/Electric-Coin-Company/libzerocash/issues/
+.. _`zerocashd`: https://github.com/Electric-Coin-Company/zerocashd/issues/
+.. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
