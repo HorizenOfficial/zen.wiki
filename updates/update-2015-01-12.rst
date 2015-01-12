@@ -1,0 +1,40 @@
+2015-01-12 ZECC+7S Engineering Update
+=====================================
+
+Current High-Level Goals
+------------------------
+
+* Build and setup continuous integration.
+* Create a Roadmap.
+* Prepare for a public announcement.
+* Hire more engineers.
+
+Past Week / Next Week
+--------------------------
+
+Friction
+~~~~~~~~
+
+- Nathan is still dopey, should resolve this week.
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* Combined all eventually-public issues into a single issue tracker for `zerocashd`_.
+* While working to build and link ``zerocashd`` we've opened several tickets:
+
+  - `zerocashd #56`_ is the current linking blocker. We try to build `zerocashd`_ with ``-std=c++11`` and `boost` is distributed as a library compiled without that flag, which breaks linking only for certain constructs.
+  - `zerocashd #57`_ and `zerocashd #58`_ are tickets about making the build system work "out of the box".
+  - `zerocashd #59`_ is an assertion warning in a fully linked executable Daira built. However, it didn't solve the blocking issue in #56 (because she built `boost` with ``-std=c++11`` locally).
+
+Tasks This Week
+~~~~~~~~~~~~~~~
+
+* Build `zerocashd` against `libzerocash`; test interactively.
+* Create a milestone for continuous integration, start sorting tickets into it.
+
+.. _`zerocashd`: https://github.com/Electric-Coin-Company/zerocashd/issues/
+.. _`zerocashd #56`: https://github.com/Electric-Coin-Company/zerocashd/issues/56
+.. _`zerocashd #57`: https://github.com/Electric-Coin-Company/zerocashd/issues/57
+.. _`zerocashd #58`: https://github.com/Electric-Coin-Company/zerocashd/issues/58
+.. _`zerocashd #59`: https://github.com/Electric-Coin-Company/zerocashd/issues/59
