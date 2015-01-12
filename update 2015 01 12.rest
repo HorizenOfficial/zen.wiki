@@ -23,9 +23,9 @@ Accomplishments
 * Combined all eventually-public issues into a single issue tracker for `zerocashd`_.
 * While working to build and link ``zerocashd`` we've opened several tickets:
 
-  - `zerocashd #56`_ is the current linking blocker. We try to build `zerocashd`_ with ``-std=c++11`` and `boost` is distributed as a library compiled without that flag, which breaks linking only for certain constructs.
+  - `zerocashd #56`_ is the current linking blocker. We try to build `zerocashd`_ with ``-std=c++11`` and `boost` is distributed as a library compiled without that flag, which breaks linking only for certain constructs and certain versions of boost.
   - `zerocashd #57`_ and `zerocashd #58`_ are tickets about making the build system work "out of the box".
-  - `zerocashd #59`_ is an assertion warning in a fully linked executable Daira built. However, it didn't solve the blocking issue in #56 (because she built `boost` with ``-std=c++11`` locally).
+  - `zerocashd #59`_ is an assertion warning in a fully linked executable Daira built (against boost 1.57.0).
 
 Tasks This Week
 ~~~~~~~~~~~~~~~
