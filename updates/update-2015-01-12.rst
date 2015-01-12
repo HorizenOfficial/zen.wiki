@@ -30,6 +30,7 @@ Accomplishments
 Tasks This Week
 ~~~~~~~~~~~~~~~
 
+* Set up another < 7S engineering brainstorm meeting.
 * Build `zerocashd` against `libzerocash`; test interactively.
 * Create a milestone for continuous integration, start sorting tickets into it.
 
