@@ -1,0 +1,37 @@
+2015-01-19 ZECC+7S Engineering Update
+=====================================
+
+Current High-Level Goals
+------------------------
+
+* Build and setup continuous integration.
+* Create a Roadmap.
+* Prepare for a public announcement.
+* Hire more engineers.
+
+Past Week / Next Week
+---------------------
+
+Friction
+~~~~~~~~
+
+- Nathan's follow up procedure went well last week, and now he's back in business.
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* Both Daira and Nathan can build a binary that hits the same assertion error, thus closing `zerocashd #56`_.  The error is tracked in `zerocashd #59`_.  Automating the build/linking process is tracked in `zerocashd #57`_.
+* Nathan has `a branch`_ which incorporates `libzerocash`_ source into `zerocashd`_ as per `zerocashd #33`_.  It's close but not quite there, and it's quite a house of cards.
+
+Tasks This Week
+~~~~~~~~~~~~~~~
+
+* There's a < 7S meeting for those interested in C++11 and/or build issues.
+* Create a milestone for continuous integration, start sorting tickets into it.
+
+.. _`zerocashd`: https://github.com/Electric-Coin-Company/zerocashd/issues/
+.. _`zerocashd #56`: https://github.com/Electric-Coin-Company/zerocashd/issues/56
+.. _`zerocashd #57`: https://github.com/Electric-Coin-Company/zerocashd/issues/57
+.. _`zerocashd #58`: https://github.com/Electric-Coin-Company/zerocashd/issues/58
+.. _`zerocashd #59`: https://github.com/Electric-Coin-Company/zerocashd/issues/59
+.. _`a branch`: https://github.com/Electric-Coin-Company/zerocashd/tree/33.incorporate-libzerocash.wip.2
