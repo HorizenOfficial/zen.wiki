@@ -32,6 +32,7 @@ Tasks This Week
 .. _`zerocashd`: https://github.com/Electric-Coin-Company/zerocashd/issues/
 .. _`zerocashd #56`: https://github.com/Electric-Coin-Company/zerocashd/issues/56
 .. _`zerocashd #57`: https://github.com/Electric-Coin-Company/zerocashd/issues/57
-.. _`zerocashd #58`: https://github.com/Electric-Coin-Company/zerocashd/issues/58
 .. _`zerocashd #59`: https://github.com/Electric-Coin-Company/zerocashd/issues/59
 .. _`a branch`: https://github.com/Electric-Coin-Company/zerocashd/tree/33.incorporate-libzerocash.wip.2
+.. _`libzerocash`: https://github.com/Electric-Coin-Company/libzerocash/issues/
+.. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
