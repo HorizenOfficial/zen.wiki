@@ -22,6 +22,7 @@ Accomplishments
 
 * Both Daira and Nathan can build a binary that hits the same assertion error, thus closing `zerocashd #56`_.  The error is tracked in `zerocashd #59`_.  Automating the build/linking process is tracked in `zerocashd #57`_.
 * Nathan has `a branch`_ which incorporates `libzerocash`_ source into `zerocashd`_ as per `zerocashd #33`_.  It's close but not quite there, and it's quite a house of cards.
+* Daira proposed to use ``#ifdef`` blocks in order to more clearly see what code has been changed for Zerocash, and prepared a branch that does that: `zerocashd #24`_
 
 Tasks This Week
 ~~~~~~~~~~~~~~~
@@ -30,6 +31,7 @@ Tasks This Week
 * Create a milestone for continuous integration, start sorting tickets into it.
 
 .. _`zerocashd`: https://github.com/Electric-Coin-Company/zerocashd/issues/
+.. _`zerocashd #24`: https://github.com/Electric-Coin-Company/zerocashd/issues/24
 .. _`zerocashd #56`: https://github.com/Electric-Coin-Company/zerocashd/issues/56
 .. _`zerocashd #57`: https://github.com/Electric-Coin-Company/zerocashd/issues/57
 .. _`zerocashd #59`: https://github.com/Electric-Coin-Company/zerocashd/issues/59
