@@ -33,7 +33,7 @@ Tasks This Week
 
 * Table compilation without ``-std=c++11`` for now. If it becomes a pain later, we will deal with it then.
 * Incorporate the "build out of a box" feature atop the new rebased `zerocashd branch`_.
-* Improve the "mint and pour" integration test, eg:
+* Improve the "mint and pour" integration test, e.g.:
 
   - Ensure both Nathan and Daira can build and run the test by hand.
   - Work in a timebox to see if we can automatically parse out the coin commitment hashes for use as pour inputs.
