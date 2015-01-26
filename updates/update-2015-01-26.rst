@@ -20,9 +20,9 @@ Friction
 Accomplishments
 ~~~~~~~~~~~~~~~
 
-* Nathan, Daira, and Ian stepped through the setup of a testnet and executing a pour transaction.
+* Nathan, Daira, and Ian stepped through the setup of a testnet and executing a pour transaction.  (Generated some bug tickets such as `zerocashd #70`_.)
 * Daira rebased onto Bitcoin 0.9.4, then has a branch which minimizes the delta in ``zerocashd``.  This is what we used for the testnet demo.
-* Some more effort on removing ``-std=c++11``.  (At this point Nathan's convinced this is busy work for now, even if it causes pain in the future.)  Tasks included:
+* Nathan spent more effort on removing ``-std=c++11``.  (At this point Nathan's convinced this is busy work for now, even if it causes pain in the future.)  Tasks included:
 
   - Nathan spent some time exploring what it would take to remove ``-std=c++11`` from ``zerocashd`` build by modifying ``libzerocash`` and ``libsnark`` headers to fix compilation errors.  (These kind of changes to these code bases should be highly scrutinized.)
   - Nathan started to examine diffs between the old ``libzerocash`` Ian was using and the modern version and the modern ``libsnark``.
