@@ -21,13 +21,22 @@ Accomplishments
 ~~~~~~~~~~~~~~~
 
 * Nathan, Daira, and Ian stepped through the setup of a testnet and executing a pour transaction.
+* Daira rebased onto Bitcoin 0.9.4, then has a branch which minimizes the delta in ``zerocashd``.  This is what we used for the testnet demo.
+* Some more effort on removing ``-std=c++11``.  (At this point Nathan's convinced this is busy work for now, even if it causes pain in the future.)  Tasks included:
+
+  - Nathan spent some time exploring what it would take to remove ``-std=c++11`` from ``zerocashd`` build by modifying ``libzerocash`` and ``libsnark`` headers to fix compilation errors.  (These kind of changes to these code bases should be highly scrutinized.)
+  - Nathan started to examine diffs between the old ``libzerocash`` Ian was using and the modern version and the modern ``libsnark``.
+  - Nathan examined some of the local changes Ian used in Makefiles to get compilation working.
 
 Tasks This Week
 ~~~~~~~~~~~~~~~
 
 * Table compilation without ``-std=c++11`` for now. If it becomes a pain later, we will deal with it then.
 * Incorporate the "build out of a box" feature atop the new rebased `zerocashd branch`_.
-* Improve the "mint and pour" integration test.
+* Improve the "mint and pour" integration test, eg:
+
+  - Ensure both Nathan and Daira can build and run the test by hand.
+  - Work in a timebox to see if we can automatically parse out the coin commitment hashes for use as pour inputs.
 
 .. _`zerocashd`: https://github.com/Electric-Coin-Company/zerocashd/issues/
 .. _`zerocashd #56`: https://github.com/Electric-Coin-Company/zerocashd/issues/56
