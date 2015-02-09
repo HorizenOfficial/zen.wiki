@@ -21,12 +21,20 @@ Friction
 Accomplishments
 ~~~~~~~~~~~~~~~
 
+* Daira and Nathan independently worked around `zerocashd #79`_ (Ian's hypothesis was correct) so we can now repeatably Mint and Pour on a test network.
+* The `automated system test branch`_ (see `zerocashd #75`_) now automates the entire process of launching a testnet, mining, Minting, and Pouring. There's still an hour or so of cleanup before it's ready for a PR.
+* We've rebased the zerocash changes atop upstream's ``v0.9.4``. We're now ready to start adding test code on top of that.
+
 Tasks This Week
 ~~~~~~~~~~~~~~~
 
-* Investigate `zerocashd #79`_ enough to determine if it's user-error or a bug; may need help from Ian or Madars or someone else?
-* Complete the `automated system test branch`_.
-* Spend a couple of hours looking into Travis-CI to see if we can hook in the `automated system test branch`_.
+* Finish and land the `automated system test branch`_.
+* Timebox on Travis CI to see if we can have it run the automated system test.
+* Code review of the rebase.
+* Review all open tickets and milestones.
+* Write a high-level roadmap.
+* Help Zooko with the technical side of the pitch.
 
 .. _`automated system test branch`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
 .. _`zerocashd #79`: https://github.com/Electric-Coin-Company/zerocashd/issues/79
+.. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
