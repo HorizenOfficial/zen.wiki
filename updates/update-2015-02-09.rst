@@ -35,6 +35,6 @@ Tasks This Week
 * Write a high-level roadmap.
 * Help Zooko with the technical side of the pitch.
 
-.. _`automated system test branch`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
+.. _`automated system test branch`: https://github.com/Electric-Coin-Company/zerocashd/commits/75.automated-system-test.wip
 .. _`zerocashd #79`: https://github.com/Electric-Coin-Company/zerocashd/issues/79
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
