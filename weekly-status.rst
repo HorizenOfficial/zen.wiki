@@ -4,7 +4,7 @@
 
 **Date:** 2015-02-23
 
-For previous status updates, see the [[weekly-status-archives]].
+For previous status updates, see the [[weekly status archives]].
 
 .. There are three top-level sections, business, engineering, and science.
 .. They have the same substructure: high-level goals, accomplishments,
