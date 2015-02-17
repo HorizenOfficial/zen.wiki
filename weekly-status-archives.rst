@@ -2,6 +2,8 @@
  ZECC+7S Weekly Status Archives
 ================================
 
+These are chronological weekly archives.  For the current status update, see the [[weekly-status]].
+
 
 2014-12-08 ZECC+7S Engineering Update
 =====================================
