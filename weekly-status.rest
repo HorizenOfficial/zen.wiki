@@ -6,8 +6,8 @@
 
 For previous status updates, see the [[weekly status archives]].
 
-To understand the purpose and editorial conventions, read [[about the
-weekly status]].
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
 
 
 Business
