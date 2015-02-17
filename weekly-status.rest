@@ -54,6 +54,7 @@ Accomplishments
 Tasks
 -----
 
+* Schedule a *regular* "applied science meeting". It's about concrete protocol and code, but not deep in the weeds of build issues, bugs, refactors, packaging, etc...  It doesn't have an update section, so there's more time for focus.  The agenda should be set a day or more ahead of time.
 * Finish ``0.10.0`` rebase.
 * Finish and land the `automated system test branch`_, then rebase atop the ``0.10.0`` ZC branch.
 * Timebox on Travis CI to see if we can have it run the automated system test.
