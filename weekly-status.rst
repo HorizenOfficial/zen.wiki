@@ -6,9 +6,8 @@
 
 For previous status updates, see the [[weekly status archives]].
 
-.. There are three top-level sections, business, engineering, and science.
-.. They have the same substructure: high-level goals, accomplishments,
-.. tasks, and friction.  They may be authored/presented by different people.
+To understand the purpose and editorial conventions, read [[about the
+weekly status]].
 
 
 Business
@@ -17,31 +16,23 @@ Business
 High-Level Goals
 ----------------
 
-.. Try to keep <= 3 goals for OTAAT-ness.
-
-.. Whenever a new high-level goal appears or an old one is removed,
-.. call out the diff in the meeting.
-
 * Finalize operating agreement.
 * Solicit angel investment funding.
 
 Accomplishments
 ---------------
 
-.. ideally these were tasks from last week; explicitly calling out when
-.. they were not anticipated tasks is a useful practice.
+…
 
 Tasks
 -----
 
-.. anticipated tasks for the next week to make progress on the High-Level
-.. Goals.
+…
 
 Friction
 --------
 
-.. mention any issues that impede business progress.
-
+…
 
 Engineering
 ===========
@@ -57,6 +48,8 @@ High-Level Goals
 
 Accomplishments
 ---------------
+
+…
 
 Tasks
 -----
@@ -87,14 +80,20 @@ High-Level Goals
 Accomplishments
 ---------------
 
+…
+
 Tasks
 -----
+
+…
 
 Friction
 --------
 
+…
 
-.. link targets below:
+
+.. some link targets below:
 
 .. _`automated system test branch`: https://github.com/Electric-Coin-Company/zerocashd/commits/75.automated-system-test.wip
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
