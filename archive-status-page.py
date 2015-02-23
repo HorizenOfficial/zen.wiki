@@ -93,8 +93,8 @@ def update_datestamp(source):
                 'first three lines of input:\n{}'.format(source.splitlines()[:3])
                 ]))
 
-    title = ' ZECC+7S Weekly Status for {} '.format(compute_next_monday_string())
-    banner = '=' * len(title)
+    title = ' ZECC+7S Weekly Status for {}'.format(compute_next_monday_string())
+    banner = '=' * (len(title) + 1)
 
     return '\n'.join([banner, title, banner, source[m.end():]])
 
