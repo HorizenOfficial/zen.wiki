@@ -1,0 +1,44 @@
+About this document: This is a brainstorm of use cases from a meeting. The contents should be considered to be eventually public. We also intend to migrate the contents to the zerocashd wiki after the brainstorm settles. This document is related to https://github.com/Electric-Coin-Company/zerocashd/issues/72 “Create a use case document.”
+
+Update for 2015-02-23: Nathan switched this to “comment only mode”; please add comments if you have thoughts; sometime soon I’m going to move this into a wiki page.
+
+Backup and Recovery - User prints secret state, buries it, continues to transact, loses wallet to comet strike, re-imports secret state, has access to all past/future transactions. 
+
+Depends on https://github.com/Electric-Coin-Company/zerocashd/issues/32 (change Mint operations to include a "coin encrypted to self" field)
+
+
+--- Given a secret key, plus a copy of the blockchain (at least since the key was created), recreate your local wallet state, and the result will be identical to the state that you would have if you had not lost your wallet and recovered.
+
+--- A weaker guarantee is that the resulting state is identical to the state you had before you lost your wallet.
+
+-- Danger to avoid: in standard Bitcoin wallet (with pool of random addresses), if you backup your private state, then make payments after this, the wallet may generate new random change addresses, so if a user restores from the backup, they’ll lose access to all change since the backup. E.g. Stone Man’s ⓑ8999 loss due to backup, then test-payment, then restore of a wallet: https://bitcointalk.org/index.php?topic=83794.msg923921#msg923921
+
+ Efficient recovery - User does recovery process and it works quickly.
+Sublinear blockchain scan - User does recovery process and it doesn’t need to read the entire history of the blockchain, only some subset of that history
+Crash-only - The 
+
+Forward security (confidentiality of transaction history) - I use zerocash for a time, sending and receiving transactions, then my secrets are compromised by an attacker, but they are unable to learn about my transactions prior to their compromise. (Unfortunately, they are still able to spend all of the money that I currently control.)
+
+This is mutually exclusive with the subset of the Backup and Recovery use case in which the I regain my own transaction records.
+Security caveat: base transaction linkability https://github.com/Electric-Coin-Company/zerocashd/issues/108
+
+Forward security (spending authority) - I use zerocash for a time, sending and receiving 
+
+Brainwallet - User chooses a memorable password (or some other thing that is retained in their brain) to be the key giving access to their state, instead of using a computer-generated, high-entropy, unmemorable string. There may be some issues involving off-line brute force attacks against brain wallets.
+
+This depends on the Backup and Recovery feature (does it necessarily?).
+
+Security risk for determinism: repeating state when a wallet’s local state is reset (or a new wallet is installed). Edge case: What if a wallet has sent a few messages based on deterministic secrets, but evidence of those messages never made it into the canonical blockchain?
+
+Third Party Wallet - User uses the mainline zerocashd (written by us) but a wallet implemented by some other party. Nathan points out that some design decisions trade off between protocol complexity and wallet complexity, and tuning that toward wallet simplicity makes it easier for third party makers of wallets.
+
+Billboard Use Case - User posts public address to a billboard, receives many payments (even while offline) and no one can link transactions or their amounts to that address (without the user’s explicit disclosure). (Note: the same public address in different contexts can be linked; ie: a user publishes the same address to a billboard advertising their service as a therapist, and also to a law enforcement bulletin as an undercover informant.) 
+
+SPV Client - SPV clients rely on full nodes to verify all transactions, but they still verify PoW consensus locally. Ideally this requires much lower bandwidth.--
+    
+
+Safety against Double-pay and Faerie Gold Attacks in the case of recovery - If I lose my wallet and recover from backup (per Backup and Recovery use case above), and after I’ve recovered someone offers to pay me a payment, how do I know that it isn’t Faerie Gold, and for that matter, how do I know that I didn’t already accept that payment before the recovery?
+
+High Throughput Pours - A popular service needs to emit many pours per time.
+
+Drop-in bitcoind replacement - A service has an existing (large) deployment of many bitcoind instances, and they want to switch to- or add- zerocashd support. The use the same deployment process and operational infrastructure to fetch, build, deploy, operate, and monitor zerocashd, and it behaves almost identically to bitcoind. Operational resource usage is one caveat (different blockchain size, bandwidth, timing, etc…). Another caveat is this new “drop in” deployment doesn’t take advantage of ZC privacy features without customization.
