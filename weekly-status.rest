@@ -16,7 +16,7 @@ Business
 High-Level Goals
 ----------------
 
-
+* Finalize Unit Exchange Agreements.
 * Solicit angel investment funding.
 * Hire engineers and a web designer/writer/editor/artist.
 * Make a professional-looking web page describing ZECC.
