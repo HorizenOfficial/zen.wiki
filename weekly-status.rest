@@ -1,8 +1,6 @@
-=======================
- ZECC+7S Weekly Status
-=======================
-
-**Date:** 2015-02-23Z
+======================================
+ ZECC+7S Weekly Status for 2015-02-23
+======================================
 
 For previous status updates, see the [[weekly status archives]].
 
