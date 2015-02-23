@@ -72,7 +72,7 @@ Tasks
 -----
 
 * *Old* Schedule a *regular* "applied science meeting". It's about concrete protocol and code, but not deep in the weeds of build issues, bugs, refactors, packaging, etc...  It doesn't have an update section, so there's more time for focus.  The agenda should be set a day or more ahead of time.
-* *Old* Finish ``0.10.0`` rebase (cherry-pick).
+* *Done* Finish ``0.10.0`` rebase (cherry-pick).
 * *Old* Finish and land the `automated system test branch`_, then rebase atop the ``0.10.0`` ZC branch.
 * *Old* Timebox on Travis CI to see if we can have it run the automated system test.
 * *Old* Write a high-level roadmap.
