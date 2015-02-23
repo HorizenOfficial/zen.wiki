@@ -54,6 +54,7 @@ Accomplishments
 
 * Reorganized this weekly status format to have a date-invariant URL and to include business and science sections. In the future let's have a comprehensive status here.
 * Had an engineering meeting focused on wallet-vs-protocol state, spent much of the time brainstorming use cases (see `Zerocash Use Case Brainstorm`_).
+* Created a [[use cases]] wiki page based on the brainstorm.  This almost closes `zerocashd #72`_.
 * Began to consolidate all ``feature`` and ``enhancement`` tickets into a single `potential feature label`_; this will be coupled with our use cases and serve as a roadmap basis.
 * Brainstormed about `Brad Templeton's Mining Death Spiral`_, and considering pros/cons of one-way peg.
 * Continued the rebase (actually cherry-pick) of zerocash changes atop ``v0.10.0rc4``. This has taken maybe 8 hours thus far. We believe it will always be quicker in the future.
@@ -110,3 +111,4 @@ Friction
 
 .. _`automated system test branch`: https://github.com/Electric-Coin-Company/zerocashd/commits/75.automated-system-test.wip
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
+.. _`zerocashd #72`: https://github.com/Electric-Coin-Company/zerocashd/issues/72
