@@ -58,12 +58,15 @@ Accomplishments
 * Began to consolidate all ``feature`` and ``enhancement`` tickets into a single `potential feature label`_; this will be coupled with our use cases and serve as a roadmap basis.
 * Brainstormed about `Brad Templeton's Mining Death Spiral`_, and considering pros/cons of one-way peg.
 * Continued the rebase (actually cherry-pick) of zerocash changes atop ``v0.10.0rc4``. This has taken maybe 8 hours thus far. We believe it will always be quicker in the future.
+* Stop-press: the rebase onto ``v0.10.0`` (final) is `now complete`_.
 
 .. _`Zerocash Use Case Brainstorm`: https://docs.google.com/a/leastauthority.com/document/d/1qjhDQ5rP4a2cwhJ8bEdZbRRxsRKMV-PRE4hiK8F97cA/edit#
 
 .. _`potential feature label`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=is%3Aopen+is%3Aissue+label%3A%22potential+feature%22
 
 .. _`Brad Templeton's Mining Death Spiral`: http://ideas.4brad.com/would-bitcoin-fall-cliff-if-it-dropped-100
+
+.. _`now complete`: https://github.com/Electric-Coin-Company/zerocashd/commits/rebase-0.10.0-1
 
 Tasks
 -----
