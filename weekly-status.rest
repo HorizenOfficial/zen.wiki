@@ -2,7 +2,7 @@
  ZECC+7S Weekly Status
 =======================
 
-**Date:** 2015-02-23
+**Date:** 2015-02-23Z
 
 For previous status updates, see the [[weekly status archives]].
 
@@ -16,12 +16,15 @@ Business
 High-Level Goals
 ----------------
 
-* Finalize operating agreement.
+
 * Solicit angel investment funding.
+* Hire engineers and a web designer/writer/editor/artist.
+* Make a professional-looking web page describing ZECC.
 
 Accomplishments
 ---------------
 
+* Finalize Operating Agreement.
 …
 
 Tasks
