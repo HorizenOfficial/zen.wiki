@@ -385,3 +385,119 @@ Tasks This Week
 
 .. _`0.9.4 rebase`: https://github.com/Electric-Coin-Company/zerocashd/tree/get_being_strange-0.9.4-1
 .. _`zerocashd #70`: https://github.com/Electric-Coin-Company/zerocashd/issues/70
+
+
+
+ ZECC+7S Weekly Status for 2015-02-23
+=====================================
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+
+Business
+--------
+
+High-Level Goals
+~~~~~~~~~~~~~~~~
+
+* Finalize Unit Exchange Agreements.
+* Solicit angel investment funding.
+* Hire engineers and a web designer/writer/editor/artist.
+* Make a professional-looking web page describing ZECC.
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* Finalize Operating Agreement.
+…
+
+Tasks
+~~~~~
+
+…
+
+Friction
+~~~~~~~~
+
+…
+
+Engineering
+-----------
+
+High-Level Goals
+~~~~~~~~~~~~~~~~
+
+* Technical roadmap / feature scheduling.
+* Build and setup continuous integration.
+* Hire more engineers.
+
+* **Removed:** Prepare for a public announcement. - Removed to focus on roadmap + pitch for now.
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* Reorganized this weekly status format to have a date-invariant URL and to include business and science sections. In the future let's have a comprehensive status here.
+* Had an engineering meeting focused on wallet-vs-protocol state, spent much of the time brainstorming use cases (see `Zerocash Use Case Brainstorm`_).
+* Created a [[use cases]] wiki page based on the brainstorm.  This almost closes `zerocashd #72`_.
+* Began to consolidate all ``feature`` and ``enhancement`` tickets into a single `potential feature label`_; this will be coupled with our use cases and serve as a roadmap basis.
+* Brainstormed about `Brad Templeton's Mining Death Spiral`_, and considering pros/cons of one-way peg.
+* Continued the rebase (actually cherry-pick) of zerocash changes atop ``v0.10.0rc4``. This has taken maybe 8 hours thus far. We believe it will always be quicker in the future.
+* Stop-press: the rebase onto ``v0.10.0`` (final) is `now complete`_.
+
+.. _`Zerocash Use Case Brainstorm`: https://docs.google.com/a/leastauthority.com/document/d/1qjhDQ5rP4a2cwhJ8bEdZbRRxsRKMV-PRE4hiK8F97cA/edit#
+
+.. _`potential feature label`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=is%3Aopen+is%3Aissue+label%3A%22potential+feature%22
+
+.. _`Brad Templeton's Mining Death Spiral`: http://ideas.4brad.com/would-bitcoin-fall-cliff-if-it-dropped-100
+
+.. _`now complete`: https://github.com/Electric-Coin-Company/zerocashd/commits/rebase-0.10.0-1
+
+Tasks
+~~~~~
+
+* *Old* Schedule a *regular* "applied science meeting". It's about concrete protocol and code, but not deep in the weeds of build issues, bugs, refactors, packaging, etc...  It doesn't have an update section, so there's more time for focus.  The agenda should be set a day or more ahead of time.
+* *Done* Finish ``0.10.0`` rebase (cherry-pick).
+* *Old* Finish and land the `automated system test branch`_, then rebase atop the ``0.10.0`` ZC branch.
+* *Old* Timebox on Travis CI to see if we can have it run the automated system test.
+* *Old* Write a high-level roadmap.
+* *Old* Help Zooko with the technical side of the pitch.
+
+Friction
+~~~~~~~~
+
+- Nathan is part time on Ethereum consulting contract and Daira is part time on S4 operation and OpenITP project.
+- LA finances are tight.
+
+
+Science
+-------
+
+High-Level Goals
+~~~~~~~~~~~~~~~~
+
+* Develop Multiparty Parameter Protocol - publication, review, real-world application design/consulting.
+* Modify security proof to cover the "Fairy Gold Attack", see `zerocashd #98`_
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+…
+
+Tasks
+~~~~~
+
+…
+
+Friction
+~~~~~~~~
+
+…
+
+
+.. some link targets below:
+
+.. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
+.. _`zerocashd #72`: https://github.com/Electric-Coin-Company/zerocashd/issues/72.. _`zerocashd #72`: https://github.com/Electric-Coin-Company/zerocashd/issues/72
