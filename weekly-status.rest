@@ -49,18 +49,27 @@ High-Level Goals
 Accomplishments
 ---------------
 
-…
+* Reorganized this weekly status format to have a date-invariant URL and to include business and science sections. In the future let's have a comprehensive status here.
+* Had an engineering meeting focused on wallet-vs-protocol state, spent much of the time brainstorming use cases (see `Zerocash Use Case Brainstorm`_).
+* Began to consolidate all ``feature`` and ``enhancement`` tickets into a single `potential feature label`_; this will be coupled with our use cases and serve as a roadmap basis.
+* Brainstormed about `Brad Templeton's Mining Death Spiral`_, and considering pros/cons of one-way peg.
+* Continued the rebase (actually cherry-pick) of zerocash changes atop ``v0.10.0rc4``. This has taken maybe 8 hours thus far. We believe it will always be quicker in the future.
+
+.. _`Zerocash Use Case Brainstorm`: https://docs.google.com/a/leastauthority.com/document/d/1qjhDQ5rP4a2cwhJ8bEdZbRRxsRKMV-PRE4hiK8F97cA/edit#
+
+.. _`potential feature label`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=is%3Aopen+is%3Aissue+label%3A%22potential+feature%22
+
+.. _`Brad Templeton's Mining Death Spiral`: http://ideas.4brad.com/would-bitcoin-fall-cliff-if-it-dropped-100
 
 Tasks
 -----
 
-* Schedule a *regular* "applied science meeting". It's about concrete protocol and code, but not deep in the weeds of build issues, bugs, refactors, packaging, etc...  It doesn't have an update section, so there's more time for focus.  The agenda should be set a day or more ahead of time.
-* Finish ``0.10.0`` rebase.
-* Finish and land the `automated system test branch`_, then rebase atop the ``0.10.0`` ZC branch.
-* Timebox on Travis CI to see if we can have it run the automated system test.
-* Consolidate all open "new feature" tickets in order to start committing, post-poning, or tabling feature ideas.
-* Write a high-level roadmap.
-* Help Zooko with the technical side of the pitch.
+* *Old* Schedule a *regular* "applied science meeting". It's about concrete protocol and code, but not deep in the weeds of build issues, bugs, refactors, packaging, etc...  It doesn't have an update section, so there's more time for focus.  The agenda should be set a day or more ahead of time.
+* *Old* Finish ``0.10.0`` rebase (cherry-pick).
+* *Old* Finish and land the `automated system test branch`_, then rebase atop the ``0.10.0`` ZC branch.
+* *Old* Timebox on Travis CI to see if we can have it run the automated system test.
+* *Old* Write a high-level roadmap.
+* *Old* Help Zooko with the technical side of the pitch.
 
 Friction
 --------
