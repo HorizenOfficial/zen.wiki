@@ -19,8 +19,7 @@ Backup and Recovery
 -------------------
 
 User prints secret state, buries it, continues to transact, loses wallet
-to comet strike, re-imports secret state, has access to all past/future
-transactions.
+to comet strike, re-imports secret state, has access to all past transaction history and control of all funds.
 
 Given a secret key, plus a copy of the blockchain (at least since the
 key was created), recreate your local wallet state, and the result will
@@ -46,7 +45,9 @@ Dependencies
 Security Risks
 ~~~~~~~~~~~~~~
 
-**FIXME**
+* Backup and recovery is inconsistent with automatic forward security of the recovered data (transaction history confidentiality and spend authority) for a given address. It is not inconsistent with achieving forward security by manually transferring coins to a new address.
+* `zerocashd #108`_ *Are Mint/Pour TxIns unsigned by base address keys?* - naive implementations may leak transaction linking details.
+* `zerocashd #120`_ *What does an attacker learn if they recover only a target's ``sk_enc``?*
 
 Bonus Features
 ~~~~~~~~~~~~~~
@@ -61,16 +62,25 @@ subset of that history.
 **Forward security for confidentiality of transaction history** - I use
 zerocash for a time, sending and receiving transactions, then my secrets
 are compromised by an attacker, but they are unable to learn about my
-transactions prior to their compromise. (Unfortunately, they are still
-able to spend all of the money that I currently control.)
+transactions prior to their compromise. (This does not refer to whether
+they can spend all of the money that I currently control.)
 
 This is mutually exclusive with the subset of the Backup and
-Recovery use case in which the I regain my own transaction
-records. Security caveat: base transaction linkability
+Recovery use case in which I regain my own transaction
+records. (TODO: separate transaction history of spends vs receives.)
+
+**Forward security for spending authority** - I use zerocash for a
+time, sending and receiving transactions, then my secrets
+are compromised by an attacker, but they are unable to spend any of
+the money I currently control. (This does not refer to whether they
+learn anything about my transaction history.)
+
+This is mutually exclusive with the subset of the Backup and
+Recovery use case in which I regain the ability to spend coins I control.
+
+Security caveat: base transaction linkability
 https://github.com/Electric-Coin-Company/zerocashd/issues/108
 
-**Forward security for spending authority** - I use zerocash for a time,
-sending and receiving **FIXME**
 
 
 Brainwallet
@@ -84,7 +94,7 @@ some issues involving off-line brute force attacks against brain wallets.
 Dependencies
 ~~~~~~~~~~~~
 
-This depends on the Backup and Recovery feature (does it necessarily?).
+The most obvious implementation of this depends on the Backup and Recovery feature.
 
 Security Risks
 ~~~~~~~~~~~~~~
@@ -252,3 +262,5 @@ Bonus Features
 …
 
 .. _`zerocashd #32`: https://github.com/Electric-Coin-Company/zerocashd/issues/32
+
+
