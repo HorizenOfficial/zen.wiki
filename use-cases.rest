@@ -264,3 +264,5 @@ Bonus Features
 .. _`zerocashd #32`: https://github.com/Electric-Coin-Company/zerocashd/issues/32
 
 
+.. _`zerocashd #108`: https://github.com/Electric-Coin-Company/zerocashd/issues/108
+.. _`zerocashd #120`: https://github.com/Electric-Coin-Company/zerocashd/issues/120
