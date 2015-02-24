@@ -50,7 +50,10 @@ High-Level Goals
 Accomplishments
 ---------------
 
-…
+* Had an engineering meeting to refine our [[use cases]] post-brainstorm. We spent the entire hour on backup/recovery use case. Some 7S relevant tickets:
+
+  - `zerocashd #108`_ *Are Mint/Pour TxIns unsigned by base address keys?*
+  - `zerocashd #120`_ *What does an attacker learn if they recover only a target's ``(a_sk, sk_enc)``?*
 
 Tasks
 -----
@@ -97,3 +100,5 @@ Friction
 
 .. _`automated system test branch`: https://github.com/Electric-Coin-Company/zerocashd/commits/75.automated-system-test.wip
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
+.. _`zerocashd #108`: https://github.com/Electric-Coin-Company/zerocashd/issues/108
+.. _`zerocashd #120`: https://github.com/Electric-Coin-Company/zerocashd/issues/120
