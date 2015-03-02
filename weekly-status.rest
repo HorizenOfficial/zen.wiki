@@ -11,29 +11,7 @@ To understand the purpose and editorial conventions, read
 Business
 ========
 
-High-Level Goals
-----------------
-
-* Finalize Unit Exchange Agreements.
-* Solicit angel investment funding.
-* Hire engineers and a web designer/writer/editor/artist.
-* Make a professional-looking web page describing ZECC.
-
-Accomplishments
----------------
-
-* Finalize Operating Agreement.
-…
-
-Tasks
------
-
-…
-
-Friction
---------
-
-…
+https://github.com/Electric-Coin-Company/zecc-private/wiki/weekly-business-status
 
 Engineering
 ===========
