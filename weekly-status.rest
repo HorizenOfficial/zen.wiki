@@ -36,6 +36,7 @@ Accomplishments
 * We've settled on a policy for git branching, rebasing, naming, and release versioning. See [[dev-policy]] page; for posterity: `zerocashd #23`_, `zerocashd #88`_, and `zerocashd #122`_.
 * Scheduled a *regular* "applied science meeting". It's about concrete protocol and code, but not deep in the weeds of build issues, bugs, refactors, packaging, etc...  It doesn't have an update section, so there's more time for focus.  The agenda should be set a day or more ahead of time.
 * Worked towards building the new `zc.v0.10.0`_ rebase branch; this needed some hacking on ``libzerocash`` and generated some new build/dependency/code-design tickets such as `zerocashd #128`_ and `zerocashd #129`_.
+* Opened `zerocashd #125`_ *Implement the premine.*, and cross linked to `zerocashd #94 comment 76020135`_ about the need for time-locked confidential coins.
 
 .. _`zc.v0.10.0`: https://github.com/Electric-Coin-Company/zerocashd/tree/zc.v0.10.0.ticket123.rebase.0
 
@@ -90,3 +91,5 @@ Friction
 .. _`zerocashd #129`: https://github.com/Electric-Coin-Company/zerocashd/issues/129
 .. _`zerocashd #23`: https://github.com/Electric-Coin-Company/zerocashd/issues/23
 .. _`zerocashd #88`: https://github.com/Electric-Coin-Company/zerocashd/issues/88
+.. _`zerocashd #125`: https://github.com/Electric-Coin-Company/zerocashd/issues/125
+.. _`zerocashd #94 comment 76020135`: https://github.com/Electric-Coin-Company/zerocashd/issues/94#issuecomment-76020135
