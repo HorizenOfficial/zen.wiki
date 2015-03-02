@@ -41,8 +41,8 @@ Engineering
 High-Level Goals
 ----------------
 
-* Technical roadmap / feature scheduling.
 * Build and setup continuous integration.
+* Technical roadmap / feature scheduling.
 * Hire more engineers.
 
 * **Removed:** Prepare for a public announcement. - Removed to focus on roadmap + pitch for now.
@@ -55,20 +55,25 @@ Accomplishments
   - `zerocashd #108`_ *Are Mint/Pour TxIns unsigned by base address keys?*
   - `zerocashd #120`_ *What does an attacker learn if they recover only a target's ``(a_sk, sk_enc)``?*
 
+* We've settled on a policy for git branching, rebasing, naming, and release versioning. See [[dev-policy]] page; for posterity: `zerocashd #23`_, `zerocashd #88`_, and `zerocashd #122`_.
+* Scheduled a *regular* "applied science meeting". It's about concrete protocol and code, but not deep in the weeds of build issues, bugs, refactors, packaging, etc...  It doesn't have an update section, so there's more time for focus.  The agenda should be set a day or more ahead of time.
+* Worked towards building the new `zc.v0.10.0`_ rebase branch; this needed some hacking on ``libzerocash`` and generated some new build/dependency/code-design tickets such as `zerocashd #128`_ and `zerocashd #129`_.
+
+.. _`zc.v0.10.0`: https://github.com/Electric-Coin-Company/zerocashd/tree/zc.v0.10.0.ticket123.rebase.0
+
 Tasks
 -----
 
-* *Old* Schedule a *regular* "applied science meeting". It's about concrete protocol and code, but not deep in the weeds of build issues, bugs, refactors, packaging, etc...  It doesn't have an update section, so there's more time for focus.  The agenda should be set a day or more ahead of time.
 * *Old* Finish and land the `automated system test branch`_, then rebase atop the ``0.10.0`` ZC branch.
 * *Old* Timebox on Travis CI to see if we can have it run the automated system test.
-* *Old* Write a high-level roadmap.
 * *Old* Help Zooko with the technical side of the pitch.
+* *Old* Write a high-level roadmap.
 
 Friction
 --------
 
 - Nathan is part time on Ethereum consulting contract and Daira is part time on S4 operation and OpenITP project.
-- LA finances are tight.
+- LA finances are less tight now!  (Former friction is removed.)
 
 
 Science
@@ -102,3 +107,8 @@ Friction
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
 .. _`zerocashd #108`: https://github.com/Electric-Coin-Company/zerocashd/issues/108
 .. _`zerocashd #120`: https://github.com/Electric-Coin-Company/zerocashd/issues/120
+.. _`zerocashd #122`: https://github.com/Electric-Coin-Company/zerocashd/issues/122
+.. _`zerocashd #128`: https://github.com/Electric-Coin-Company/zerocashd/issues/128
+.. _`zerocashd #129`: https://github.com/Electric-Coin-Company/zerocashd/issues/129
+.. _`zerocashd #23`: https://github.com/Electric-Coin-Company/zerocashd/issues/23
+.. _`zerocashd #88`: https://github.com/Electric-Coin-Company/zerocashd/issues/88
