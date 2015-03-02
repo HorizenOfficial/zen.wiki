@@ -11,7 +11,7 @@ To understand the purpose and editorial conventions, read
 Business
 ========
 
-https://github.com/Electric-Coin-Company/zecc-private/wiki/weekly-business-status
+https://github.com/Electric-Coin-Company/zecc-private/blob/master/status.rst
 
 Engineering
 ===========
