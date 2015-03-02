@@ -167,6 +167,26 @@ SPV clients rely on full nodes to verify all transactions, but they
 still verify PoW consensus locally. Ideally this requires much lower
 bandwidth.
 
+Potential mechanisms: client uses commitment tree states for proofs; the age of the tree state used is revealed to the public, so an old tree provides a smaller anonymity set.
+
+Updating a the client’s view of the tree more specifically reveals more information about coins of interest to the SPV Service.
+Discussing potential changes to circuit or revelation of top layers of nodes to allow an out-of-date prover to obscure the age of their knowledge in their proof.
+
+Do we need to change the consensus protocol, or can SPV services use an auxillary protocol? 
+
+Should the SPV features be in initial release?
+
+Currently the Pour proof has one witnessed root for both input coins.
+
+This is all about state for spending; but how do SPV clients discover incoming coins?
+
+links from meeting
+~~~~~~~~~~~~~~
+
+https://github.com/Electric-Coin-Company/design-docs/blob/master/20141119-ZECC-meeting-notes.txt#L178
+https://encrypted.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CB0QFjAA&url=http%3A%2F%2Fwww.cs.tau.ac.il%2F~amnon%2FPapers%2FST.crypto99.pdf&ei=qcLwVKPPC8zearvCgIgP&usg=AFQjCNH3XopIUkS7jyJcoPP7QbZ751GjfQ&sig2=Wcu1bHfU25KF9LFSmk8Inw
+http://www.cs.tau.ac.il/~amnon/Papers/ST.crypto99.pdf
+
 Dependencies
 ~~~~~~~~~~~~
 
@@ -179,6 +199,8 @@ Security Risks
 
 Bonus Features
 ~~~~~~~~~~~~~~
+
+Bonus use case: an SPV client hands over an “intermediate secret” to an SPV service which allows the service to recognize which pours are to the client, but not the coin cleartext.  (eg impl: two layers of encryption?)
 
 …
 
@@ -266,3 +288,4 @@ Bonus Features
 
 .. _`zerocashd #108`: https://github.com/Electric-Coin-Company/zerocashd/issues/108
 .. _`zerocashd #120`: https://github.com/Electric-Coin-Company/zerocashd/issues/120
+
