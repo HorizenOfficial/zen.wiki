@@ -1,6 +1,6 @@
-======================================
- ZECC+7S Weekly Status for 2015-03-02
-======================================
+===================================
+ ZECC Weekly Status for 2015-03-02
+===================================
 
 For previous status updates, see the [[weekly status archives]].
 
