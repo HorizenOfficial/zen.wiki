@@ -81,7 +81,7 @@ def demote_rst_header_depths(source):
 
 def update_datestamp(source):
     rgx = re.compile(
-        r'^={3,}\n ZECC\+7S Weekly Status for \d{4}-\d{2}-\d{2}\n={3,}\n',
+        r'^={3,}\n ZECC Weekly Status for \d{4}-\d{2}-\d{2}\n={3,}\n',
         )
 
     m = rgx.match(source)
@@ -93,7 +93,7 @@ def update_datestamp(source):
                 'first three lines of input:\n{}'.format(source.splitlines()[:3])
                 ]))
 
-    title = ' ZECC+7S Weekly Status for {}'.format(compute_next_monday_string())
+    title = ' ZECC Weekly Status for {}'.format(compute_next_monday_string())
     banner = '=' * (len(title) + 1)
 
     return '\n'.join([banner, title, banner, source[m.end():]])
