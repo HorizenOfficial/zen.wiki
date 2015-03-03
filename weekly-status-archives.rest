@@ -585,8 +585,6 @@ Friction
 
 .. some link targets below:
 
-.. _`automated system test branch`: https://github.com/Electric-Coin-Company/zerocashd/commits/75.automated-system-test.wip
-.. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
 .. _`zerocashd #108`: https://github.com/Electric-Coin-Company/zerocashd/issues/108
 .. _`zerocashd #120`: https://github.com/Electric-Coin-Company/zerocashd/issues/120
 .. _`zerocashd #122`: https://github.com/Electric-Coin-Company/zerocashd/issues/122
