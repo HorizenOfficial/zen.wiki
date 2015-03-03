@@ -295,7 +295,7 @@ Friction
 Accomplishments
 ~~~~~~~~~~~~~~~
 
-* While reproducing the manual Mint and Pour procedure, ran into `zerocashd #79`_: ``assertion failure at `pour`_ppzksnark/hashes/`hash`_io.tcc:25 when processing a (real) Pour transaction``
+* While reproducing the manual Mint and Pour procedure, ran into `zerocashd #79`_: ``assertion failure at pour_ppzksnark/hashes/hash_io.tcc:25 when processing a (real) Pour transaction``
 * Began an `automated system test branch`_ which is close to running the above procedure hands-off.
 
 Tasks This Week
