@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-03-09
+ ZECC Weekly Status for 2015-04-06
 ===================================
 
 For previous status updates, see the [[weekly status archives]].
@@ -26,22 +26,22 @@ High-Level Goals
 Accomplishments
 ---------------
 
-* Had an engineering meeting to refine our [[use cases]] post-brainstorm. We spent the entire hour on backup/recovery use case. Some 7S relevant tickets:
-
-  - `zerocashd #108`_ *Are Mint/Pour TxIns unsigned by base address keys?*
-  - `zerocashd #120`_ *What does an attacker learn if they recover only a target's ``(a_sk, sk_enc)``?*
-
-* We've settled on a policy for git branching, rebasing, naming, and release versioning. See [[dev-policy]] page; for posterity: `zerocashd #23`_, `zerocashd #88`_, and `zerocashd #122`_.
-* Scheduled a *regular* "applied science meeting". It's about concrete protocol and code, but not deep in the weeds of build issues, bugs, refactors, packaging, etc...  It doesn't have an update section, so there's more time for focus.  The agenda should be set a day or more ahead of time.
-* Worked towards building the new `zc.v0.10.0`_ rebase branch; this needed some hacking on ``libzerocash`` and generated some new build/dependency/code-design tickets such as `zerocashd #128`_ and `zerocashd #129`_.
-* Opened `zerocashd #125`_ *Implement the premine.*, and cross linked to `zerocashd #94 comment 76020135`_ about the need for time-locked confidential coins.
-
-.. _`zc.v0.10.0`: https://github.com/Electric-Coin-Company/zerocashd/tree/zc.v0.10.0.ticket123.rebase.0
+* We've built the 0.10.0 rebase, thus closing `zerocashd #123`_; but
+  doing so required temporarily breaking ZC-specific code:
+  `zerocashd #123 comment 85236327`_; and we made a few other compromises.
+* We started on running the upstream automated tests in `zerocashd #151`_,
+  encountering yet more build issues.
+* Nathan worked on a ZECC announcement for the LeastAuthority blog, and
+  started tracking some dependencies (such as LA website operations prep).
 
 Tasks
 -----
 
-* *Old* Finish and land the `automated system test branch`_, then rebase atop the ``0.10.0`` ZC branch.
+* Run the system tests against the currently built `0.10.0` rebase branch; these will fail; ticket and fix each issue. (Note, this implies fixing the compromises in `zerocashd #123`_.)
+* Set up a test net.
+* Fix the build system so that it's easy and repeatable for new-comers to build.
+
+
 * *Old* Timebox on Travis CI to see if we can have it run the automated system test.
 * *Old* Help Zooko with the technical side of the pitch.
 * *Old* Write a high-level roadmap.
@@ -49,9 +49,7 @@ Tasks
 Friction
 --------
 
-- Nathan is part time on Ethereum consulting contract and Daira is part time on S4 operation and OpenITP project.
-- LA finances are less tight now!  (Former friction is removed.)
-
+- The pitching isn't complete; financial pressure.
 
 Science
 =======
@@ -80,14 +78,7 @@ Friction
 
 .. some link targets below:
 
-.. _`automated system test branch`: https://github.com/Electric-Coin-Company/zerocashd/commits/75.automated-system-test.wip
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
-.. _`zerocashd #108`: https://github.com/Electric-Coin-Company/zerocashd/issues/108
-.. _`zerocashd #120`: https://github.com/Electric-Coin-Company/zerocashd/issues/120
-.. _`zerocashd #122`: https://github.com/Electric-Coin-Company/zerocashd/issues/122
-.. _`zerocashd #128`: https://github.com/Electric-Coin-Company/zerocashd/issues/128
-.. _`zerocashd #129`: https://github.com/Electric-Coin-Company/zerocashd/issues/129
-.. _`zerocashd #23`: https://github.com/Electric-Coin-Company/zerocashd/issues/23
-.. _`zerocashd #88`: https://github.com/Electric-Coin-Company/zerocashd/issues/88
-.. _`zerocashd #125`: https://github.com/Electric-Coin-Company/zerocashd/issues/125
-.. _`zerocashd #94 comment 76020135`: https://github.com/Electric-Coin-Company/zerocashd/issues/94#issuecomment-76020135
+.. _`zerocashd #123`: https://github.com/Electric-Coin-Company/zerocashd/issues/123
+.. _`zerocashd #123 comment 85236327`: https://github.com/Electric-Coin-Company/zerocashd/issues/123#issuecomment-85236327
+.. _`zerocashd #151`: https://github.com/Electric-Coin-Company/zerocashd/issues/151
