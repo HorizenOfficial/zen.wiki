@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-04-20
+ ZECC Weekly Status for 2015-04-27
 ===================================
 
 For previous status updates, see the [[weekly status archives]].
