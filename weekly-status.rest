@@ -102,3 +102,4 @@ Friction
 .. _`zerocashd #158`: https://github.com/Electric-Coin-Company/zerocashd/issues/158
 .. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
+.. _`libsnark`: https://github.com/scipr-lab/libsnark/issues/
