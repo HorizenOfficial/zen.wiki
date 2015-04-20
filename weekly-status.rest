@@ -25,7 +25,6 @@ High-Level Goals
 
 Accomplishments
 ---------------
-https://github.com/Electric-Coin-Company/zerocashd/issues/50
 
 * Closed `zerocashd #50`_ - Continuous integration builds for `libzerocash`_
 
@@ -34,17 +33,33 @@ https://github.com/Electric-Coin-Company/zerocashd/issues/50
   are improvements we should make to `libzerocash`_ such as how Bitcoin
   serialization is implemented (which creates a circular dependency).
 
+* Repaired the integrity checking breakage introduced from the rebase. `zerocashd #155`_
+
+  Note: "Repaired" means we're calling the correct API and it compiles; however, we still need to test for correctness and audit for security concerns.  Rebasing the system test will be the next step here: `zerocashd #75`_
+
+* Made progress on combining `libzerocash`_ into `zerocashd`_ in the new rebase. `zerocashd #33`_
+
+  There are two strategies: one dumps `libzerocash`_ wholesale, build
+  system and all, into the `zerocashd`_ repository, then the latter's
+  build system delegates to the former. This is messy in a few ways,
+  but works mostly.
+
+  The other approach we're currently examining is to integrate the
+  source code, the licensing, and the docs in a "cleaner" layout within
+  `zerocashd`_ and then to augment the `zerocashd`_ / upstream build
+  system to build libzerocash.  This is cleaner/more elegant/less
+  surprising to users and it also allows us to treat all dependencies
+  consistently (eg: `libsnark`_ is checked by autoconf), but it's more
+  work.  If we don't have this cleaner approach working after one more
+  day of effort, we'll revert to the quick'n'dirty approach.
+
 Tasks
 -----
 
-* Run the system tests against the currently built `0.10.0` rebase branch; these will fail; ticket and fix each issue. (Note, this implies fixing the compromises in `zerocashd #123`_.)
-* Set up a test net.
-* Fix the build system so that it's easy and repeatable for new-comers to build.
-
-
-* *Old* Timebox on Travis CI to see if we can have it run the automated system test.
-* *Old* Help Zooko with the technical side of the pitch.
-* *Old* Write a high-level roadmap.
+* Finish combining source code and complete a unified build. `zerocashd #33`_
+* Setup Travis-CI for continuous build of the result. `zerocashd #154`_
+* Run the system tests against the currently built `0.10.0` rebase branch. `zerocashd #75`_
+* Set up a test net. `zerocashd #158`_.
 
 Friction
 --------
@@ -79,6 +94,11 @@ Friction
 .. some link targets below:
 
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
-.. _`zerocashd #123`: https://github.com/Electric-Coin-Company/zerocashd/issues/123
 .. _`libzerocash`: https://github.com/Electric-Coin-Company/libzerocash/issues/
 .. _`zerocashd #50`: https://github.com/Electric-Coin-Company/zerocashd/issues/50
+.. _`zerocashd`: https://github.com/Electric-Coin-Company/zerocashd/issues/
+.. _`zerocashd #154`: https://github.com/Electric-Coin-Company/zerocashd/issues/154
+.. _`zerocashd #155`: https://github.com/Electric-Coin-Company/zerocashd/issues/155
+.. _`zerocashd #158`: https://github.com/Electric-Coin-Company/zerocashd/issues/158
+.. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
+.. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75

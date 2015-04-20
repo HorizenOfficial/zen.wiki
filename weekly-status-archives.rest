@@ -842,4 +842,4 @@ Friction
 
 .. some link targets below:
 
-.. _`zerocashd #151`: https://github.com/Electric-Coin-Company/zerocashd/issues/151.. _`zerocashd #50`: https://github.com/Electric-Coin-Company/zerocashd/issues/50
+.. _`zerocashd #50`: https://github.com/Electric-Coin-Company/zerocashd/issues/50
