@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-04-13
+ ZECC Weekly Status for 2015-04-20
 ===================================
 
 For previous status updates, see the [[weekly status archives]].
@@ -25,14 +25,14 @@ High-Level Goals
 
 Accomplishments
 ---------------
+https://github.com/Electric-Coin-Company/zerocashd/issues/50
 
-* We've built the 0.10.0 rebase, thus closing `zerocashd #123`_; but
-  doing so required temporarily breaking ZC-specific code:
-  `zerocashd #123 comment 85236327`_; and we made a few other compromises.
-* We started on running the upstream automated tests in `zerocashd #151`_,
-  encountering yet more build issues.
-* Nathan worked on a ZECC announcement for the LeastAuthority blog, and
-  started tracking some dependencies (such as LA website operations prep).
+* Closed `zerocashd #50`_ - Continuous integration builds for `libzerocash`_
+
+  Doing so codified dependencies and exposed some messiness, part of which
+  is due to the build environment (old Ubuntu 12.04), but some of which
+  are improvements we should make to `libzerocash`_ such as how Bitcoin
+  serialization is implemented (which creates a circular dependency).
 
 Tasks
 -----
@@ -80,5 +80,5 @@ Friction
 
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
 .. _`zerocashd #123`: https://github.com/Electric-Coin-Company/zerocashd/issues/123
-.. _`zerocashd #123 comment 85236327`: https://github.com/Electric-Coin-Company/zerocashd/issues/123#issuecomment-85236327
-.. _`zerocashd #151`: https://github.com/Electric-Coin-Company/zerocashd/issues/151
+.. _`libzerocash`: https://github.com/Electric-Coin-Company/libzerocash/issues/
+.. _`zerocashd #50`: https://github.com/Electric-Coin-Company/zerocashd/issues/50
