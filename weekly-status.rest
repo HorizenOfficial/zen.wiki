@@ -26,40 +26,29 @@ High-Level Goals
 Accomplishments
 ---------------
 
-* Closed `zerocashd #50`_ - Continuous integration builds for `libzerocash`_
+* Repaired the remaining breakage introduced from the rebase. `zerocashd #155`_, `zerocashd #159`_, and `zerocashd #160`_. This all still needs thorough test coverage, but it builds and the code looks right.
+* Made further progress on combining `libzerocash`_ into `zerocashd`_ in the new rebase. `zerocashd #33`_
 
-  Doing so codified dependencies and exposed some messiness, part of which
-  is due to the build environment (old Ubuntu 12.04), but some of which
-  are improvements we should make to `libzerocash`_ such as how Bitcoin
-  serialization is implemented (which creates a circular dependency).
+  This now builds ``bitcoind``. There are still compilation errors on
+  some of the other binaries we're ironing out.
 
-* Repaired the integrity checking breakage introduced from the rebase. `zerocashd #155`_
+  Now the user experience is:
 
-  Note: "Repaired" means we're calling the correct API and it compiles; however, we still need to test for correctness and audit for security concerns.  Rebasing the system test will be the next step here: `zerocashd #75`_
+  #. Acquire the source.
+  #. Run ``./configure``
 
-* Made progress on combining `libzerocash`_ into `zerocashd`_ in the new rebase. `zerocashd #33`_
+     - configure complains about missing dependencies (even ``libzerocash`` specific ones)
+     - for libsnark it suggests running ``get-libsnark``
 
-  There are two strategies: one dumps `libzerocash`_ wholesale, build
-  system and all, into the `zerocashd`_ repository, then the latter's
-  build system delegates to the former. This is messy in a few ways,
-  but works mostly.
-
-  The other approach we're currently examining is to integrate the
-  source code, the licensing, and the docs in a "cleaner" layout within
-  `zerocashd`_ and then to augment the `zerocashd`_ / upstream build
-  system to build libzerocash.  This is cleaner/more elegant/less
-  surprising to users and it also allows us to treat all dependencies
-  consistently (eg: `libsnark`_ is checked by autoconf), but it's more
-  work.  If we don't have this cleaner approach working after one more
-  day of effort, we'll revert to the quick'n'dirty approach.
+  #. Run ``make``
 
 Tasks
 -----
 
-* Finish combining source code and complete a unified build. `zerocashd #33`_
-* Setup Travis-CI for continuous build of the result. `zerocashd #154`_
-* Run the system tests against the currently built `0.10.0` rebase branch. `zerocashd #75`_
-* Set up a test net. `zerocashd #158`_.
+* **1 week old** Finish unified build of all binaries. `zerocashd #33`_
+* **1 week old** Setup Travis-CI for continuous build of the result. `zerocashd #154`_
+* **1 week old** Run the system tests against the currently built `0.10.0` rebase branch. `zerocashd #75`_
+* **1 week old** Set up a test net. `zerocashd #158`_.
 
 Friction
 --------
@@ -95,11 +84,11 @@ Friction
 
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
 .. _`libzerocash`: https://github.com/Electric-Coin-Company/libzerocash/issues/
-.. _`zerocashd #50`: https://github.com/Electric-Coin-Company/zerocashd/issues/50
 .. _`zerocashd`: https://github.com/Electric-Coin-Company/zerocashd/issues/
 .. _`zerocashd #154`: https://github.com/Electric-Coin-Company/zerocashd/issues/154
 .. _`zerocashd #155`: https://github.com/Electric-Coin-Company/zerocashd/issues/155
 .. _`zerocashd #158`: https://github.com/Electric-Coin-Company/zerocashd/issues/158
 .. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
-.. _`libsnark`: https://github.com/scipr-lab/libsnark/issues/
+.. _`zerocashd #159`: https://github.com/Electric-Coin-Company/zerocashd/issues/159
+.. _`zerocashd #160`: https://github.com/Electric-Coin-Company/zerocashd/issues/160
