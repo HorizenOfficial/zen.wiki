@@ -289,3 +289,33 @@ Bonus Features
 .. _`zerocashd #108`: https://github.com/Electric-Coin-Company/zerocashd/issues/108
 .. _`zerocashd #120`: https://github.com/Electric-Coin-Company/zerocashd/issues/120
 
+
+Memo-fields for Embedded Applications
+-------------------------------------
+
+If there are memo-fields (as per `zerocashd #85`_, then embedded
+applications would inevitably use them. Those applications would have
+nice confidentiality properties out of the box.
+
+**FIXME:** Add a compelling / realistic / expected example.
+
+Dependencies
+~~~~~~~~~~~~
+
+…
+
+Security Risks
+~~~~~~~~~~~~~~
+
+There's a tension on memo-size:
+
+- if memo's vary in size, this compromises anonymity by introducing a distinguisher.
+- if memo's are large, they're convenient for embedded applications, but bad for blockchain bloat/scaling.
+- if memo's are small or non-existent, this is inconvenient, but has the best scaling properties.
+
+
+Bonus Features
+~~~~~~~~~~~~~~
+
+…
+
