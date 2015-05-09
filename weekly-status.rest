@@ -8,11 +8,6 @@ To understand the purpose and editorial conventions, read
 [[about the weekly status]].
 
 
-Business
-========
-
-https://github.com/Electric-Coin-Company/zecc-private/blob/master/status.rst
-
 Engineering
 ===========
 
