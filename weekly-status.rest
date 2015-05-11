@@ -21,29 +21,21 @@ High-Level Goals
 Accomplishments
 ---------------
 
-* Repaired the remaining breakage introduced from the rebase. `zerocashd #155`_, `zerocashd #159`_, and `zerocashd #160`_. This all still needs thorough test coverage, but it builds and the code looks right.
-* Made further progress on combining `libzerocash`_ into `zerocashd`_ in the new rebase. `zerocashd #33`_
+* `zerocashd 33`_ [Not yet closed] - Combined ``libzerocash`` into ``zerocashd`` library - the qt wallet still not building out of the box.
+* `zerocashd 157`_ - [Closed] Set up a dedicated Travis-CI github account called ``travis-zecc`` (to limit credentials spread).
+* `zerocashd 154`_ - [Not yet closed] Setting up Travis-CI for zerocash - still doesn't build due to zerocash dependencies (see next).
+* `zerocashd 163`_ - [Not yet closed] Codify all of the zerocash-specific dependencies into the same ``./depends`` tree dependency build system that upstream uses.
 
-  This now builds ``bitcoind``. There are still compilation errors on
-  some of the other binaries we're ironing out.
-
-  Now the user experience is:
-
-  #. Acquire the source.
-  #. Run ``./configure``
-
-     - configure complains about missing dependencies (even ``libzerocash`` specific ones)
-     - for libsnark it suggests running ``get-libsnark``
-
-  #. Run ``make``
+  - Current snag: ``ate-pairing`` expects ``xbyak`` to be a sibling directory which doesn't fit the ``./depends`` expectation, so we need a minor path-tweaking patch.
+  - Future snags: probably many other little details such as the above...
 
 Tasks
 -----
 
-* **1 week old** Finish unified build of all binaries. `zerocashd #33`_
-* **1 week old** Setup Travis-CI for continuous build of the result. `zerocashd #154`_
-* **1 week old** Run the system tests against the currently built `0.10.0` rebase branch. `zerocashd #75`_
-* **1 week old** Set up a test net. `zerocashd #158`_.
+* **3 week old** Finish unified build of all binaries. `zerocashd #33`_
+* **3 week old** Setup Travis-CI for continuous build of the result. `zerocashd #154`_
+* **3 week old** Run the system tests against the currently built `0.10.0` rebase branch. `zerocashd #75`_
+* **3 week old** Set up a test net. `zerocashd #158`_.
 
 Friction
 --------
@@ -78,12 +70,7 @@ Friction
 .. some link targets below:
 
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
-.. _`libzerocash`: https://github.com/Electric-Coin-Company/libzerocash/issues/
-.. _`zerocashd`: https://github.com/Electric-Coin-Company/zerocashd/issues/
 .. _`zerocashd #154`: https://github.com/Electric-Coin-Company/zerocashd/issues/154
-.. _`zerocashd #155`: https://github.com/Electric-Coin-Company/zerocashd/issues/155
 .. _`zerocashd #158`: https://github.com/Electric-Coin-Company/zerocashd/issues/158
 .. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
-.. _`zerocashd #159`: https://github.com/Electric-Coin-Company/zerocashd/issues/159
-.. _`zerocashd #160`: https://github.com/Electric-Coin-Company/zerocashd/issues/160
