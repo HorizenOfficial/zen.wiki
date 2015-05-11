@@ -75,9 +75,10 @@ After the Build
 What do you do after you've built it?
 
 Unfortunately, testing is a bit
-painful at the moment.  Try downloading [this python
-script](https://github.com/Electric-Coin-Company/zerocashd/blob/75.automated-system-test.wip/qa/zerocash/zc-system-test.py)
-from another branch and running it.
+painful at the moment.  Try downloading `zc-system-test.py`_ from another
+branch and running it.
+
+.. _`zc-system-test.py`: https://github.com/Electric-Coin-Company/zerocashd/blob/75.automated-system-test.wip/qa/zerocash/zc-system-test.py
 
 If you get as far as running that script, Nathan will buy you a beverage
 of your choice.
