@@ -319,3 +319,4 @@ Bonus Features
 
 …
 
+.. _`zerocashd #85`: https://github.com/Electric-Coin-Company/zerocashd/issues/85
