@@ -4,6 +4,9 @@
 
 Currently building ``zerocashd`` is slightly different than upstream ``bitcoin``.
 
+Build Process
+=============
+
 First, checkout the ``zc.v0.10.0.ticket33.incorporate-libzc`` branch like this:
 
 .. code:: bash
@@ -12,7 +15,7 @@ First, checkout the ``zc.v0.10.0.ticket33.incorporate-libzc`` branch like this:
     $ cd zerocashd
 
 Debian/Ubuntu Systems
-=====================
+---------------------
 
 Run the configuration script *but disable the gui components*:
 
@@ -51,7 +54,7 @@ This should successfully build and link ``./src/bitcoind``,
 
 
 Other Platforms
-===============
+---------------
 
 You're on your own for now.
 
@@ -65,3 +68,16 @@ If you follow these instructions and hit any snags, please ping
 In the not-too-distant future, I hope this page will go away since the
 build instructions will be identical to upstream and users can follow
 the README.
+
+After the Build
+===============
+
+What do you do after you've built it?
+
+Unfortunately, testing is a bit
+painful at the moment.  Try downloading [this python
+script](https://github.com/Electric-Coin-Company/zerocashd/blob/75.automated-system-test.wip/qa/zerocash/zc-system-test.py)
+from another branch and running it.
+
+If you get as far as running that script, Nathan will buy you a beverage
+of your choice.
