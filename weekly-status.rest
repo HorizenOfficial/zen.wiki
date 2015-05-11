@@ -21,10 +21,10 @@ High-Level Goals
 Accomplishments
 ---------------
 
-* `zerocashd 33`_ [Not yet closed] - Combined ``libzerocash`` into ``zerocashd`` library - the qt wallet still not building out of the box.
-* `zerocashd 157`_ - [Closed] Set up a dedicated Travis-CI github account called ``travis-zecc`` (to limit credentials spread).
-* `zerocashd 154`_ - [Not yet closed] Setting up Travis-CI for zerocash - still doesn't build due to zerocash dependencies (see next).
-* `zerocashd 163`_ - [Not yet closed] Codify all of the zerocash-specific dependencies into the same ``./depends`` tree dependency build system that upstream uses.
+* `zerocashd #33`_ [Not yet closed] - Combined ``libzerocash`` into ``zerocashd`` library - the qt wallet still not building out of the box.
+* `zerocashd #157`_ - [Closed] Set up a dedicated Travis-CI github account called ``travis-zecc`` (to limit credentials spread).
+* `zerocashd #154`_ - [Not yet closed] Setting up Travis-CI for zerocash - still doesn't build due to zerocash dependencies (see next).
+* `zerocashd #163`_ - [Not yet closed] Codify all of the zerocash-specific dependencies into the same ``./depends`` tree dependency build system that upstream uses.
 
   - Current snag: ``ate-pairing`` expects ``xbyak`` to be a sibling directory which doesn't fit the ``./depends`` expectation, so we need a minor path-tweaking patch.
   - Future snags: probably many other little details such as the above...
@@ -74,3 +74,5 @@ Friction
 .. _`zerocashd #158`: https://github.com/Electric-Coin-Company/zerocashd/issues/158
 .. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
+.. _`zerocashd #157`: https://github.com/Electric-Coin-Company/zerocashd/issues/157
+.. _`zerocashd #163`: https://github.com/Electric-Coin-Company/zerocashd/issues/163
