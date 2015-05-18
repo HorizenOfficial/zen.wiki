@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-05-18
+ ZECC Weekly Status for 2015-05-25
 ===================================
 
 For previous status updates, see the [[weekly status archives]].
@@ -21,9 +21,7 @@ High-Level Goals
 Accomplishments
 ---------------
 
-* `zerocashd #154`_ - *[Not yet closed]* Setting up Travis-CI for zerocash - successfully builds ``zerocashd``, then automated tests fail. I consider this good enough to close (and will ticket other build targets / fixing the tests / uploading the binary).
-* `zerocashd #163`_ - *[Not yet closed]* This is now working on Travis. There were many, many interrelated snags with `zerocashd #154`_.
-
+…
 
 Tasks
 -----
@@ -74,4 +72,3 @@ Friction
 .. _`zerocashd #158`: https://github.com/Electric-Coin-Company/zerocashd/issues/158
 .. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
-.. _`zerocashd #163`: https://github.com/Electric-Coin-Company/zerocashd/issues/163
