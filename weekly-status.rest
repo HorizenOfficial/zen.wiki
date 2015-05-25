@@ -53,12 +53,13 @@ Tasks
 
 * These should all close after final cleanup and pair review:
 
-  - **4 week old** Run the system tests against `zc.v0.10.0.latest`_
+  - **5 week old** Run the system tests against `zc.v0.10.0.latest`_
     and `zc.v0.10.1.latest`_. `zerocashd #75`_
   - Get Travis to run the system tests for us.
 
-* Learn the upstream automated test framework; see if it makes sense for Zerocash-specific tests; if so write a test for Fairie gold attack. (ticket all of this.)
-* **4 week old, Tabling for later:** Set up a test net. `zerocashd #158`_.
+* Learn the upstream automated test framework; see if it makes sense
+  for Zerocash-specific tests; if so write a test for Fairie gold
+  attack. (ticket all of this.)
 
 Friction
 --------
@@ -94,7 +95,6 @@ Friction
 
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
 .. _`zerocashd #154`: https://github.com/Electric-Coin-Company/zerocashd/issues/154
-.. _`zerocashd #158`: https://github.com/Electric-Coin-Company/zerocashd/issues/158
 .. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
 .. _`libsnark`: https://github.com/scipr-lab/libsnark/issues/
