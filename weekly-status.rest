@@ -21,16 +21,41 @@ High-Level Goals
 Accomplishments
 ---------------
 
-…
+* Filed `snarklib #3`_ for due diligence. Status: they need a test case and I'm not sure if `libsnark`_ has one.
+* The automated build works on Travis!
+
+  - Making it work involved a lot of dead ends and messy commits, and also
+    affected `zerocashd #33`_, `zerocashd #154`_, and `zerocashd #163`_.
+
+* We split out the changes specific to only `zerocashd #33`_.
+
+  - This is a branch which should build similarly to upstream, but
+  has a few caveats: ``get-libsnark``, no gui, and a newly discovered
+  ``configure`` bug: `zerocashd #169`_. (This bug affects upstream,
+  Nathan suspects.)
+
+* Landed the tidy #33 branch, and thus established our "canonical dev
+  branch" (finally): `zc.v0.10.0.latest`_
+* Rebased our new canonical dev branch to upstream ``v0.10.1`` as
+  `zc.v0.10.1.latest`_.
+
+  - This took 5 minutes with no merge conflicts, which is a sign that
+    our heavy investment paid off (as long as we keep up with upstream).
+  - NOTE: This haven't tested either of these very well; that's next goal.
+
+
+.. _`snarklib #3`: https://github.com/jancarlsson/snarklib/issues/3
+.. _`zc.v0.10.0.latest`: https://github.com/Electric-Coin-Company/zerocashd/commits/zc.v0.10.0.latest
+.. _`zc.v0.10.1.latest`: https://github.com/Electric-Coin-Company/zerocashd/commits/zc.v0.10.1.latest
 
 Tasks
 -----
 
 * These should all close after final cleanup and pair review:
 
-  - **4 week old** Finish unified build of all binaries. `zerocashd #33`_
-  - **4 week old** Setup Travis-CI for continuous build of the result. `zerocashd #154`_
-  - **4 week old** Run the system tests against the currently built `0.10.0` rebase branch. `zerocashd #75`_
+  - **4 week old** Run the system tests against `zc.v0.10.0.latest`_
+    and `zc.v0.10.1.latest`_. `zerocashd #75`_
+  - Get Travis to run the system tests for us.
 
 * Learn the upstream automated test framework; see if it makes sense for Zerocash-specific tests; if so write a test for Fairie gold attack. (ticket all of this.)
 * **4 week old, Tabling for later:** Set up a test net. `zerocashd #158`_.
@@ -72,3 +97,6 @@ Friction
 .. _`zerocashd #158`: https://github.com/Electric-Coin-Company/zerocashd/issues/158
 .. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
+.. _`libsnark`: https://github.com/scipr-lab/libsnark/issues/
+.. _`zerocashd #163`: https://github.com/Electric-Coin-Company/zerocashd/issues/163
+.. _`zerocashd #169`: https://github.com/Electric-Coin-Company/zerocashd/issues/169
