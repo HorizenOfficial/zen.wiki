@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-05-25
+ ZECC Weekly Status for 2015-06-01
 ===================================
 
 For previous status updates, see the [[weekly status archives]].
@@ -21,32 +21,7 @@ High-Level Goals
 Accomplishments
 ---------------
 
-* Filed `snarklib #3`_ for due diligence. Status: they need a test case and I'm not sure if `libsnark`_ has one.
-* The automated build works on Travis!
-
-  - Making it work involved a lot of dead ends and messy commits, and also
-    affected `zerocashd #33`_, `zerocashd #154`_, and `zerocashd #163`_.
-
-* We split out the changes specific to only `zerocashd #33`_.
-
-  - This is a branch which should build similarly to upstream, but
-  has a few caveats: ``get-libsnark``, no gui, and a newly discovered
-  ``configure`` bug: `zerocashd #169`_. (This bug affects upstream,
-  Nathan suspects.)
-
-* Landed the tidy #33 branch, and thus established our "canonical dev
-  branch" (finally): `zc.v0.10.0.latest`_
-* Rebased our new canonical dev branch to upstream ``v0.10.1`` as
-  `zc.v0.10.1.latest`_.
-
-  - This took 5 minutes with no merge conflicts, which is a sign that
-    our heavy investment paid off (as long as we keep up with upstream).
-  - NOTE: This haven't tested either of these very well; that's next goal.
-
-
-.. _`snarklib #3`: https://github.com/jancarlsson/snarklib/issues/3
-.. _`zc.v0.10.0.latest`: https://github.com/Electric-Coin-Company/zerocashd/commits/zc.v0.10.0.latest
-.. _`zc.v0.10.1.latest`: https://github.com/Electric-Coin-Company/zerocashd/commits/zc.v0.10.1.latest
+…
 
 Tasks
 -----
