@@ -21,7 +21,37 @@ High-Level Goals
 Accomplishments
 ---------------
 
-…
+* Some coordination with Ian and Ale on `libzerocash`_ improvements.
+
+  - Nathan proposes they just make the changes and publish in their own
+    repository, and after that, ZECC engineering will incorporate them.
+    (No need for repository sharing or coordinating releases.)
+  - Note, we still have a fork of `libzerocash`_, so any future changes
+    will need to be ported over. (Nathan doesn't consider this a large
+    technical debt, since he expects such changes to be rare, and we
+    have close lines of communication between 7S + ZECC.)
+  - The ticket on the ZECC / zerocash side: `zerocashd #153`_ (and
+    `zerocashd #164`_ for soundness bug fix).
+
+* Some progress on `zerocashd #169`_:
+
+  - Daira posted her workaround for it; so in the worst case we can add
+    that to the build documentation.
+  - Nathan believes the cause of `zerocashd #169`_ bug - It lives in
+    GNU autoconf repository and affects upstream Bitcoin if users try to
+    use a recent boost.
+
+* Clarified what work is still left to close `zerocashd #163`_ and
+  `zerocashd #154`_ - These work, but we want to clean up the changes,
+  do peer review, test them, then land them.
+
+* Daira expresses skepticism in `zerocashd #150`_. Nathan isn't on top
+  of that topic and has no opinion.
+
+Tickets Closed
+~~~~~~~~~~~~~~
+
+* `zerocashd #57`_ - Irrelevant becasue we've incorporated libzerocash directly.
 
 Tasks
 -----
@@ -42,6 +72,7 @@ Friction
 --------
 
 - The pitching isn't complete; financial pressure; not enough engineers
+- Proposal / Travel / Moving - a couple days off.
 
 Science
 =======
@@ -73,3 +104,10 @@ Friction
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
 .. _`zerocashd #169`: https://github.com/Electric-Coin-Company/zerocashd/issues/169
+.. _`libzerocash`: https://github.com/Electric-Coin-Company/libzerocash/issues/
+.. _`zerocashd #150`: https://github.com/Electric-Coin-Company/zerocashd/issues/150
+.. _`zerocashd #153`: https://github.com/Electric-Coin-Company/zerocashd/issues/153
+.. _`zerocashd #154`: https://github.com/Electric-Coin-Company/zerocashd/issues/154
+.. _`zerocashd #163`: https://github.com/Electric-Coin-Company/zerocashd/issues/163
+.. _`zerocashd #164`: https://github.com/Electric-Coin-Company/zerocashd/issues/164
+.. _`zerocashd #57`: https://github.com/Electric-Coin-Company/zerocashd/issues/57
