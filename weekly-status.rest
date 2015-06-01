@@ -32,6 +32,8 @@ Tasks
     and `zc.v0.10.1.latest`_. `zerocashd #75`_
   - Get Travis to run the system tests for us.
 
+* Fix `zerocashd #169`_ - an autoconf bug that affects us, upstream
+  Bitcoin, and all Boost users. (1 day timebox.)
 * Learn the upstream automated test framework; see if it makes sense
   for Zerocash-specific tests; if so write a test for Fairie gold
   attack. (ticket all of this.)
@@ -69,9 +71,5 @@ Friction
 .. some link targets below:
 
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
-.. _`zerocashd #154`: https://github.com/Electric-Coin-Company/zerocashd/issues/154
-.. _`zerocashd #33`: https://github.com/Electric-Coin-Company/zerocashd/issues/33
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
-.. _`libsnark`: https://github.com/scipr-lab/libsnark/issues/
-.. _`zerocashd #163`: https://github.com/Electric-Coin-Company/zerocashd/issues/163
 .. _`zerocashd #169`: https://github.com/Electric-Coin-Company/zerocashd/issues/169
