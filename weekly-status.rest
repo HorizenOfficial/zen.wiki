@@ -27,12 +27,22 @@ Friction
 Accomplishments
 ---------------
 
-…
+* Daira and Nathan paired to each build locally the "messy but working"
+  automated build branch, ``zc.v0.10.0.ticket163.zc-depends``
+* Zooko opened some feature request tickets for fork detection `zerocashd
+  #171`_ and auto-update `zerocashd #170`_.
+* Nathan began running the system test (from `zerocashd #75`_)
+  against the "messy but working" automated build branch,
+  ``zc.v0.10.0.ticket163.zc-depends``.
+
+  - status: fails to load due to `libsnark` shared library issues. A quick
+    work around is to tweak ``LD_LIBRARY_PATH`` environment variable. A
+    better solution is to build `libsnark` as a static library if possible.
 
 Tickets Closed
 ~~~~~~~~~~~~~~
 
-* `zerocashd #57`_ - Irrelevant becasue we've incorporated libzerocash directly.
+None.
 
 Tasks
 -----
@@ -41,11 +51,11 @@ Tasks
 
   - **5 week old** Run the system tests against `zc.v0.10.0.latest`_
     and `zc.v0.10.1.latest`_. `zerocashd #75`_
-  - Get Travis to run the system tests for us.
+  - **1 week old** Get Travis to run the system tests for us.
 
-* Fix `zerocashd #169`_ - an autoconf bug that affects us, upstream
+* **1 week old** Fix `zerocashd #169`_ - an autoconf bug that affects us, upstream
   Bitcoin, and all Boost users. (1 day timebox.)
-* Learn the upstream automated test framework; see if it makes sense
+* **2 week old** Learn the upstream automated test framework; see if it makes sense
   for Zerocash-specific tests; if so write a test for Fairie gold
   attack. (ticket all of this.)
 
@@ -79,4 +89,4 @@ Friction
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
 .. _`zerocashd #169`: https://github.com/Electric-Coin-Company/zerocashd/issues/169
-.. _`zerocashd #57`: https://github.com/Electric-Coin-Company/zerocashd/issues/57
+.. _`zerocashd #170`: https://github.com/Electric-Coin-Company/zerocashd/issues/170
