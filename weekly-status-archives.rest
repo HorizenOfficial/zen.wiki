@@ -1277,3 +1277,112 @@ Friction
 .. some link targets below:
 
 .. _`zerocashd #169`: https://github.com/Electric-Coin-Company/zerocashd/issues/169
+
+
+
+ ZECC Weekly Status for 2015-06-01
+==================================
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+
+Engineering
+-----------
+
+High-Level Goals
+~~~~~~~~~~~~~~~~
+
+* Build and setup continuous integration.
+* Technical roadmap / feature scheduling.
+* Hire more engineers.
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* Some coordination with Ian and Ale on `libzerocash`_ improvements.
+
+  - Nathan proposes they just make the changes and publish in their own
+    repository, and after that, ZECC engineering will incorporate them.
+    (No need for repository sharing or coordinating releases.)
+  - Note, we still have a fork of `libzerocash`_, so any future changes
+    will need to be ported over. (Nathan doesn't consider this a large
+    technical debt, since he expects such changes to be rare, and we
+    have close lines of communication between 7S + ZECC.)
+  - The ticket on the ZECC / zerocash side: `zerocashd #153`_ (and
+    `zerocashd #164`_ for soundness bug fix).
+
+* Some progress on `zerocashd #169`_:
+
+  - Daira posted her workaround for it; so in the worst case we can add
+    that to the build documentation.
+  - Nathan believes the cause of `zerocashd #169`_ bug - It lives in
+    GNU autoconf repository and affects upstream Bitcoin if users try to
+    use a recent boost.
+
+* Clarified what work is still left to close `zerocashd #163`_ and
+  `zerocashd #154`_ - These work, but we want to clean up the changes,
+  do peer review, test them, then land them.
+
+* Daira expresses skepticism in `zerocashd #150`_. Nathan isn't on top
+  of that topic and has no opinion.
+
+Tickets Closed
+..............
+
+* `zerocashd #57`_ - Irrelevant becasue we've incorporated libzerocash directly.
+
+Tasks
+~~~~~
+
+* These should all close after final cleanup and pair review:
+
+  - **5 week old** Run the system tests against `zc.v0.10.0.latest`_
+    and `zc.v0.10.1.latest`_. `zerocashd #75`_
+  - Get Travis to run the system tests for us.
+
+* Fix `zerocashd #169`_ - an autoconf bug that affects us, upstream
+  Bitcoin, and all Boost users. (1 day timebox.)
+* Learn the upstream automated test framework; see if it makes sense
+  for Zerocash-specific tests; if so write a test for Fairie gold
+  attack. (ticket all of this.)
+
+Friction
+~~~~~~~~
+
+- The pitching isn't complete; financial pressure; not enough engineers
+- Proposal / Travel / Moving - a couple days off.
+
+Science
+-------
+
+High-Level Goals
+~~~~~~~~~~~~~~~~
+
+* Develop Multiparty Parameter Protocol - publication, review, real-world application design/consulting.
+* Modify security proof to cover the "Fairy Gold Attack", see `zerocashd #98`_
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+…
+
+Tasks
+~~~~~
+
+…
+
+Friction
+~~~~~~~~
+
+…
+
+
+.. some link targets below:
+
+.. _`zerocashd #150`: https://github.com/Electric-Coin-Company/zerocashd/issues/150
+.. _`zerocashd #153`: https://github.com/Electric-Coin-Company/zerocashd/issues/153
+.. _`zerocashd #164`: https://github.com/Electric-Coin-Company/zerocashd/issues/164
+.. _`zerocashd #57`: https://github.com/Electric-Coin-Company/zerocashd/issues/57
