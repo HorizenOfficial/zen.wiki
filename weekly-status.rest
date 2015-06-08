@@ -49,8 +49,8 @@ Tasks
 
 * These should all close after final cleanup and pair review:
 
-  - **5 week old** Run the system tests against `zc.v0.10.0.latest`_
-    and `zc.v0.10.1.latest`_. `zerocashd #75`_
+  - **5 week old** Run the system tests against ``zc.v0.10.0.latest``
+    and ``zc.v0.10.1.latest``. `zerocashd #75`_
   - **1 week old** Get Travis to run the system tests for us.
 
 * **1 week old** Fix `zerocashd #169`_ - an autoconf bug that affects us, upstream
