@@ -31,6 +31,7 @@ Accomplishments
   ``zc.v0.10.0.ticket75.atop163.messy``. Travis now:
 
   - fetches / builds all transitive dependencies.
+  - builds zerocash binaries: ``bitcoind`` and ``bitcoin-cli``.
   - executes the system test which:
 
     + spins up two miners, mines some naked-coin,
@@ -42,6 +43,8 @@ Accomplishments
       process exits with 0 status.
     + The build/run process still is brittle (and requires `pwd` /
       `LD_LIBRARY_PATH` stars to align.)
+    + Other upstream binaries aren't build (such as the gui wallet).
+    + Only a single platform is currently enabled: linux
 
 * Nathan spent half the week working on the blog post about Confidential
   Transactions.
