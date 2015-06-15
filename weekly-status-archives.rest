@@ -1385,4 +1385,93 @@ Friction
 .. _`zerocashd #150`: https://github.com/Electric-Coin-Company/zerocashd/issues/150
 .. _`zerocashd #153`: https://github.com/Electric-Coin-Company/zerocashd/issues/153
 .. _`zerocashd #164`: https://github.com/Electric-Coin-Company/zerocashd/issues/164
-.. _`zerocashd #57`: https://github.com/Electric-Coin-Company/zerocashd/issues/57
+
+
+ ZECC Weekly Status for 2015-06-08
+==================================
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+
+Engineering
+-----------
+
+High-Level Goals
+~~~~~~~~~~~~~~~~
+
+* Build and setup continuous integration.
+* Technical roadmap / feature scheduling.
+* Hire more engineers.
+
+Friction
+~~~~~~~~
+
+- The pitching isn't complete; financial pressure; not enough engineers
+- Travel / Moving - a couple more days off.
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* Daira and Nathan paired to each build locally the "messy but working"
+  automated build branch, ``zc.v0.10.0.ticket163.zc-depends``
+* Zooko opened some feature request tickets for fork detection `zerocashd
+  #171`_ and auto-update `zerocashd #170`_.
+* Nathan began running the system test (from `zerocashd #75`_)
+  against the "messy but working" automated build branch,
+  ``zc.v0.10.0.ticket163.zc-depends``.
+
+  - status: fails to load due to `libsnark` shared library issues. A quick
+    work around is to tweak ``LD_LIBRARY_PATH`` environment variable. A
+    better solution is to build `libsnark` as a static library if possible.
+
+Tickets Closed
+..............
+
+None.
+
+Tasks
+~~~~~
+
+* These should all close after final cleanup and pair review:
+
+  - **5 week old** Run the system tests against ``zc.v0.10.0.latest``
+    and ``zc.v0.10.1.latest``. `zerocashd #75`_
+  - **1 week old** Get Travis to run the system tests for us.
+
+* **Tabled future goal:** Fix `zerocashd #169`_ - an autoconf bug that affects us, upstream
+  Bitcoin, and all Boost users. (1 day timebox.)
+* **Tabled future goal:** Learn the upstream automated test framework; see if it makes sense
+  for Zerocash-specific tests; if so write a test for Fairie gold
+  attack. (ticket all of this.)
+
+Science
+-------
+
+High-Level Goals
+~~~~~~~~~~~~~~~~
+
+* Develop Multiparty Parameter Protocol - publication, review, real-world application design/consulting.
+* Modify security proof to cover the "Fairy Gold Attack", see `zerocashd #98`_
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+…
+
+Tasks
+~~~~~
+
+…
+
+Friction
+~~~~~~~~
+
+…
+
+
+.. some link targets below:
+
+.. _`zerocashd #170`: https://github.com/Electric-Coin-Company/zerocashd/issues/170.. _`zerocashd #170`: https://github.com/Electric-Coin-Company/zerocashd/issues/170

@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-06-08
+ ZECC Weekly Status for 2015-06-15
 ===================================
 
 For previous status updates, see the [[weekly status archives]].
@@ -21,23 +21,30 @@ High-Level Goals
 Friction
 --------
 
-- The pitching isn't complete; financial pressure; not enough engineers
-- Travel / Moving - a couple more days off.
+- Daira's on vacation; Nathan has upcoming vacation, June & July will be slow.
 
 Accomplishments
 ---------------
 
-* Daira and Nathan paired to each build locally the "messy but working"
-  automated build branch, ``zc.v0.10.0.ticket163.zc-depends``
-* Zooko opened some feature request tickets for fork detection `zerocashd
-  #171`_ and auto-update `zerocashd #170`_.
-* Nathan began running the system test (from `zerocashd #75`_)
-  against the "messy but working" automated build branch,
-  ``zc.v0.10.0.ticket163.zc-depends``.
+* Nathan fixed the system test (from `zerocashd #75`_)
+  on the "messy but working" automated build branch
+  ``zc.v0.10.0.ticket75.atop163.messy``. Travis now:
 
-  - status: fails to load due to `libsnark` shared library issues. A quick
-    work around is to tweak ``LD_LIBRARY_PATH`` environment variable. A
-    better solution is to build `libsnark` as a static library if possible.
+  - fetches / builds all transitive dependencies.
+  - executes the system test which:
+
+    + spins up two miners, mines some naked-coin,
+    + Mints, then Pours.
+
+  - Caveats:
+
+    + The system test doesn't verify the result other than ensuring the
+      process exits with 0 status.
+    + The build/run process still is brittle (and requires `pwd` /
+      `LD_LIBRARY_PATH` stars to align.)
+
+* Nathan spent half the week working on the blog post about Confidential
+  Transactions.
 
 Tickets Closed
 ~~~~~~~~~~~~~~
@@ -47,11 +54,12 @@ None.
 Tasks
 -----
 
+* Publish the Confidential Transactions blog post.
 * These should all close after final cleanup and pair review:
 
   - **5 week old** Run the system tests against ``zc.v0.10.0.latest``
     and ``zc.v0.10.1.latest``. `zerocashd #75`_
-  - **1 week old** Get Travis to run the system tests for us.
+  - **Completed** Get Travis to run the system tests for us.
 
 * **Tabled future goal:** Fix `zerocashd #169`_ - an autoconf bug that affects us, upstream
   Bitcoin, and all Boost users. (1 day timebox.)
@@ -89,4 +97,3 @@ Friction
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
 .. _`zerocashd #169`: https://github.com/Electric-Coin-Company/zerocashd/issues/169
-.. _`zerocashd #170`: https://github.com/Electric-Coin-Company/zerocashd/issues/170
