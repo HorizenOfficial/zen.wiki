@@ -4,60 +4,98 @@
 
 Currently building ``zerocashd`` is slightly different than upstream ``bitcoin``.
 
+System Setup
+============
+
+github access
+-------------
+
+You need to have access to github on your dev machine. The url's below
+assume ssh access. If you need to add ssh access (such as in a new vm),
+generate a key:
+
+.. code:: bash
+
+    $ ssh-keygen
+    $ cat .ssh/id_rsa.pub
+
+-and then paste the pubkey into your github's list of accepted pubkeys
+at: https://github.com/settings/ssh
+
+Build Tools
+-----------
+
+You need to install the basic build tools:
+
+.. code:: bash
+
+    $ sudo apt-get install build-essential libgtest-dev libc6-dev
+
+Note: You shouldn't need to install *any* dependencies. These should all
+be fetched and built by the build process. (If this is not true work
+around it by installing dependencies with apt-get, and file tickets
+about missing dependencies.)
+
+For the system test, you need python:
+
+.. code:: bash
+
+    $ sudo apt-get install python
+
 Build Process
 =============
 
-First, checkout the ``zc.v0.10.0.ticket33.incorporate-libzc`` branch like this:
+Currently, the nicest-to-use branch has not landed on our canonical dev
+branch. Checkout the the current nices-to-use branch as follows:
 
 .. code:: bash
 
-    $ git clone --branch 'zc.v0.10.0.ticket33.incorporate-libzc' 'git@github.com/Electric-Coin-Company/zerocashd'
+    $ git clone --branch 'zc.v0.10.0.ticket75.atop163.messy' 'git@github.com/Electric-Coin-Company/zerocashd'
     $ cd zerocashd
+    $ ./zcutil/build.sh
 
-Debian/Ubuntu Systems
----------------------
+This requires network use (to fetch all dependency sources) and
+builds all transitive dependencies, then builds ``./src/bitcoind`` and
+``./src/bitcoin-cli``
 
-Run the configuration script *but disable the gui components*:
+Non-debian-like Platforms
+-------------------------
 
-.. code:: bash
+You're on your own for now. See `Improvements`_ for help.
 
-    $ ./configure --with-gui=no
 
-.. note:: Disabling the gui components ``--with-gui=no`` is one deviation
-   from upstream.
+Testing
+=======
 
-This should complain about missing dependencies. For ``libsnark`` and
-it's transitive dependencies, you need to run:
+System Test
+-----------
 
-.. code:: bash
-
-    $ ./zcutil/get-libsnark
-
-The configure script should tell you to run this command.
-
-.. note:: This script is the second deviation from upstream.
-
-.. note:: This command will do a bunch of networking, and hopefully it's
-   deterministic/secure but I wouldn't bet my bank on it.
-
-For all other dependencies, install them with ``apt-get``, as per
-upstream bitcoin (and many other autotools-based packages).
-
-Now run:
+We've written a fairly skeletal system test, which at the very least
+exercises the Mint and Pour code provided proper parameters are passed in:
 
 .. code:: bash
 
-    $ make
-
-This should successfully build and link ``./src/bitcoind``,
-``./src/bitcoin-tx``, and a few other binaries.
+    $ ./qa/zerocash/zc-system-test.py
 
 
-Other Platforms
----------------
+Upstream Tests
+--------------
 
-You're on your own for now.
+There are some upstream automated tests; but one of these fails on Travis:
 
+.. code:: bash
+
+    $ make check
+
+Manual Testing
+--------------
+
+The system test, ``./qa/zerocash/zc-system-test.py``, creates two node
+configurations in ``~/.zc-system-test/0`` and ``~/.zc-system-test/1``.
+
+You can start these nodes manually by passing those paths as node directories to ``bitcoind``, then interacting with them using ``bitcoin-cli``.
+
+**FIXME:** Provide commandline examples of the above.
 
 Improvements
 ============
@@ -69,16 +107,3 @@ In the not-too-distant future, I hope this page will go away since the
 build instructions will be identical to upstream and users can follow
 the README.
 
-After the Build
-===============
-
-What do you do after you've built it?
-
-Unfortunately, testing is a bit
-painful at the moment.  Try downloading `zc-system-test.py`_ from another
-branch and running it.
-
-.. _`zc-system-test.py`: https://github.com/Electric-Coin-Company/zerocashd/blob/75.automated-system-test.wip/qa/zerocash/zc-system-test.py
-
-If you get as far as running that script, Nathan will buy you a beverage
-of your choice.
