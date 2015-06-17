@@ -29,7 +29,7 @@ You need to install the basic build tools:
 
 .. code:: bash
 
-    $ sudo apt-get install build-essential libgtest-dev libc6-dev m4
+    $ sudo apt-get install build-essential libgtest-dev libc6-dev m4 autoconf
 
 Note: You shouldn't need to install *any* dependencies. These should all
 be fetched and built by the build process. (If this is not true work
