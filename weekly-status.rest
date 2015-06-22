@@ -26,7 +26,11 @@ Friction
 Accomplishments
 ---------------
 
-…
+- Published the Confidential Transactions blog post.
+- Helped Matt build and run the system test. (Last status I saw: system test was failing for unknown reason.)
+- Nathan read `Bitcoin PR #1647`_ *Child-pays-for-parent* and `Bitcoin PR 6176`_ *Replace-by-Fee* features to learn more about upstream's evolution of fee market features.
+
+.. _`Bitcoin PR #1647`: https://github.com/bitcoin/bitcoin/pull/1647
 
 Tickets Closed
 ~~~~~~~~~~~~~~
@@ -36,18 +40,15 @@ None.
 Tasks
 -----
 
-* Publish the Confidential Transactions blog post.
+* Start tracking weekly goals by github milestones.
+* Ticket all of the issues that came from helping Matt.
+* Continue to diagnose Matt's system test failures.
+* Create clean PRs for the branch Matt's building.
 * These should all close after final cleanup and pair review:
 
-  - **5 week old** Run the system tests against ``zc.v0.10.0.latest``
+  - **6 week old** Run the system tests against ``zc.v0.10.0.latest``
     and ``zc.v0.10.1.latest``. `zerocashd #75`_
   - **Completed** Get Travis to run the system tests for us.
-
-* **Tabled future goal:** Fix `zerocashd #169`_ - an autoconf bug that affects us, upstream
-  Bitcoin, and all Boost users. (1 day timebox.)
-* **Tabled future goal:** Learn the upstream automated test framework; see if it makes sense
-  for Zerocash-specific tests; if so write a test for Fairie gold
-  attack. (ticket all of this.)
 
 Science
 =======
@@ -78,4 +79,3 @@ Friction
 
 .. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
-.. _`zerocashd #169`: https://github.com/Electric-Coin-Company/zerocashd/issues/169
