@@ -31,6 +31,7 @@ Accomplishments
 - Nathan read `Bitcoin PR #1647`_ *Child-pays-for-parent* and `Bitcoin PR #6176`_ *Replace-by-Fee* features to learn more about upstream's evolution of fee market features.
 
 .. _`Bitcoin PR #1647`: https://github.com/bitcoin/bitcoin/pull/1647
+.. _`Bitcoin PR #6176`: https://github.com/bitcoin/bitcoin/pull/6176
 
 Tickets Closed
 ~~~~~~~~~~~~~~
