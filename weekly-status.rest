@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-06-15
+ ZECC Weekly Status for 2015-06-22
 ===================================
 
 For previous status updates, see the [[weekly status archives]].
@@ -26,28 +26,7 @@ Friction
 Accomplishments
 ---------------
 
-* Nathan fixed the system test (from `zerocashd #75`_)
-  on the "messy but working" automated build branch
-  ``zc.v0.10.0.ticket75.atop163.messy``. Travis now:
-
-  - fetches / builds all transitive dependencies.
-  - builds zerocash binaries: ``bitcoind`` and ``bitcoin-cli``.
-  - executes the system test which:
-
-    + spins up two miners, mines some naked-coin,
-    + Mints, then Pours.
-
-  - Caveats:
-
-    + The system test doesn't verify the result other than ensuring the
-      process exits with 0 status.
-    + The build/run process still is brittle (and requires `pwd` /
-      `LD_LIBRARY_PATH` stars to align.)
-    + Other upstream binaries aren't build (such as the gui wallet).
-    + Only a single platform is currently enabled: linux
-
-* Nathan spent half the week working on the blog post about Confidential
-  Transactions.
+…
 
 Tickets Closed
 ~~~~~~~~~~~~~~
