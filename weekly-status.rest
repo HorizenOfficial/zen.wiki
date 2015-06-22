@@ -51,32 +51,7 @@ Tasks
     and ``zc.v0.10.1.latest``. `zerocashd #75`_
   - **Completed** Get Travis to run the system tests for us.
 
-Science
-=======
-
-High-Level Goals
-----------------
-
-* Develop Multiparty Parameter Protocol - publication, review, real-world application design/consulting.
-* Modify security proof to cover the "Fairy Gold Attack", see `zerocashd #98`_
-
-Accomplishments
----------------
-
-…
-
-Tasks
------
-
-…
-
-Friction
---------
-
-…
-
 
 .. some link targets below:
 
-.. _`zerocashd #98`: https://github.com/Electric-Coin-Company/zerocashd/issues/98
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
