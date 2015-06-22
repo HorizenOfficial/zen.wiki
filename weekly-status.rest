@@ -28,7 +28,7 @@ Accomplishments
 
 - Published the Confidential Transactions blog post.
 - Helped Matt build and run the system test. (Last status I saw: system test was failing for unknown reason.)
-- Nathan read `Bitcoin PR #1647`_ *Child-pays-for-parent* and `Bitcoin PR 6176`_ *Replace-by-Fee* features to learn more about upstream's evolution of fee market features.
+- Nathan read `Bitcoin PR #1647`_ *Child-pays-for-parent* and `Bitcoin PR #6176`_ *Replace-by-Fee* features to learn more about upstream's evolution of fee market features.
 
 .. _`Bitcoin PR #1647`: https://github.com/bitcoin/bitcoin/pull/1647
 
