@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-06-22
+ ZECC Weekly Status for 2015-06-29
 ===================================
 
 For previous status updates, see the [[weekly status archives]].
@@ -26,12 +26,7 @@ Friction
 Accomplishments
 ---------------
 
-- Published the Confidential Transactions blog post.
-- Helped Matt build and run the system test. (Last status I saw: system test was failing for unknown reason.)
-- Nathan read `Bitcoin PR #1647`_ *Child-pays-for-parent* and `Bitcoin PR #6176`_ *Replace-by-Fee* features to learn more about upstream's evolution of fee market features.
-
-.. _`Bitcoin PR #1647`: https://github.com/bitcoin/bitcoin/pull/1647
-.. _`Bitcoin PR #6176`: https://github.com/bitcoin/bitcoin/pull/6176
+…
 
 Tickets Closed
 ~~~~~~~~~~~~~~
