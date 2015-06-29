@@ -42,14 +42,26 @@ None.
 Tasks
 =====
 
+* Close a documentation ticket for devs who come aboard while I'm
+  on holiday:
+
+  * `zerocashd #177`_
+
 * Land a long queue of tidy branches:
 
   #. `zerocashd #163`_
   #. `zerocashd #154`_
   #. `zerocashd #75`_
+  #. `zerocashd #151`_
   #. `zerocashd #155`_
   #. `zerocashd #159`_
   #. `zerocashd #160`_
+
+* Fix these bug tickets (then land them, easiest to hardest):
+
+  * `zerocashd #176`_
+  * `zerocashd #175`_
+  * `zerocashd #169`_
 
 * Create clean PRs for the branch Matt's building.
 * These should all close after final cleanup and pair review:
@@ -69,3 +81,6 @@ Tasks
 .. _`zerocashd #176`: https://github.com/Electric-Coin-Company/zerocashd/issues/176
 .. _`zerocashd #154`: https://github.com/Electric-Coin-Company/zerocashd/issues/154
 .. _`zerocashd #163`: https://github.com/Electric-Coin-Company/zerocashd/issues/163
+.. _`zerocashd #151`: https://github.com/Electric-Coin-Company/zerocashd/issues/151
+.. _`zerocashd #169`: https://github.com/Electric-Coin-Company/zerocashd/issues/169
+.. _`zerocashd #177`: https://github.com/Electric-Coin-Company/zerocashd/issues/177
