@@ -2,43 +2,45 @@
  ZECC Weekly Status for 2015-06-29
 ===================================
 
+This is the engineering status report.
+
 For previous status updates, see the [[weekly status archives]].
 
 To understand the purpose and editorial conventions, read
 [[about the weekly status]].
 
-
-Engineering
-===========
-
 High-Level Goals
-----------------
+================
 
 * Build and setup continuous integration.
 * Technical roadmap / feature scheduling.
 * Hire more engineers.
 
 Friction
---------
+========
 
 - Daira's on vacation; Nathan has upcoming vacation, June & July will be slow.
 
 Accomplishments
----------------
+===============
 
-…
+* Started tracking pre-holiday goals by time-oriented github milestones:
+  `pre-nathan-holiday`_
+* Created tickets for the issues that Matt ran into:
+  - New tickets: `zerocashd #175`_ and `zerocashd #176`_.
+  - Some of the issues were already ticketed (and fixed, just not landed):
+    `zerocashd #155`_, `zerocashd #159`_, and `zerocashd #160`_.
+
+.. _`pre-nathan-holiday`: https://github.com/Electric-Coin-Company/zerocashd/milestones/pre-nathan-holiday
 
 Tickets Closed
-~~~~~~~~~~~~~~
+--------------
 
 None.
 
 Tasks
------
+=====
 
-* Start tracking weekly goals by github milestones.
-* Ticket all of the issues that came from helping Matt.
-* Continue to diagnose Matt's system test failures.
 * Create clean PRs for the branch Matt's building.
 * These should all close after final cleanup and pair review:
 
@@ -50,3 +52,8 @@ Tasks
 .. some link targets below:
 
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
+.. _`zerocashd #155`: https://github.com/Electric-Coin-Company/zerocashd/issues/155
+.. _`zerocashd #159`: https://github.com/Electric-Coin-Company/zerocashd/issues/159
+.. _`zerocashd #160`: https://github.com/Electric-Coin-Company/zerocashd/issues/160
+.. _`zerocashd #175`: https://github.com/Electric-Coin-Company/zerocashd/issues/175
+.. _`zerocashd #176`: https://github.com/Electric-Coin-Company/zerocashd/issues/176
