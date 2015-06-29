@@ -32,6 +32,9 @@ Accomplishments
   - Some of the issues were already ticketed (and fixed, just not landed):
     `zerocashd #155`_, `zerocashd #159`_, and `zerocashd #160`_.
 
+* Started cleaning up the queue of tickets to land, see `Tasks`_ (about
+  3 tickets down the list, currently testing).
+
 .. _`pre-nathan-holiday`: https://github.com/Electric-Coin-Company/zerocashd/milestones/pre-nathan-holiday
 
 Tickets Closed
