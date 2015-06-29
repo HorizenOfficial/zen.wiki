@@ -27,6 +27,7 @@ Accomplishments
 * Started tracking pre-holiday goals by time-oriented github milestones:
   `pre-nathan-holiday`_
 * Created tickets for the issues that Matt ran into:
+
   - New tickets: `zerocashd #175`_ and `zerocashd #176`_.
   - Some of the issues were already ticketed (and fixed, just not landed):
     `zerocashd #155`_, `zerocashd #159`_, and `zerocashd #160`_.
