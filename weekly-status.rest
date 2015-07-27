@@ -42,6 +42,7 @@ Tasks
   - rebase atop recent bitcoin release.
   - update ``./depends`` build system for transitive zerocash dependencies.
   - fix travis to build downloadable executable.
+  - In the meeting today, 2015-07-27, we decided a realistic deadline for these three goals is around 2014-08-24th, and the week after we'll deploy a testnet).
 
 .. some link targets below:
 
