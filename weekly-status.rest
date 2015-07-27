@@ -36,6 +36,7 @@ Tasks
 
 * Help interview PR Manager candidate.
 * Move forward with hiring Taylor Hornby.
+* Nathan will attend some business meetings w/ Zooko.
 * Fork public zerocash repository and start modifying it:
 
   - rebase atop recent bitcoin release.
