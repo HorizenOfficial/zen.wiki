@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-06-29
+ ZECC Weekly Status for 2015-07-27
 ===================================
 
 This is the engineering status report.
@@ -19,23 +19,12 @@ High-Level Goals
 Friction
 ========
 
-- Daira's on vacation; Nathan has upcoming vacation, June & July will be slow.
+- Daira and Nathan long holidays (now finished).
 
 Accomplishments
 ===============
 
-* Started tracking pre-holiday goals by time-oriented github milestones:
-  `pre-nathan-holiday`_
-* Created tickets for the issues that Matt ran into:
-
-  - New tickets: `zerocashd #175`_ and `zerocashd #176`_.
-  - Some of the issues were already ticketed (and fixed, just not landed):
-    `zerocashd #155`_, `zerocashd #159`_, and `zerocashd #160`_.
-
-* Started cleaning up the queue of tickets to land, see `Tasks`_ (about
-  3 tickets down the list, currently testing).
-
-.. _`pre-nathan-holiday`: https://github.com/Electric-Coin-Company/zerocashd/milestones/pre-nathan-holiday
+* Returned from holiday.
 
 Tickets Closed
 --------------
@@ -45,45 +34,11 @@ None.
 Tasks
 =====
 
-* Close a documentation ticket for devs who come aboard while I'm
-  on holiday:
+* Fork public zerocash repository and start modifying it:
 
-  * `zerocashd #177`_
-
-* Land a long queue of tidy branches:
-
-  #. `zerocashd #163`_
-  #. `zerocashd #154`_
-  #. `zerocashd #75`_
-  #. `zerocashd #151`_
-  #. `zerocashd #155`_
-  #. `zerocashd #159`_
-  #. `zerocashd #160`_
-
-* Fix these bug tickets (then land them, easiest to hardest):
-
-  * `zerocashd #176`_
-  * `zerocashd #175`_
-  * `zerocashd #169`_
-
-* Create clean PRs for the branch Matt's building.
-* These should all close after final cleanup and pair review:
-
-  - **6 week old** Run the system tests against ``zc.v0.10.0.latest``
-    and ``zc.v0.10.1.latest``. `zerocashd #75`_
-  - **Completed** Get Travis to run the system tests for us.
-
+  - rebase atop recent bitcoin release.
+  - update ``./depends`` build system for transitive zerocash dependencies.
+  - fix travis to build downloadable executable.
 
 .. some link targets below:
 
-.. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
-.. _`zerocashd #155`: https://github.com/Electric-Coin-Company/zerocashd/issues/155
-.. _`zerocashd #159`: https://github.com/Electric-Coin-Company/zerocashd/issues/159
-.. _`zerocashd #160`: https://github.com/Electric-Coin-Company/zerocashd/issues/160
-.. _`zerocashd #175`: https://github.com/Electric-Coin-Company/zerocashd/issues/175
-.. _`zerocashd #176`: https://github.com/Electric-Coin-Company/zerocashd/issues/176
-.. _`zerocashd #154`: https://github.com/Electric-Coin-Company/zerocashd/issues/154
-.. _`zerocashd #163`: https://github.com/Electric-Coin-Company/zerocashd/issues/163
-.. _`zerocashd #151`: https://github.com/Electric-Coin-Company/zerocashd/issues/151
-.. _`zerocashd #169`: https://github.com/Electric-Coin-Company/zerocashd/issues/169
-.. _`zerocashd #177`: https://github.com/Electric-Coin-Company/zerocashd/issues/177

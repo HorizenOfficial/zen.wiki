@@ -1633,4 +1633,85 @@ Tasks
 
 .. some link targets below:
 
-.. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
+
+
+ ZECC Weekly Status for 2015-06-29
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+High-Level Goals
+----------------
+
+* Build and setup continuous integration.
+* Technical roadmap / feature scheduling.
+* Hire more engineers.
+
+Friction
+--------
+
+- Daira's on vacation; Nathan has upcoming vacation, June & July will be slow.
+
+Accomplishments
+---------------
+
+* Started tracking pre-holiday goals by time-oriented github milestones:
+  `pre-nathan-holiday`_
+* Created tickets for the issues that Matt ran into:
+
+  - New tickets: `zerocashd #175`_ and `zerocashd #176`_.
+  - Some of the issues were already ticketed (and fixed, just not landed):
+    `zerocashd #155`_, `zerocashd #159`_, and `zerocashd #160`_.
+
+* Started cleaning up the queue of tickets to land, see `Tasks`_ (about
+  3 tickets down the list, currently testing).
+
+.. _`pre-nathan-holiday`: https://github.com/Electric-Coin-Company/zerocashd/milestones/pre-nathan-holiday
+
+Tickets Closed
+~~~~~~~~~~~~~~
+
+None.
+
+Tasks
+-----
+
+* Close a documentation ticket for devs who come aboard while I'm
+  on holiday:
+
+  * `zerocashd #177`_
+
+* Land a long queue of tidy branches:
+
+  #. `zerocashd #163`_
+  #. `zerocashd #154`_
+  #. `zerocashd #75`_
+  #. `zerocashd #151`_
+  #. `zerocashd #155`_
+  #. `zerocashd #159`_
+  #. `zerocashd #160`_
+
+* Fix these bug tickets (then land them, easiest to hardest):
+
+  * `zerocashd #176`_
+  * `zerocashd #175`_
+  * `zerocashd #169`_
+
+* Create clean PRs for the branch Matt's building.
+* These should all close after final cleanup and pair review:
+
+  - **6 week old** Run the system tests against ``zc.v0.10.0.latest``
+    and ``zc.v0.10.1.latest``. `zerocashd #75`_
+  - **Completed** Get Travis to run the system tests for us.
+
+
+.. some link targets below:
+
+.. _`zerocashd #175`: https://github.com/Electric-Coin-Company/zerocashd/issues/175
+.. _`zerocashd #176`: https://github.com/Electric-Coin-Company/zerocashd/issues/176
+.. _`zerocashd #177`: https://github.com/Electric-Coin-Company/zerocashd/issues/177.. _`zerocashd #177`: https://github.com/Electric-Coin-Company/zerocashd/issues/177
