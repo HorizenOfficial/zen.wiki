@@ -1715,3 +1715,52 @@ Tasks
 .. _`zerocashd #175`: https://github.com/Electric-Coin-Company/zerocashd/issues/175
 .. _`zerocashd #176`: https://github.com/Electric-Coin-Company/zerocashd/issues/176
 .. _`zerocashd #177`: https://github.com/Electric-Coin-Company/zerocashd/issues/177.. _`zerocashd #177`: https://github.com/Electric-Coin-Company/zerocashd/issues/177
+
+
+
+ ZECC Weekly Status for 2015-07-27
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+High-Level Goals
+----------------
+
+* Build and setup continuous integration.
+* Technical roadmap / feature scheduling.
+* Hire more engineers.
+
+Friction
+--------
+
+- Daira and Nathan long holidays (now finished).
+
+Accomplishments
+---------------
+
+* Returned from holiday.
+
+Tickets Closed
+~~~~~~~~~~~~~~
+
+None.
+
+Tasks
+-----
+
+* Help interview PR Manager candidate.
+* Move forward with hiring Taylor Hornby.
+* Nathan will attend some business meetings w/ Zooko.
+* Fork public zerocash repository and start modifying it:
+
+  - rebase atop recent bitcoin release.
+  - update ``./depends`` build system for transitive zerocash dependencies.
+  - fix travis to build downloadable executable.
+  - In the meeting today, 2015-07-27, we decided a realistic deadline for these three goals is around 2014-08-24th, and the week after we'll deploy a testnet).
+
+.. some link targets below:

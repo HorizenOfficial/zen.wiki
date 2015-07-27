@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-07-27
+ ZECC Weekly Status for 2015-08-03
 ===================================
 
 This is the engineering status report.
@@ -19,12 +19,12 @@ High-Level Goals
 Friction
 ========
 
-- Daira and Nathan long holidays (now finished).
+- Nathan involved in business meetings (some non-ZECC LA stuff).
 
 Accomplishments
 ===============
 
-* Returned from holiday.
+…
 
 Tickets Closed
 --------------
