@@ -34,6 +34,8 @@ None.
 Tasks
 =====
 
+* Help interview PR Manager candidate.
+* Move forward with hiring Taylor Hornby.
 * Fork public zerocash repository and start modifying it:
 
   - rebase atop recent bitcoin release.
