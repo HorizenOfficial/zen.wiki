@@ -37,6 +37,7 @@ Accomplishments
     - We'll update public libzerocash and zerocashd repositories to point to the ZECC zerocashd repository as the canonical successor.
     - Note: In this scheme future updates to libzerocash should be PRs against ZECC's zerocashd repository!
 
+* Daira and Nathan discussed what kind of iterative development process we'd like to adopt as we begin hiring more engineers.
 
 Tickets Closed
 --------------
