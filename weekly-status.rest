@@ -24,7 +24,19 @@ Friction
 Accomplishments
 ===============
 
-…
+* Nathan, Zooko, Eran, and Andrew interviewed PR Manager candidate.
+* Nathan negotiated start date / role for Taylor Hornby (new engineer); still legal blockers in the offer?
+* [Friction] Nathan spend Thursday on non-ZECC business meeting.
+* Incorporating published zerocashd/libzerocash:
+
+  + Daira and Nathan examined their code state,
+  + Then we made a short roadmap of how to incorporate them:
+
+    - ZECC will port over changes to public libzerocash to our repository.
+    - We'll flip the public switch on our repository soonish.
+    - We'll update public libzerocash and zerocashd repositories to point to the ZECC zerocashd repository as the canonical successor.
+    - Note: In this scheme future updates to libzerocash should be PRs against ZECC's zerocashd repository!
+
 
 Tickets Closed
 --------------
@@ -34,15 +46,10 @@ None.
 Tasks
 =====
 
-* Help interview PR Manager candidate.
-* Move forward with hiring Taylor Hornby.
-* Nathan will attend some business meetings w/ Zooko.
-* Fork public zerocash repository and start modifying it:
+* Pair review and land Nathan's work from before his holiday, which is a subset of the `pre-nathan-holiday milestone`_.
+* Complete the `pre-nathan-holiday milestone`_ tickets.
 
-  - rebase atop recent bitcoin release.
-  - update ``./depends`` build system for transitive zerocash dependencies.
-  - fix travis to build downloadable executable.
-  - In the meeting today, 2015-07-27, we decided a realistic deadline for these three goals is around 2014-08-24th, and the week after we'll deploy a testnet).
+.. _`pre-nathan-holiday milestone`: https://github.com/Electric-Coin-Company/zerocashd/milestones/pre-nathan-holiday
 
 .. some link targets below:
 
