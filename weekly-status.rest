@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-08-03
+ ZECC Weekly Status for 2015-08-10
 ===================================
 
 This is the engineering status report.
@@ -19,38 +19,46 @@ High-Level Goals
 Friction
 ========
 
-- Nathan involved in business meetings (some non-ZECC LA stuff).
+- low
 
 Accomplishments
 ===============
 
-* Nathan, Zooko, Eran, and Andrew interviewed PR Manager candidate.
-* Nathan negotiated start date / role for Taylor Hornby (new engineer); still legal blockers in the offer?
-* [Friction] Nathan spend Thursday on non-ZECC business meeting.
-* Incorporating published zerocashd/libzerocash:
+* Daira and Nathan landed a bunch of pre-holiday work onto ``zc.v0.10.0.latest``.
+* Started work on `zerocashd #187`_, which is the (superficial) cause
+  of regressions against upstream.  (Fixing this would make Travis-CI
+  turn green.)
+* Discovered three distinct issues from starting on `zerocashd #187`_
+  and split them up:
 
-  + Daira and Nathan examined their code state,
-  + Then we made a short roadmap of how to incorporate them:
+  - `zerocashd #187`_
+  - `zerocashd #190`_
+  - `zerocashd #191`_
 
-    - ZECC will port over changes to public libzerocash to our repository.
-    - We'll flip the public switch on our repository soonish.
-    - We'll update public libzerocash and zerocashd repositories to point to the ZECC zerocashd repository as the canonical successor.
-    - Note: In this scheme future updates to libzerocash should be PRs against ZECC's zerocashd repository!
-
-* Daira and Nathan discussed what kind of iterative development process we'd like to adopt as we begin hiring more engineers.
 
 Tickets Closed
 --------------
 
-None.
+* `zerocashd #75`_
+* `zerocashd #151`_
+* `zerocashd #154`_
+* `zerocashd #163`_
 
 Tasks
 =====
 
-* Pair review and land Nathan's work from before his holiday, which is a subset of the `pre-nathan-holiday milestone`_.
-* Complete the `pre-nathan-holiday milestone`_ tickets.
+* Repair the regressions against upstream.
+* Incorporate the recent public ``libzerocash`` / ``libsnark`` release.
+* Complete the "developer snags" uncovered by pairing with MDG (aka the `pre-nathan-holiday milestone`_ tickets.)
 
 .. _`pre-nathan-holiday milestone`: https://github.com/Electric-Coin-Company/zerocashd/milestones/pre-nathan-holiday
 
 .. some link targets below:
 
+.. _`zerocashd #151`: https://github.com/Electric-Coin-Company/zerocashd/issues/151
+.. _`zerocashd #154`: https://github.com/Electric-Coin-Company/zerocashd/issues/154
+.. _`zerocashd #163`: https://github.com/Electric-Coin-Company/zerocashd/issues/163
+.. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
+.. _`zerocashd #190`: https://github.com/Electric-Coin-Company/zerocashd/issues/190
+.. _`zerocashd #191`: https://github.com/Electric-Coin-Company/zerocashd/issues/191
+.. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
