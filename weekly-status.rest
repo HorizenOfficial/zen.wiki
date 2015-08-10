@@ -39,6 +39,11 @@ Accomplishments
 Tickets Closed
 --------------
 
+**Note:** Closed criteria include: pair reviewed, clean revision history,
+landed on our current dev branch `zc.v0.10.0.latest`_.
+
+.. _`zc.v0.10.0.latest`: https://github.com/Electric-Coin-Company/zerocashd/tree/zc.v0.10.0.latest
+
 * `zerocashd #75`_ - *Create an automated system test which launches nodes, mines basecoin, then mints/pours*
 * `zerocashd #151`_ - *run test suite on 0.10.0 rebase branch*
 * `zerocashd #154`_ - *Set up Travis CI for zerocashd.*
