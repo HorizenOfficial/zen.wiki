@@ -31,22 +31,23 @@ Accomplishments
 * Discovered three distinct issues from starting on `zerocashd #187`_
   and split them up:
 
-  - `zerocashd #187`_
-  - `zerocashd #190`_
-  - `zerocashd #191`_
+  - `zerocashd #187`_ - *Fix a memory access violation uncovered by upstream tests in travis.*
+  - `zerocashd #190`_ - *Re-enable genesis block validity checking code, then make our genesis block valid.*
+  - `zerocashd #191`_ - *Fix ``merkle_block_1`` unit test regression.*
 
 
 Tickets Closed
 --------------
 
-* `zerocashd #75`_
-* `zerocashd #151`_
-* `zerocashd #154`_
-* `zerocashd #163`_
+* `zerocashd #75`_ - *Create an automated system test which launches nodes, mines basecoin, then mints/pours*
+* `zerocashd #151`_ - *run test suite on 0.10.0 rebase branch*
+* `zerocashd #154`_ - *Set up Travis CI for zerocashd.*
+* `zerocashd #163`_ - *Replace `get-libsnark` with appropriate `./depends` package installation info.*
 
 Tasks
 =====
 
+* ☆☆☆ Welcome Taylor Hornby and start ramping him up on ZC engineering.
 * Repair the regressions against upstream.
 * Incorporate the recent public ``libzerocash`` / ``libsnark`` release.
 * Complete the "developer snags" uncovered by pairing with MDG (aka the `pre-nathan-holiday milestone`_ tickets.)
