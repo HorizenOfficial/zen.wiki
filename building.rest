@@ -45,18 +45,21 @@ For the system test, you need python:
 Build Process
 =============
 
-Currently, the nicest-to-use branch has not landed on our canonical dev
-branch. Checkout the the current nices-to-use branch as follows:
+Checkout the latest dev branch [#]_ and then build it as follows:
 
 .. code:: bash
 
-    $ git clone --branch 'zc.v0.10.0.ticket75.atop163.messy' 'git@github.com/Electric-Coin-Company/zerocashd'
+    $ git clone 'git@github.com/Electric-Coin-Company/zerocashd'
     $ cd zerocashd
     $ ./zcutil/build.sh
 
 This requires network use (to fetch all dependency sources) and
 builds all transitive dependencies, then builds ``./src/bitcoind`` and
-``./src/bitcoin-cli``
+``./src/bitcoin-cli``. This takes something around 30-45 minutes,
+anecdotally.
+
+.. [#] Our "canonical dev branch" is always named ``zc.*.latest``, where
+       ``*`` is some upstream Bitcoin version which we've rebased atop.
 
 Non-debian-like Platforms
 -------------------------
@@ -77,6 +80,14 @@ exercises the Mint and Pour code provided proper parameters are passed in:
 
     $ ./qa/zerocash/zc-system-test.py
 
+After you run this, there are two means of verifying it's success or
+failure: the exit status of ``zc-system-test.py`` and the log of node 0,
+which lives in ``~/.zc-system-test/0/stdout.log``.
+
+The goal, currently, is to determine if each of a Mint and Pour
+transaction occurred and no relevant errors seem to have occurred.
+(This is a pretty minimal bar of validation checking! Needs improvement.)
+
 
 Upstream Tests
 --------------
@@ -87,15 +98,27 @@ There are some upstream automated tests; but one of these fails on Travis:
 
     $ make check
 
+Search for the `regression v. upstream`_ label on github to see known
+regressions for these tests.
+
+.. _`regression v. upstream`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=is%3Aopen+is%3Aissue+label%3A%22regression+v.+upstream%22
+
 Manual Testing
 --------------
 
 The system test, ``./qa/zerocash/zc-system-test.py``, creates two node
 configurations in ``~/.zc-system-test/0`` and ``~/.zc-system-test/1``.
 
-You can start these nodes manually by passing those paths as node directories to ``bitcoind``, then interacting with them using ``bitcoin-cli``.
+You can start these nodes manually by passing those paths as node
+directories to ``bitcoind``, then interacting with them using
+``bitcoin-cli``.
 
 **FIXME:** Provide commandline examples of the above.
+
+**FIXME:** Why not hack ``zc-system-test.py`` so that it can optionally
+leave the nodes running allowing the user to interact with them after
+the test. (Or make a separate tool for launching the nodes in that
+configuration.)
 
 Improvements
 ============
@@ -103,7 +126,7 @@ Improvements
 If you follow these instructions and hit any snags, please ping
 ``nathan@leastauthority.com``.
 
-In the not-too-distant future, I hope this page will go away since the
+In the Glorious Future™, I hope this page will go away since the
 build instructions will be identical to upstream and users can follow
 the README.
 
