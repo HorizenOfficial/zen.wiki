@@ -15,8 +15,8 @@ current goals.
 High-Level Goals
 ================
 
-Accomplished Goals
-------------------
+Completed Goals
+---------------
 
 * Rebase academic prototype to recent upstream; automate build process.
 * Continuous Integration Support (build, unittest, ``zc-system-test.py``)
