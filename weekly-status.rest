@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-08-10
+ ZECC Weekly Status for 2015-08-17
 ===================================
 
 This is the engineering status report.
@@ -9,32 +9,42 @@ For previous status updates, see the [[weekly status archives]].
 To understand the purpose and editorial conventions, read
 [[about the weekly status]].
 
+**Update:** The `High-Level Goals`_ section now tracks accomplished and
+current goals.
+
 High-Level Goals
 ================
 
-* Build and setup continuous integration.
-* Technical roadmap / feature scheduling.
-* Hire more engineers.
+Accomplished Goals
+------------------
 
-Friction
-========
+* Rebase academic prototype to recent upstream; automate build process.
+* Continuous Integration Support (build, unittest, ``zc-system-test.py``)
 
-- low
+  **Caveat:** It's difficult to view the results due to access controls.
+  Once the repo is public, the build pages will become public urls.
+
+Current Goals
+-------------
+
+* Make it easy for new devs to clone, build, and test (automated and interactively) the zerocashd codebase.  (Caveats: debian/ubuntu only, no gui, buggy...)
+
+  **Github Milestone:** `Fix new dev snags`_
+
+* Hire more engineers (?), and a PR/Marketing specialist.
+
+.. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
+
+Upcoming Goals
+--------------
+
+* Set up a persistent dev test grid (pre-alpha, non-public).
+* Coordinate with PR/Marketing plan to prepare the public alpha.
 
 Accomplishments
 ===============
 
-* Daira and Nathan landed a bunch of pre-holiday work onto ``zc.v0.10.0.latest``.
-* Started work on `zerocashd #187`_, which is the (superficial) cause
-  of regressions against upstream.  (Fixing this would make Travis-CI
-  turn green.)
-* Discovered three distinct issues from starting on `zerocashd #187`_
-  and split them up:
-
-  - `zerocashd #187`_ - *Fix a memory access violation uncovered by upstream tests in travis.*
-  - `zerocashd #190`_ - *Re-enable genesis block validity checking code, then make our genesis block valid.*
-  - `zerocashd #191`_ - *Fix ``merkle_block_1`` unit test regression.*
-
+…
 
 Tickets Closed
 --------------
@@ -64,7 +74,10 @@ Tasks
 .. _`zerocashd #151`: https://github.com/Electric-Coin-Company/zerocashd/issues/151
 .. _`zerocashd #154`: https://github.com/Electric-Coin-Company/zerocashd/issues/154
 .. _`zerocashd #163`: https://github.com/Electric-Coin-Company/zerocashd/issues/163
-.. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
-.. _`zerocashd #190`: https://github.com/Electric-Coin-Company/zerocashd/issues/190
-.. _`zerocashd #191`: https://github.com/Electric-Coin-Company/zerocashd/issues/191
 .. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75
+
+Friction
+========
+
+None.
+

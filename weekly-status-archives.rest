@@ -1821,3 +1821,70 @@ Tasks
 .. _`pre-nathan-holiday milestone`: https://github.com/Electric-Coin-Company/zerocashd/milestones/pre-nathan-holiday
 
 .. some link targets below:
+
+
+
+ ZECC Weekly Status for 2015-08-10
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+High-Level Goals
+----------------
+
+* Build and setup continuous integration.
+* Technical roadmap / feature scheduling.
+* Hire more engineers.
+
+Friction
+--------
+
+- low
+
+Accomplishments
+---------------
+
+* Daira and Nathan landed a bunch of pre-holiday work onto ``zc.v0.10.0.latest``.
+* Started work on `zerocashd #187`_, which is the (superficial) cause
+  of regressions against upstream.  (Fixing this would make Travis-CI
+  turn green.)
+* Discovered three distinct issues from starting on `zerocashd #187`_
+  and split them up:
+
+  - `zerocashd #187`_ - *Fix a memory access violation uncovered by upstream tests in travis.*
+  - `zerocashd #190`_ - *Re-enable genesis block validity checking code, then make our genesis block valid.*
+  - `zerocashd #191`_ - *Fix ``merkle_block_1`` unit test regression.*
+
+
+Tickets Closed
+~~~~~~~~~~~~~~
+
+**Note:** Closed criteria include: pair reviewed, clean revision history,
+landed on our current dev branch `zc.v0.10.0.latest`_.
+
+
+* `zerocashd #75`_ - *Create an automated system test which launches nodes, mines basecoin, then mints/pours*
+* `zerocashd #151`_ - *run test suite on 0.10.0 rebase branch*
+* `zerocashd #154`_ - *Set up Travis CI for zerocashd.*
+* `zerocashd #163`_ - *Replace `get-libsnark` with appropriate `./depends` package installation info.*
+
+Tasks
+-----
+
+* ☆☆☆ Welcome Taylor Hornby and start ramping him up on ZC engineering.
+* Repair the regressions against upstream.
+* Incorporate the recent public ``libzerocash`` / ``libsnark`` release.
+* Complete the "developer snags" uncovered by pairing with MDG (aka the `pre-nathan-holiday milestone`_ tickets.)
+
+
+.. some link targets below:
+
+.. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
+.. _`zerocashd #190`: https://github.com/Electric-Coin-Company/zerocashd/issues/190
+.. _`zerocashd #191`: https://github.com/Electric-Coin-Company/zerocashd/issues/191
+.. _`zerocashd #75`: https://github.com/Electric-Coin-Company/zerocashd/issues/75

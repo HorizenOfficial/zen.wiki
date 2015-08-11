@@ -3,19 +3,17 @@
 =========================
 
 The [[weekly status]] page should be a written record which is presented
-in the weekly status meeting. It drives the initial agenda before the
-open-ended brainstorm section of the meeting.
+in the weekly status meeting. It's specific to engineering and excludes
+business, science, and other topics
 
-There are top-level sections for *Business*, *Engineering*, and
-*Science* updates. Each has the same substructure: *High-Level Goals*,
+There are top-level sections for *High-Level Goals*,
 *Accomplishments*, *Tasks*, and *Friction*.
 
 High-Level Goals
 ================
 
 Try to keep few current goals in the spirit of *One Thing At A Time*
-aka *OTAAT*.  Whenever new goals appear or old goals are removed, make
-this explicit!
+aka *OTAAT*.  There is a list of accomplished goals, and current goals.
 
 Accomplishments and Tasks
 =========================
@@ -34,5 +32,8 @@ Friction is anything that may impede progress from scheduling crunches,
 holidays, health/emotional/familial issues, organizational hangups,
 etc…  It may be anticipated future events or retrospective.  It's
 good for everyone to have a heads up to anticipate slower progress.
-Sometimes others can help out.  Finally, it helps remind us of one
-another's human needs.
+Sometimes others can help out.
+
+Finally, it helps remind us of one another's human needs, and avoid the
+common problem of overly stuffy or uninviting engineering shops.
+
