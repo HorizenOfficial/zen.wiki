@@ -50,21 +50,18 @@ about missing dependencies.)
 Build Process
 =============
 
-Checkout the latest dev branch [#]_ and then build it as follows:
+Clone the repository then build it as follows:
 
 .. code:: bash
 
     $ git clone 'git@github.com/Electric-Coin-Company/zerocashd'
     $ cd zerocashd
-    $ ./zcutil/build.sh
+    $ time ./zcutil/build.sh
 
 This requires network use (to fetch all dependency sources) and
 builds all transitive dependencies, then builds ``./src/bitcoind`` and
 ``./src/bitcoin-cli``. This takes something around 30-45 minutes,
 anecdotally.
-
-.. [#] Our "canonical dev branch" is always named ``zc.*.latest``, where
-       ``*`` is some upstream Bitcoin version which we've rebased atop.
 
 Non-debian-like Platforms
 -------------------------
