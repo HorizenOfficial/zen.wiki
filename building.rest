@@ -36,22 +36,16 @@ remember to remove any newly created ssh keys from your github account
 Build Tools
 -----------
 
-You need to install the basic build tools:
+You need to install git, the basic build tools, and python (for the system test):
 
 .. code:: bash
 
-    $ sudo apt-get install build-essential libgtest-dev libc6-dev m4 autoconf libtool ncurses-dev unzip
+    $ sudo apt-get install build-essential libgtest-dev libc6-dev m4 autoconf libtool ncurses-dev unzip git python
 
 Note: You shouldn't need to install *any* dependencies. These should all
 be fetched and built by the build process. (If this is not true work
 around it by installing dependencies with apt-get, and file tickets
 about missing dependencies.)
-
-For the system test, you need python:
-
-.. code:: bash
-
-    $ sudo apt-get install python
 
 Build Process
 =============
