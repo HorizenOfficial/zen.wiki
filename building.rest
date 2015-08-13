@@ -22,6 +22,17 @@ generate a key:
 -and then paste the pubkey into your github's list of accepted pubkeys
 at: https://github.com/settings/ssh
 
+**Note:** If you do not want to grant the virtual machine guest access to
+your github account, you can create a custom github user merely for the
+purpose of gaining read access to ``zerocashd``. To do so, please name the
+user ``zecc-builder-<N>`` where ``N`` is the smallest unclaimed integer or
+your name, then bug Nathan to add that user to the ``zc-builders`` group.
+
+**Note:** Once the repository becomes public, no form of authentication
+(thus ssh access) will be necessary. Once the repository becomes public,
+remember to remove any newly created ssh keys from your github account
+(or custom github "builder" accounts).
+
 Build Tools
 -----------
 
