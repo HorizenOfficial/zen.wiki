@@ -223,6 +223,20 @@ Let's call those ``COIN1`` and ``COIN2`` environment variables, then:
 
 .. _`zc-system-test.py lines 54-68`: https://github.com/Electric-Coin-Company/zerocashd/blob/37c1aad1ba9f3cd47de6d6245ea9625b6fdf2c0b/qa/zerocash/zc-system-test.py#L54
 
+Other Tips
+~~~~~~~~~~
+
+Hopefully you can revert all network state to the starting condition
+simply by removing (or moving aside) ``~/.zc-system-test``, then
+re-running the system test.
+
+.. code:: bash
+
+    $ mv --backup=numbered ~/.zc-system-test ~/.OLD-zc-system-test
+
+I like to save every state with these backups in case I want to
+retroactively compare them.
+
 Improvements
 ============
 
@@ -232,4 +246,3 @@ If you follow these instructions and hit any snags, please ping
 In the Glorious Future™, I hope this page will go away since the
 build instructions will be identical to upstream and users can follow
 the README.
-
