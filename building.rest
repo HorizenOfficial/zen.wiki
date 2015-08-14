@@ -40,7 +40,9 @@ You need to install git, the basic build tools, and python (for the system test)
 
 .. code:: bash
 
-    $ sudo apt-get install build-essential libgtest-dev libc6-dev m4 autoconf libtool ncurses-dev unzip git python
+    $ sudo apt-get install \
+        build-essential pkg-config libgtest-dev libc6-dev m4 \
+        autoconf libtool ncurses-dev unzip git python
 
 Note: You shouldn't need to install *any* dependencies. These should all
 be fetched and built by the build process. (If this is not true work
