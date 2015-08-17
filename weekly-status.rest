@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-08-17
+ ZECC Weekly Status for 2015-08-24
 ===================================
 
 This is the engineering status report.
@@ -8,9 +8,6 @@ For previous status updates, see the [[weekly status archives]].
 
 To understand the purpose and editorial conventions, read
 [[about the weekly status]].
-
-**Update:** The `High-Level Goals`_ section now tracks accomplished and
-current goals.
 
 High-Level Goals
 ================
@@ -44,7 +41,7 @@ Upcoming Goals
 Accomplishments
 ===============
 
-* Nathan stepped through the process of build/install/test on an ubuntu vm.
+…
 
 Tickets Closed
 --------------
@@ -54,19 +51,12 @@ landed on our current dev branch `zc.v0.10.0.latest`_.
 
 .. _`zc.v0.10.0.latest`: https://github.com/Electric-Coin-Company/zerocashd/tree/zc.v0.10.0.latest
 
-* `zerocashd #176`_ - *Disable Qt in configure call in ./zcutil/build.sh until Qt is fixed.*
-
-Tickets ready for review
-~~~~~~~~~~~~~~~~~~~~~~~~
-
-* `zerocashd #177`_ - *Update wiki / docs for new developers / testers with current setup.*
-* `zerocashd #186`_ - *Tell travis to pull all tags before running build/tests.*
-* `zerocashd #193`_ - *Fix zerocoin{pour,mint} parameter parsing.*
-
+…
 
 Tasks
 =====
 
+* Feature Triage Meeting.
 * ☆☆☆ Welcome Taylor Hornby and start ramping him up on ZC engineering.
 * ☆☆☆ Feature Triage meeting.
 * Pair with Taylor, Matt, Ian, Daira, and others on a build & test party.
@@ -90,7 +80,3 @@ Friction
 
 None.
 
-.. _`zerocashd #176`: https://github.com/Electric-Coin-Company/zerocashd/issues/176
-.. _`zerocashd #177`: https://github.com/Electric-Coin-Company/zerocashd/issues/177
-.. _`zerocashd #186`: https://github.com/Electric-Coin-Company/zerocashd/issues/186
-.. _`zerocashd #193`: https://github.com/Electric-Coin-Company/zerocashd/issues/193
