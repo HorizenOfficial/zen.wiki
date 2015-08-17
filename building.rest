@@ -87,7 +87,9 @@ Do this in each shell which needs to run any bitcoin related binary (such as sys
 directory (where ``.git`` lives). If not, replace that with the absolute
 path, since various subprocesses will have different working directories.
 
-**Background:** `zerocashd #175` should remove this step.
+**Background:** `zerocashd #175`_ should remove this step.
+
+.. _`zerocashd #175`: https://github.com/Electric-Coin-Company/zerocashd/issues/175
 
 Quick Build Check
 -----------------
