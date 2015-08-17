@@ -246,3 +246,4 @@ If you follow these instructions and hit any snags, please ping
 In the Glorious Future™, I hope this page will go away since the
 build instructions will be identical to upstream and users can follow
 the README.
+.. _`zerocashd #175`: https://github.com/Electric-Coin-Company/zerocashd/issues/175
