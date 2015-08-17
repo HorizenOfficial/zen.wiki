@@ -44,7 +44,7 @@ Upcoming Goals
 Accomplishments
 ===============
 
-…
+* Nathan stepped through the process of build/install/test on an ubuntu vm.
 
 Tickets Closed
 --------------
@@ -55,6 +55,14 @@ landed on our current dev branch `zc.v0.10.0.latest`_.
 .. _`zc.v0.10.0.latest`: https://github.com/Electric-Coin-Company/zerocashd/tree/zc.v0.10.0.latest
 
 * `zerocashd #176`_ - *Disable Qt in configure call in ./zcutil/build.sh until Qt is fixed.*
+
+Tickets ready for review
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* `zerocashd #177`_ - *Update wiki / docs for new developers / testers with current setup.*
+* `zerocashd #186`_ - *Tell travis to pull all tags before running build/tests.*
+* `zerocashd #193`_ - *Fix zerocoin{pour,mint} parameter parsing.*
+
 
 Tasks
 =====
@@ -78,3 +86,6 @@ Friction
 None.
 
 .. _`zerocashd #176`: https://github.com/Electric-Coin-Company/zerocashd/issues/176
+.. _`zerocashd #177`: https://github.com/Electric-Coin-Company/zerocashd/issues/177
+.. _`zerocashd #186`: https://github.com/Electric-Coin-Company/zerocashd/issues/186
+.. _`zerocashd #193`: https://github.com/Electric-Coin-Company/zerocashd/issues/193
