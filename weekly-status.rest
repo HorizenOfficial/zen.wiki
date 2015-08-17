@@ -68,11 +68,16 @@ Tasks
 =====
 
 * ☆☆☆ Welcome Taylor Hornby and start ramping him up on ZC engineering.
+* ☆☆☆ Feature Triage meeting.
 * Pair with Taylor, Matt, Ian, Daira, and others on a build & test party.
 * Complete the tickets in `Fix new dev snags`_ which will lead to better
   documentation and more accessibility of the codebase.
 * Pair on unit tests for Pour verification w/ Daira, and maybe Andrew,
   Zooko, and others.
+
+Punting to later
+----------------
+
 * Repair the regressions against upstream.
 * Incorporate the recent public ``libzerocash`` / ``libsnark`` release.
 
