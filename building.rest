@@ -157,6 +157,17 @@ To invoke the system test:
 
     $ ./qa/zerocash/zc-system-test.py
 
+**Note:** One common failure is if you skipped the `LD path snag`_
+section.
+
+**Note:** Currently this process fails due to `zerocashd #206`_.
+If you see ``error: {"code":-26,"message":"16:
+mandatory-script-verify-flag-failed (unknown error)"}``, that's probably
+#206.
+
+**Note:** If you see any line of the stdout beginning with ``error:``
+that's probably ``bitcoin-cli`` noticing a failure, so there's either
+a ticket or we need a new ticket.
 
 Upstream Tests
 --------------
@@ -261,4 +272,4 @@ If you follow these instructions and hit any snags, please ping
 In the Glorious Future™, I hope this page will go away since the
 build instructions will be identical to upstream and users can follow
 the README.
-.. _`zerocashd #175`: https://github.com/Electric-Coin-Company/zerocashd/issues/175
+.. _`zerocashd #206`: https://github.com/Electric-Coin-Company/zerocashd/issues/206
