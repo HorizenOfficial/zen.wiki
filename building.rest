@@ -66,6 +66,7 @@ and update it, then build:
 .. code:: bash
 
     $ cd zerocashd
+    $ git fetch
     $ git checkout zc.v0.10.0.latest
     $ git pull --ff-only
     $ make clean
