@@ -60,6 +60,21 @@ Clone the repository then build it as follows:
     $ cd zerocashd
     $ time ./zcutil/build.sh
 
+**Note:** If you already had a checkout, then switch to our dev branch
+and update it, then build:
+
+.. code:: bash
+
+    $ cd zerocashd
+    $ git checkout zc.v0.10.0.latest
+    $ git pull --ff-only
+    $ make clean
+    $ time ./zcutil/build.sh
+
+**Note:** Doing this latter process does not clean previous ``./depends``
+build state, which is probably okay (and saves time) but there's some
+chance of weirdness there.
+
 This requires network use (to fetch all dependency sources) and
 builds all transitive dependencies, then builds ``./src/bitcoind`` and
 ``./src/bitcoin-cli``. This takes something around 30-45 minutes,
