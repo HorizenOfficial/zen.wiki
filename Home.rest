@@ -6,6 +6,13 @@ A wiki for everything related to Zerocash design and implementation.
 Please keep in mind that this repository may eventually become public,
 including its revision history.
 
+Getting Started
+---------------
+
+To use the software, start with the [[building]] and testing instructions.
+
+Developer information lives on the [[dev]] page.
+
 Background
 ----------
 
@@ -27,127 +34,3 @@ Design Goals
   is a usability goal as well as an engineering and security goal.
 * Develop and maintain an implementation that's amenable to source and
   revision history auditing.
-
-Code Management
----------------
-
-We achieve our design goals primarily through this codebase as a
-reference implementation. This repository is a fork of `bitcoin core`_
-and our implementation is a set of git commits on top of upstream
-Bitcoin releases.
-
-Tags and Branches
-~~~~~~~~~~~~~~~~~
-
-Our git branches and tags always follow this schema:
-
-::
-
-    zc.<UPSTREAM TAG>.<ZC DETAIL>
-
-Some example branches are:
-
-::
-
-    zc.v0.11.1.latest
-    zc.v0.10.0.ticket163.zc-depends
-
-The parts of this schema are as follows:
-
-``zc.``
-  Our git branches and tags always begin with the prefix ``zc.``. The
-  goal is to disambiguate our branches/tags from upstream within the
-  same repository. (This is predicated on upstream not using that prefix.)
-
-``<UPSTREAM TAG>``
-  All of our changes are commits on top of an upstream core release
-  tag. This field is the literal tag.
-
-``<ZC DETAIL>``
-  This contains our specific stuff, and there are two cases:
-
-  * ``latest`` is the most recent "development" branch based on the
-    given upstream release. As we transition to newer upstream releases,
-    older ``zc.<OLD UPSTREAM TAG>.latest`` branches will become dormant
-    and contain a subset of our newer development changes.
-  * ``ticket<NNN>.<BRANCH NAME>.<REBASE NUMBER>`` is a ticket-specific
-    branch described in `Ticket Branches`_.
-
-Ticket Branches
-+++++++++++++++
-
-A ticket branch has the following schema:
-
-::
-
-    zc.<UPSTREAM TAG>.ticket<NNN>.<BRANCH NAME>.<REBASE NUMBER>
-
-The parts are described as follows:
-
-``<UPSTREAM TAG>``
-  Described above.
-
-``<NNN>```
-  The github issue number. There may be multiple branches for the same
-  ticket number, and never multiple tickets for a given ticket branch.
-
-``<BRANCH NAME>``
-  This is a concise descriptive field specific to the branch. Whereas
-  an issue ticket title may describe a problem (eg: *signrawtransaction
-  crashes*), a branch name should describe the commit contents, eg:
-  ``add-null-ptr-check``.
-
-``<REBASE NUMBER>``
-  This is ``0`` until the branch is rebased, then it increments. See
-  `Rebasing Policy`_ below.
-
-Rebasing Policy
-+++++++++++++++
-
-The Mantra: *Whenever we rebase, we use a new distinct branch name.*
-
-This achieves the invariant that *any pull is always a fast-forward*
-(at least for our own branches). In other words, you can always pass
-``--ff-only`` to ``git pull`` and this should always succeed.
-
-The tradeoff is that you may remain on "an old branch" unless you manually
-checkout a new branch. We feel this trade-off is acceptable.
-
-Renaming Conventions
-````````````````````
-Our development branches have the form ``zc.<UPSTREAM TAG>.latest``,
-and when they are rebased, the new branch has a new name, since the
-``<UPSTREAM TAG>`` field has changed. For example ``zc.v0.10.0.latest``
-may be rebased to a new upstream release and the new branch
-``zc.v0.11.2.latest``.
-
-Ticket branches have a ``<REBASE NUMBER>`` suffix, and *every time*
-these are rebased, this number increments. Notice that sometimes the
-``<UPSTREAM TAG>`` may also change, and other times it does not. Here
-are some example branch names for two different rebases:
-
-::
-
-  zc.v0.10.0.ticket1234.fix-thingy.3
-  zc.v0.10.0.ticket1234.fix-thingy.4
-  zc.v0.11.4.ticket1234.fix-thingy.5
-
-Releases
---------
-
-… **FIXME:** Find our convention for this in the relevant ticket(s).
-
-Getting Started
-===============
-
-First, follow the [[building]] and testing instructions.
-
-
-Misc Notes
-==========
-
-These are historical, probably bit-rotted, but also probably full of
-important nuggets:
-
-* `Notes from the Boulder Hack Fest <https://github.com/Electric-Coin-Company/design-docs/blob/master/20141119-ZECC-meeting-notes.txt>`_
-* `zdep Google group <https://groups.google.com/forum/#!forum/zdep>`_ (requires login)
