@@ -29,19 +29,63 @@ Current Goals
   **Github Milestone:** `Fix new dev snags`_
 
 * Hire more engineers (?), and a PR/Marketing specialist.
+* **new:** Feature Triage. Distinguish between:
+
+  - *certainly a 1.0 feature*,
+  - *certainly not a 1.0 feature*, and
+  - *this feature proposal requires more analysis*.
 
 .. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
 
 Upcoming Goals
 --------------
 
+* **New** Road map.
 * Set up a persistent dev test grid (pre-alpha, non-public).
 * Coordinate with PR/Marketing plan to prepare the public alpha.
 
 Accomplishments
 ===============
 
-…
+* Mobile Support brainstorm:
+
+  - Matt and Andrew brainstormed various approaches to supporting
+    mobile clients,
+  - From "change nothing and run a full node on a mobile phone" to many
+    different protocol change tradeoffs.
+  - ZECC still needs to incorporate this into our Feature Triage.
+  - This "feature cluster" could be important for distinguishing us from
+    Bitcoin and preserving our privacy features for end-users, but the
+    trade-offs might also be complex or high risk.
+
+* We had a big "build and test" party.
+
+  - Only 1 of 4 non-engineering-team participants succeeded without snags.
+  - The others ran into three common issues:
+
+    + Network issues downloading the dependencies.
+    + Tried to pull and build from a previous checkout, and something
+      about that did not work well (maybe the build system changes
+      between branches? stale build state?).
+    + Old operating system (specifically old g++).
+
+  - "Success" means running into the `zerocashd #206`_ bug. :-<
+  - One lesson for Nathan was to account for pulls/updates from old
+    codebases (the instructions only worked "from scratch").
+  - Relatedly, having confidence that we can ``make clean; git checkout
+    $FOO; ./zcutil/build.sh`` could be nice, especially after our
+    dependencies settle down.
+
+* We started Feature Triage, but spent most of the allotted time settling
+  on our conventions and process moving forward.
+* Some new engineering process:
+
+  - We'll now have a regular weekly meeting to track "current milestone
+    progress".
+  - We now have pairing sessions for each of the three pairs.
+  - Still needed: a roadmap + an iterative milestone execution process.
+
+* Further progress on `Fix new dev snags`_.
 
 Tickets Closed
 --------------
@@ -51,19 +95,24 @@ landed on our current dev branch `zc.v0.10.0.latest`_.
 
 .. _`zc.v0.10.0.latest`: https://github.com/Electric-Coin-Company/zerocashd/tree/zc.v0.10.0.latest
 
-…
+* `zerocashd #177`_ *Update wiki / docs for new developers / testers with current setu*
+* `zerocashd #186`_ *Tell travis to pull all tags before running build/tests.*
+* `zerocashd #193`_ *Fix zerocoin{pour,mint} parameter parsing.*
+* `zerocashd #198`_ *Build fails on my Debian 8 VM*
 
 Tasks
 =====
 
-* Feature Triage Meeting.
-* ☆☆☆ Welcome Taylor Hornby and start ramping him up on ZC engineering.
-* ☆☆☆ Feature Triage meeting.
-* Pair with Taylor, Matt, Ian, Daira, and others on a build & test party.
-* Complete the tickets in `Fix new dev snags`_ which will lead to better
-  documentation and more accessibility of the codebase.
-* Pair on unit tests for Pour verification w/ Daira, and maybe Andrew,
-  Zooko, and others.
+* Feature Triage meeting.
+* Close out `Fix new dev snags`_.
+* Begin roadmap based on Feature Triage output.
+* Bonus (currently not in a roadmap):
+  - extend the system test to Pour the output of a Pour (to exercise
+    Pour input verification true positive).
+  - extend the system test to Pour, then modify a byte of the output,
+    then attempt to use that as a Pour input (to exercise Pour input
+    verification true negative).
+  - explore writing unit tests for to cover the same as above.
 
 Punting to later
 ----------------
@@ -80,3 +129,8 @@ Friction
 
 None.
 
+.. _`zerocashd #177`: https://github.com/Electric-Coin-Company/zerocashd/issues/177
+.. _`zerocashd #186`: https://github.com/Electric-Coin-Company/zerocashd/issues/186
+.. _`zerocashd #193`: https://github.com/Electric-Coin-Company/zerocashd/issues/193
+.. _`zerocashd #198`: https://github.com/Electric-Coin-Company/zerocashd/issues/198
+.. _`zerocashd #206`: https://github.com/Electric-Coin-Company/zerocashd/issues/206
