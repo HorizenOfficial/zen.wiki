@@ -118,7 +118,7 @@ are some example branch names for two different rebases:
 Releases
 ========
 
-Releases of zerocashd will have version numbers of the following form:
+Zerocash release tags will take the following form:
 
 ::
 
@@ -130,7 +130,7 @@ The parts are:
   Described above.
 
 ``<N>``
-  The zerocash revision. This number resets to zero every time ``<UPSTREAM TAG>`` changes, and increments with each new zerocash release.
+  The zerocash revision. This number resets to zero every time ``<UPSTREAM TAG>`` changes, and increments with each new zerocash release upon the same ``<UPSTREAM TAG>``.
 
 Misc Notes
 ==========
