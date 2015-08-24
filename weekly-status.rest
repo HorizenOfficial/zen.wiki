@@ -29,7 +29,7 @@ Current Goals
   **Github Milestone:** `Fix new dev snags`_
 
 * Hire more engineers (?), and a PR/Marketing specialist.
-* **new:** Feature Triage. Distinguish between:
+* **New:** Feature Triage. Distinguish between:
 
   - *certainly a 1.0 feature*,
   - *certainly not a 1.0 feature*, and
@@ -40,7 +40,7 @@ Current Goals
 Upcoming Goals
 --------------
 
-* **New** Road map.
+* **New:** Road map.
 * Set up a persistent dev test grid (pre-alpha, non-public).
 * Coordinate with PR/Marketing plan to prepare the public alpha.
 
@@ -114,8 +114,8 @@ Tasks
     verification true negative).
   - explore writing unit tests for to cover the same as above.
 
-Punting to later
-----------------
+Postponed
+---------
 
 * Repair the regressions against upstream.
 * Incorporate the recent public ``libzerocash`` / ``libsnark`` release.
