@@ -118,7 +118,19 @@ are some example branch names for two different rebases:
 Releases
 ========
 
-… **FIXME:** Find our convention for this in the relevant ticket(s).
+Releases of zerocashd will have version numbers of the following form:
+
+::
+
+    zc.<UPSTREAM TAG>.z<N>
+
+The parts are:
+
+``<UPSTREAM TAG>``
+  Described above.
+
+``<N>``
+  The zerocash revision. This number resets to zero every time ``<UPSTREAM TAG>`` changes, and increments with each new zerocash release.
 
 Misc Notes
 ==========
