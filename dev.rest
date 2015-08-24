@@ -32,7 +32,7 @@ Some example branches are:
 ::
 
     zc.v0.11.1.latest
-    zc.v0.10.0.ticket163.zc-depends
+    zc.v0.10.0.ticket197.python3-compat.0
 
 The parts of this schema are as follows:
 
@@ -69,7 +69,7 @@ The parts are described as follows:
 ``<UPSTREAM TAG>``
   Described above.
 
-``<NNN>```
+``<NNN>``
   The github issue number. There may be multiple branches for the same
   ticket number, and never multiple tickets for a given ticket branch.
 
