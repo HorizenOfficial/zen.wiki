@@ -132,6 +132,13 @@ The parts are:
 ``<N>``
   The zerocash revision. This number resets to zero every time ``<UPSTREAM TAG>`` changes, and increments with each new zerocash release upon the same ``<UPSTREAM TAG>``.
 
+
+Commit messages
+===============
+
+Commit messages should contain enough information in the first line to be able to scan a list of patches and identify which one is being searched for. Do not use "auto-close" keywords -- tickets should be closed manually. The auto-close keywords are "close[ds]", "resolve[ds]", and "fix(e[ds])?".
+
+
 Misc Notes
 ==========
 
