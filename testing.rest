@@ -1,4 +1,4 @@
-First build as described at [wiki:building].
+First build as described at [building].
 
 
 System Test
