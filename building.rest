@@ -132,7 +132,7 @@ Can you run the binaries?
 Testing
 =======
 
-See [wiki:testing].
+See [[testing]].
 
 
 Improvements
