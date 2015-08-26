@@ -1,5 +1,45 @@
 First build as described at [[building]].
 
+Testing
+=======
+
+LD path snag
+------------
+
+Do this in each shell which needs to run any bitcoin related binary (such as system tests):
+
+.. code:: bash
+
+    $ export LD_LIBRARY_PATH="$(pwd)/depends/x86_64-unknown-linux-gnu/lib/"
+
+**Note:** The ``$(pwd)`` assumes you are still in the base git working
+directory (where ``.git`` lives). If not, replace that with the absolute
+path, since various subprocesses will have different working directories.
+
+**Background:** `zerocashd #175 <https://github.com/Electric-Coin-Company/zerocashd/issues/175>`_ should remove this step.
+
+Quick Build Check
+-----------------
+
+Can you run the binaries?
+
+.. code:: bash
+
+    $ ./src/bitcoin-cli -version
+    Bitcoin Core RPC client version v0.10.0.0-d55800d
+
+    $ ./src/bitcoind -version
+    Bitcoin Core Daemon version v0.10.0.0-d55800d
+    Copyright (C) 2009-2015 The Bitcoin Core Developers
+
+    This is experimental software.
+
+    Distributed under the MIT software license, see the accompanying file COPYING
+    or <http://www.opensource.org/licenses/mit-license.php>.
+
+    This product includes software developed by the OpenSSL Project for use in the
+    OpenSSL Toolkit <https://www.openssl.org/> and cryptographic software written
+    by Eric Young and UPnP software written by Thomas Bernard.
 
 System Test
 -----------
