@@ -1,8 +1,5 @@
 First build as described at [[building]].
 
-Testing
-=======
-
 LD path snag
 ------------
 
