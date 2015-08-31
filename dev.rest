@@ -115,6 +115,31 @@ are some example branch names for two different rebases:
   zc.v0.10.0.ticket1234.fix-thingy.4
   zc.v0.11.4.ticket1234.fix-thingy.5
 
+Review Process
+--------------
+
+When you believe a ticket is ready for review, add the `review-needed label`_.
+
+A different person from the "implementor" or "ticket fixer" should review
+the ticket and either close it if accepted, or comment any objections.
+
+Often for tickets to be closed they must modify the repository, and in
+that case they must use (at least one) github pull request. PRs have
+distinct issue numbers, so please add a cross-link in a comment on the PR.
+
+When PRs are accepted, use github's automatic merge button.
+
+**FIXME:** If a PR is ready for a merge, and another PR is also ready
+to merge atop the same ancestor, then one reviewer clicks the first
+merge button.  What happens to the second merge button?  What does it do?
+If it doesn't do the "right thing", we need to figure that out here.
+
+Our goal for the revision history is that each merge happens on the
+``*.latest`` dev branch, and it merges a single linear set of commits
+which address a single issue.
+
+.. _`review-needed label`: https://github.com/Electric-Coin-Company/zerocashd/labels/review-needed
+
 Releases
 ========
 
