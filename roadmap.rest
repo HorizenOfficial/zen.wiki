@@ -1,0 +1,82 @@
+=========
+ Roadmap
+=========
+
+**FIXME:** This has too many words. Nuke many words. Also, rename it, since it's about Feature Triage conventions/process.
+
+Make sure to read our [[Home#Background]] and [[Home#Design Goals]].
+
+.. contents::
+
+Feature Selection
+=================
+
+Note that our [[Home#Design Goals]] weigh features (which aren't in
+upstream Bitcoin) as very costly.
+
+We use github labels to track our feature selection decisions. Every
+feature should have the `feature-related`_ label. Additionally, every
+such ticket should eventually have exactly one of the following labels,
+which we call *Feature Selection labels*:
+
+* `feature in 1.0`_ - These are features we are committed to.
+* `feature maybe in 1.0`_ - These are features which require more analysis
+  before we decide to commit to them or not. *By default* we *will not*
+  incorporate these features.
+* `feature not in 1.0`_ - These are features which we certainly will
+  not have in 1.0. There are some features which we *really would like*
+  in this category, which hopefully can be deployed in post-1.0.
+
+Tickets which have `feature-related`_ but *none* of the three Feature
+Selection labels is "to-be triaged category". Here is a query for that
+category:
+
+* `features to be triaged`_
+
+We've already cleared the initial glut of feature proposals from a long
+brainstorming phase. Now this query should have few tickets at any given
+time, and we have a process to check this query every week.
+
+.. _`features to be triaged`: https://github.com/Electric-Coin-Company/zerocashd/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Afeature-related+-label%3A%22feature+in+1.0%22+-label%3A%22feature+maybe+in+1.0%22+-label%3A%22feature+not+in+1.0%22
+
+Any ticket which has more than one Feature Selection label is in an
+incoherent state.
+
+Triage Process
+--------------
+
+Our triage process is how we move from the brainstorm phase to defining
+what ZCoin 1.0 will be, as well as how to spend our time and money on
+development work.
+
+There's a bootstrapping problem, since it takes time to decide what to
+spend our time on. For this reason we have two feature triage processes:
+a "quick pass triage" process and a more in depth feature-specific
+evaluation process.
+
+Quick Pass Triage
+~~~~~~~~~~~~~~~~~
+
+All of us, in real time, iterate through all tickets in the `features to
+be triaged`_ query, and for each one, decide which of the three Feature
+Selection labels to give it.
+
+Placing it in `feature maybe in 1.0`_ is the most conservative option,
+*but* it is costly in terms of future decision making process. Secondly,
+placing a feature in `feature not in 1.0`_ is conservative and typically
+safe and saves us time (especially after a long and fruitful brainstorming
+phase).
+
+Feature-Specific Evaluation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Features in the `feature maybe in 1.0`_ category require specific
+evaluation, which should be spelled out in the ticket. The result of
+the evaluation should be added in a ticket comment, and then the ticket
+should be re-entered into the `features to be triaged`_ query.
+
+The result of evaluation should either include a sketch of a feasible
+design and an estimate of implementation difficulty (dev time, cognitive
+load) *or* it should describe some blockers in design, or an educated
+guest that the difficulty is too high.
+
