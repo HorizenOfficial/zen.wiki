@@ -21,6 +21,13 @@ Completed Goals
   **Caveat:** It's difficult to view the results due to access controls.
   Once the repo is public, the build pages will become public urls.
 
+* **New:** Feature Triage. Distinguished between `feature in 1.0`_, `feature
+  maybe in 1.0`_, and `feature not in 1.0`_.
+
+.. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
+.. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20maybe%20in%201.0
+.. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20not%20in%201.0
+
 Current Goals
 -------------
 
@@ -29,11 +36,6 @@ Current Goals
   **Github Milestone:** `Fix new dev snags`_
 
 * Hire more engineers (?), and a PR/Marketing specialist.
-* Feature Triage. Distinguish between:
-
-  - *certainly a 1.0 feature*,
-  - *certainly not a 1.0 feature*, and
-  - *this feature proposal requires more analysis*.
 
 .. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
 
@@ -66,9 +68,15 @@ Accomplishments
    - This is an example of a drawback of the current design, and we'd
      like to reevaluate the design, see `zerocashd #68`_.
 
-.. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
-.. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20maybe%20in%201.0
-.. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20not%20in%201.0
+Tangential Accomplishments
+--------------------------
+
+* Wrote a proposal to improve a stochastic model of Bitcoin transaction
+  processing load, might collaborate with Conner Fromknecht, an MIT Grad
+  student on a presentation for Scaling Bitcoin.
+* Brainstorming proposals for Scaling Bitcoin presentations specific to
+  privacy issues around scalability w/ Zooko, Andrew, Matt, Peter Todd,
+  and others.
 
 Tickets Closed
 --------------
