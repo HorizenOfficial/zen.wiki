@@ -35,8 +35,6 @@ Current Goals
 
   **Github Milestone:** `Fix new dev snags`_
 
-* Hire more engineers (?), and a PR/Marketing specialist.
-
 .. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
 
 Upcoming Goals
