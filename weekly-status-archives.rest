@@ -2113,4 +2113,4 @@ Friction
 None.
 
 .. _`zerocashd #198`: https://github.com/Electric-Coin-Company/zerocashd/issues/198
-.. _`zerocashd #206`: https://github.com/Electric-Coin-Company/zerocashd/issues/206.. _`zerocashd #206`: https://github.com/Electric-Coin-Company/zerocashd/issues/206
+.. _`zerocashd #206`: https://github.com/Electric-Coin-Company/zerocashd/issues/206
