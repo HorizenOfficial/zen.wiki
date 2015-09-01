@@ -95,6 +95,10 @@ This achieves the invariant that *any pull is always a fast-forward*
 The tradeoff is that you may remain on "an old branch" unless you manually
 checkout a new branch. We feel this trade-off is acceptable.
 
+`This article`_ explains the differences between merge-based workflows and rebase-based workflows.
+
+.. _`This article`: https://www.atlassian.com/git/tutorials/merging-vs-rebasing/summary/
+
 Renaming Conventions
 ++++++++++++++++++++
 
