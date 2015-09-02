@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-08-31
+ ZECC Weekly Status for 2015-09-07
 ===================================
 
 This is the engineering status report.
@@ -21,11 +21,10 @@ Completed Goals
   **Caveat:** It's difficult to view the results due to access controls.
   Once the repo is public, the build pages will become public urls.
 
-* **New:** Feature Triage. Distinguished between `feature in 1.0`_, `feature
+* Feature Triage. Distinguished between `feature in 1.0`_, `feature
   maybe in 1.0`_, and `feature not in 1.0`_.
 
 .. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
-.. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20maybe%20in%201.0
 .. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20not%20in%201.0
 
 Current Goals
@@ -47,34 +46,14 @@ Upcoming Goals
 Accomplishments
 ===============
 
-#. Completed Feature Triage, and now we have these categories:
-
-   * `feature in 1.0`_ - These are features we are committed to.
-   * `feature maybe in 1.0`_ - These are features which require more analysis
-     before we decide to commit to them or not. *By default* we *will not*
-     incorporate these features.
-   * `feature not in 1.0`_ - These are features which we certainly will
-
-#. Fixed `zerocashd #206`_ which was due to a relatively superficial
-   API change in script processing.
-#. The fix to `zerocashd #206`_ exposes `zerocashd #91`_:
-
-   - This is a deeper, thornier issue in state tracking for transactions
-     which has changed across upstream versions.
-   - We need to make sure the magic constant ``always_spendable_txid``
-     is consistently used everywhere.
-   - This is an example of a drawback of the current design, and we'd
-     like to reevaluate the design, see `zerocashd #68`_.
+…
 
 Tangential Accomplishments
 --------------------------
 
-* Wrote a proposal to improve a stochastic model of Bitcoin transaction
-  processing load, might collaborate with Conner Fromknecht, an MIT Grad
-  student on a presentation for Scaling Bitcoin.
-* Brainstorming proposals for Scaling Bitcoin presentations specific to
-  privacy issues around scalability w/ Zooko, Andrew, Matt, Peter Todd,
-  and others.
+* Miscommunicated about a stochastic modeling project, collaborator
+  submitted a proposal, so I may be on the hook for that, even though
+  last week we agreed I should not split my attention. Sa la vie.
 
 Tickets Closed
 --------------
@@ -84,11 +63,7 @@ landed on our current dev branch `zc.v0.10.0.latest`_.
 
 .. _`zc.v0.10.0.latest`: https://github.com/Electric-Coin-Company/zerocashd/tree/zc.v0.10.0.latest
 
-* `zerocashd #206`_ - *Fix ``mandatory-script-verify-flag-failed`` error.*
-* `zerocashd #205`_ - *Travis test command "exited with 2"*
-* `zerocashd #197`_ - *Tests fail to run on Arch Linux*
-* `zerocashd #159`_ - *Re-enable the VerifyScript call in wallet.cpp.*
-* `zerocashd #155`_ - *Re-enable Pour integrity verification.*
+…
 
 Tasks
 =====
@@ -119,10 +94,4 @@ Friction
 
 None.
 
-.. _`zerocashd #155`: https://github.com/Electric-Coin-Company/zerocashd/issues/155
-.. _`zerocashd #159`: https://github.com/Electric-Coin-Company/zerocashd/issues/159
-.. _`zerocashd #197`: https://github.com/Electric-Coin-Company/zerocashd/issues/197
-.. _`zerocashd #205`: https://github.com/Electric-Coin-Company/zerocashd/issues/205
-.. _`zerocashd #206`: https://github.com/Electric-Coin-Company/zerocashd/issues/206
-.. _`zerocashd #68`: https://github.com/Electric-Coin-Company/zerocashd/issues/68
 .. _`zerocashd #91`: https://github.com/Electric-Coin-Company/zerocashd/issues/91
