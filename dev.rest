@@ -136,7 +136,7 @@ If ``.latest`` is extremely active, this workflow is not guaranteed to terminate
 
 To merge, you must **never click the GitHub merge button**. The merge button does the wrong thing in case a rebase is necessary.
 
-The purpose of the ``--no-ff`` flag is to ensure that branches get merged with a merge commit with two parents. The first parent is the old ``.latest`` branch, and the second parent is the feature branch you made your changes on.
+The purpose of the ``--no-ff`` flag is to ensure that branches get merged with a merge commit with two parents. The first parent is the old ``.latest`` branch, and the second parent is the feature branch you made your changes on. Without the ``--no-ff`` flag, git would do a fast-forward merge, and the resulting history would be completely flat (not something we want).
 
 Review Process
 -----------------
