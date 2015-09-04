@@ -130,7 +130,7 @@ which address a single issue. This is accomplished through the following workflo
 2. Make your changes on that branch.
 3. Submit a pull request between that branch and the ``.latest`` for review.
 4. If the review fails, go back to step 2 (no rebasing, no new branch, no new pull request).
-5. If the review passes, check if you need to rebase the branch. If you do, then rebase and go back to step (3). If you don't, then merge with the ``--no-ff`` flag into ``.latest``.
+5. If the review passes, check if you need to rebase the branch. If you do, then rebase and go back to step 3. If you don't, then merge with the ``--no-ff`` flag into ``.latest``.
 
 To merge, you must **never click the GitHub merge button**. The merge button does the wrong thing in case a rebase is necessary.
 
