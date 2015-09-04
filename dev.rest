@@ -122,7 +122,9 @@ are some example branch names for two different rebases:
 Workflow
 --------------
 
-The process from beginning to work on an issue through your changes being merged looks like this:
+Our goal for the revision history is that each merge happens on the
+``*.latest`` dev branch, and it merges a single linear set of commits
+which address a single issue. This is accomplished through the following workflow:
 
 1. Create a new ``.0`` feature branch for your changes.
 2. Make your changes on that branch.
@@ -130,7 +132,7 @@ The process from beginning to work on an issue through your changes being merged
 4. If the review fails, go back to step 2 (no rebasing, no new branch, no new pull request).
 5. If the review passes, check if you need to rebase the branch. If you do, then rebase and go back to step (3). If you don't, then merge with the ``--no-ff`` flag into ``.latest``.
 
-To merge, you must never click the GitHub merge button. The merge button does the wrong thing in case a rebase is necessary.
+To merge, you must **never click the GitHub merge button**. The merge button does the wrong thing in case a rebase is necessary.
 
 Review Process
 -----------------
@@ -142,11 +144,7 @@ the ticket and either close it if accepted, or comment any objections.
 
 Often for tickets to be closed they must modify the repository, and in
 that case they must use (at least one) github pull request. PRs have
-distinct issue numbers, so please add a cross-link in a comment on the PR.
-
-Our goal for the revision history is that each merge happens on the
-``*.latest`` dev branch, and it merges a single linear set of commits
-which address a single issue.
+distinct issue numbers, so please add a cross-link in a comment on the PR. Comments specific to the code changes should go into the pull request. Anything else should go into the issue ticket.
 
 .. _`review-needed label`: https://github.com/Electric-Coin-Company/zerocashd/labels/review-needed
 
