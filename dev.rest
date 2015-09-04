@@ -130,9 +130,13 @@ which address a single issue. This is accomplished through the following workflo
 2. Make your changes on that branch.
 3. Submit a pull request between that branch and the ``.latest`` for review.
 4. If the review fails, go back to step 2 (no rebasing, no new branch, no new pull request).
-5. If the review passes, check if you need to rebase the branch. If you do, then rebase and go back to step 3. If you don't, then merge with the ``--no-ff`` flag into ``.latest``.
+5. If the review passes, check if you need to rebase the branch. If you do, then rebase and go back to step 6. If you don't, then merge with the ``--no-ff`` flag into ``.latest``.
+
+If ``.latest`` is extremely active, this workflow is not guaranteed to terminate. If you find yourself having to rebase over and over, let the other engineers know so they can prioritize your pull request.
 
 To merge, you must **never click the GitHub merge button**. The merge button does the wrong thing in case a rebase is necessary.
+
+The purpose of the ``--no-ff`` flag is to ensure that branches get merged with a merge commit with two parents. The first parent is the old ``.latest`` branch, and the second parent is the feature branch you made your changes on.
 
 Review Process
 -----------------
