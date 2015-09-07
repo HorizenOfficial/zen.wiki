@@ -15,8 +15,7 @@ Note that our [[Home#Design Goals]] weigh features (which aren't in
 upstream Bitcoin) as very costly.
 
 We use github labels to track our feature selection decisions. Every
-feature should have the `feature-related`_ label. Additionally, every
-such ticket should eventually have exactly one of the following labels,
+feature ticket should eventually have exactly one of the following labels,
 which we call *Feature Selection labels*:
 
 * `feature in 1.0`_ - These are features we are committed to.
@@ -27,20 +26,19 @@ which we call *Feature Selection labels*:
   not have in 1.0. There are some features which we *really would like*
   in this category, which hopefully can be deployed in post-1.0.
 
-Tickets which have `feature-related`_ but *none* of the three Feature
-Selection labels is "to-be triaged category". Here is a query for that
-category:
+Tickets which need to be categorized as above should be placed in the "Feature Triage queue" which is represented with the `needs prioritization`_ label.
 
-* `features to be triaged`_
+* features to be triaged: `needs prioritization`_ label.
 
 We've already cleared the initial glut of feature proposals from a long
 brainstorming phase. Now this query should have few tickets at any given
 time, and we have a process to check this query every week.
 
-.. _`features to be triaged`: https://github.com/Electric-Coin-Company/zerocashd/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Afeature-related+-label%3A%22feature+in+1.0%22+-label%3A%22feature+maybe+in+1.0%22+-label%3A%22feature+not+in+1.0%22
+.. _`needs prioritization`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+prioritization%22
 
 Any ticket which has more than one Feature Selection label is in an
-incoherent state.
+incoherent state, as well as any which also have the `needs
+prioritization`_ label.
 
 Triage Process
 --------------
