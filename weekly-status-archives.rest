@@ -2241,3 +2241,98 @@ None.
 .. _`zerocashd #205`: https://github.com/Electric-Coin-Company/zerocashd/issues/205
 .. _`zerocashd #68`: https://github.com/Electric-Coin-Company/zerocashd/issues/68
 .. _`zerocashd #91`: https://github.com/Electric-Coin-Company/zerocashd/issues/91.. _`zerocashd #91`: https://github.com/Electric-Coin-Company/zerocashd/issues/91
+
+
+
+ ZECC Weekly Status for 2015-09-07
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+High-Level Goals
+----------------
+
+Completed Goals
+~~~~~~~~~~~~~~~
+
+* Rebase academic prototype to recent upstream; automate build process.
+* Continuous Integration Support (build, unittest, ``zc-system-test.py``)
+
+  **Caveat:** It's difficult to view the results due to access controls.
+  Once the repo is public, the build pages will become public urls.
+
+* Feature Triage. Distinguished between `feature in 1.0`_, `feature
+  maybe in 1.0`_, and `feature not in 1.0`_.
+
+
+Current Goals
+~~~~~~~~~~~~~
+
+* Make it easy for new devs to clone, build, and test (automated and interactively) the zerocashd codebase.  (Caveats: debian/ubuntu only, no gui, buggy...)
+
+  **Github Milestone:** `Fix new dev snags`_
+
+
+Upcoming Goals
+~~~~~~~~~~~~~~
+
+* Road map.
+* Set up a persistent dev test grid (pre-alpha, non-public).
+* Coordinate with PR/Marketing plan to prepare the public alpha.
+
+Accomplishments
+---------------
+
+…
+
+Tangential Accomplishments
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* Miscommunicated about a stochastic modeling project, collaborator
+  submitted a proposal, so I may be on the hook for that, even though
+  last week we agreed I should not split my attention. Sa la vie.
+
+Tickets Closed
+~~~~~~~~~~~~~~
+
+**Note:** Closed criteria include: pair reviewed, clean revision history,
+landed on our current dev branch `zc.v0.10.0.latest`_.
+
+
+…
+
+Tasks
+-----
+
+* Close out `Fix new dev snags`_, especially `zerocashd #91`_.
+* Begin roadmap based on Feature Triage output.
+
+Postponed
+~~~~~~~~~
+
+* Repair the regressions against upstream.
+* Incorporate the recent public ``libzerocash`` / ``libsnark`` release.
+* Automated Pour Tests:
+
+  - extend the system test to Pour the output of a Pour (to exercise
+    Pour input verification true positive).
+  - extend the system test to Pour, then modify a byte of the output,
+    then attempt to use that as a Pour input (to exercise Pour input
+    verification true negative).
+  - explore writing unit tests for to cover the same as above.
+
+
+.. some link targets below:
+
+
+Friction
+--------
+
+None.
+
+.. _`zerocashd #91`: https://github.com/Electric-Coin-Company/zerocashd/issues/91
