@@ -2335,4 +2335,85 @@ Friction
 
 None.
 
-.. _`zerocashd #91`: https://github.com/Electric-Coin-Company/zerocashd/issues/91
+
+
+ ZECC Weekly Status for 2015-09-07
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+High-Level Goals
+----------------
+
+Completed Goals
+~~~~~~~~~~~~~~~
+
+* Rebase academic prototype to recent upstream; automate build process.
+* Continuous Integration Support (build, unittest, ``zc-system-test.py``)
+
+  **Caveat:** It's difficult to view the results due to access controls.
+  Once the repo is public, the build pages will become public urls.
+
+* Feature Triage. Distinguished between `feature in 1.0`_,
+  `feature maybe in 1.0`_, and `feature not in 1.0`_.
+
+
+Current Goals
+~~~~~~~~~~~~~
+
+* Make it easy for new devs to clone, build, and test (automated and interactively) the zerocashd codebase.  (Caveats: debian/ubuntu only, no gui, buggy...)
+
+  **Github Milestone:** `Fix new dev snags`_
+
+* Set up a persistent dev test grid (pre-alpha, non-public).
+
+  **Github Milestone:** `testnet and automated tests`_
+
+* **New:** Improve testing of the "Pour critical path".
+
+
+Upcoming Goals
+~~~~~~~~~~~~~~
+
+* Road map.
+* Coordinate with PR/Marketing plan to prepare the public alpha.
+
+Accomplishments
+---------------
+
+* Almost completed the current milestone. A single blocker discovered:
+  `zerocashd #226`_ within ``libzerocash``.
+* Added a "work-around" flag to system test: It's possible to execute
+  the system test to completion using "dummy Pours" which skip proof
+  generation.
+* Created a new milestone: `testnet and automated tests`_ due 2015-09-21.
+
+.. _`testnet and automated tests`: https://github.com/Electric-Coin-Company/zerocashd/milestones
+
+Tasks
+-----
+
+* Close out `Fix new dev snags`_, especially `zerocashd #91`_.
+* Begin `testnet and automated tests`_.
+* Tangential: Scaling Bitcoin presentations/facilitation.
+
+Postponed
+~~~~~~~~~
+
+* Repair the regressions against upstream.
+* Incorporate the recent public ``libzerocash`` / ``libsnark`` release.
+
+.. some link targets below:
+
+
+Friction
+--------
+
+None.
+
+.. _`zerocashd #226`: https://github.com/Electric-Coin-Company/zerocashd/issues/226.. _`zerocashd #226`: https://github.com/Electric-Coin-Company/zerocashd/issues/226

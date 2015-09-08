@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-09-07
+ ZECC Weekly Status for 2015-09-14
 ===================================
 
 This is the engineering status report.
@@ -38,7 +38,7 @@ Current Goals
 
   **Github Milestone:** `testnet and automated tests`_
 
-* **New:** Improve testing of the "Pour critical path".
+* Improve testing of the "Pour critical path".
 
 .. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
 
@@ -51,14 +51,7 @@ Upcoming Goals
 Accomplishments
 ===============
 
-* Almost completed the current milestone. A single blocker discovered:
-  `zerocashd #226`_ within ``libzerocash``.
-* Added a "work-around" flag to system test: It's possible to execute
-  the system test to completion using "dummy Pours" which skip proof
-  generation.
-* Created a new milestone: `testnet and automated tests`_ due 2015-09-21.
-
-.. _`testnet and automated tests`: https://github.com/Electric-Coin-Company/zerocashd/milestones
+…
 
 Tasks
 =====
@@ -82,4 +75,3 @@ Friction
 None.
 
 .. _`zerocashd #91`: https://github.com/Electric-Coin-Company/zerocashd/issues/91
-.. _`zerocashd #226`: https://github.com/Electric-Coin-Company/zerocashd/issues/226
