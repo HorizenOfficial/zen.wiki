@@ -34,13 +34,17 @@ Current Goals
 
   **Github Milestone:** `Fix new dev snags`_
 
+* Set up a persistent dev test grid (pre-alpha, non-public).
+
+  **Github Milestone:** `testnet and automated tests`_
+
+* **New:** Improve testing of the "Pour critical path".
+
 .. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
 
 Upcoming Goals
 --------------
 
-* Set up a persistent dev test grid (pre-alpha, non-public).
-* **New:** Improve testing of the "Pour critical path".
 * Road map.
 * Coordinate with PR/Marketing plan to prepare the public alpha.
 
