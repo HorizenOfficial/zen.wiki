@@ -21,8 +21,8 @@ Completed Goals
   **Caveat:** It's difficult to view the results due to access controls.
   Once the repo is public, the build pages will become public urls.
 
-* Feature Triage. Distinguished between `feature in 1.0`_, `feature
-  maybe in 1.0`_, and `feature not in 1.0`_.
+* Feature Triage. Distinguished between `feature in 1.0`_,
+  `feature maybe in 1.0`_, and `feature not in 1.0`_.
 
 .. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
 .. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20not%20in%201.0
