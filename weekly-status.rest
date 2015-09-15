@@ -94,7 +94,9 @@ Postponed
 Friction
 ========
 
-None.
+Travel to/from Scaling Bitcoin soaked up some work time.
+
+Nathan has a medical appointment this week.
 
 .. _`libsnark #12`: https://github.com/scipr-lab/libsnark/issues/12
 .. _`zerocashd #153`: https://github.com/Electric-Coin-Company/zerocashd/issues/153
