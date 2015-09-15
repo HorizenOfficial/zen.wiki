@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-09-14
+ ZECC Weekly Status for 2015-09-21
 ===================================
 
 This is the engineering status report.
@@ -52,31 +52,7 @@ Upcoming Goals
 Accomplishments
 ===============
 
-* We decided the best fix for `zerocashd #226`_ is to modify ``libsnark``
-  so we filed `libsnark #12`_.
-
-  - One thought here is that some ZECC engineers should pair with Madars
-    or Ale or someone on this fix to diffuse our respective domain
-    knowledge. eg: it would be very valuable for us to learn the
-    build/test process used for ``libsnark`` upstream.
-  - We aren't yet using the latest version of ``libsnark``, and have a
-    separate ticket, `zerocashd #153`_ for that. We should also pair on
-    that, although their ordering may not be strict. (We looked at the
-    latest version of the source and believe it still has the `libsnark
-    #12`_ issue.)
-
-* Extended system test, `zerocashd #227`_:
-
-  - Added submit and mine of the first Pour.
-  - This now fails the txn submission process due to insufficient fees.
-  - Updated the RPC interface and base transaction creation API to take fees.
-  - Updated Pour generation to create a vpub to pay the fees, this is
-    buggy. Hypotheses: int conversion bug in my call; or serialization
-    bug in Pours; or something else.
-
-* Tangential: Scaling Bitcoin presentation/facilitations and lots of
-  good conversations and meetings.
-* Made lunch plans with Alessandro tomorrow (Zooko's invited).
+…
 
 Tasks
 =====
