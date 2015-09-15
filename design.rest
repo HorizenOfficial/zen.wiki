@@ -128,3 +128,8 @@ exceptions we're aware of. Stack them up against the goals.
    * how it stacks up against the goals
    * which exceptions to upstream are necessary
 
+
+Invariant Braindumps
+====================
+
+* Every tx has at least one input or output.
