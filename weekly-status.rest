@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-09-21
+ ZECC Weekly Status for 2015-09-28
 ===================================
 
 This is the engineering status report.
@@ -52,18 +52,7 @@ Upcoming Goals
 Accomplishmented Tasks
 ======================
 
-* `zerocashd #226`_ / `libsnark #12`_: We unblocked on this issue by switching to static linking of libsnark (which we needed to do anyway).
-* `zerocashd #175`_: Statically linking libsnark, seems done, just needs merged.
-* `zerocashd #239`_ / `zerocashd #153`_ : Upgrading to the latest public ``libsnark`` an ``libzerocash`` releases is close to complete.
-* `zerocashd #227`_: This became a "fix all the shit until the system
-  test succeeds" ticket, instead of separate issue tickets.  So far:
-
-  - Extends the system test to submit and mine the first Pour.
-  - Extends pour RPC api to take a fee parameter.
-  - This uncovered a deserialization bug in ``libzerocash`` we fixed internally.
-  - Now Pour signature verification fails, and we know this is because
-    when we rebased we switched signature verification APIs (by
-    necessity).
+…
 
 Upcoming Tasks
 ==============
@@ -82,11 +71,7 @@ Postponed
 Friction
 ========
 
-Travel to/from Scaling Bitcoin soaked up some work time.
-
-Nathan had an urgent/short-notice surgery. Not a major thing, but time
-sensitive correction to previous surgery. Lost a couple days due to
-drugs/pain/sleep.
+Nathan was in a post-surgery state for part of the week.
 
 .. _`libsnark #12`: https://github.com/scipr-lab/libsnark/issues/12
 .. _`zerocashd #153`: https://github.com/Electric-Coin-Company/zerocashd/issues/153
