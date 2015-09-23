@@ -84,7 +84,9 @@ Friction
 
 Travel to/from Scaling Bitcoin soaked up some work time.
 
-Nathan has a medical appointment this week.
+Nathan had an urgent/short-notice surgery. Not a major thing, but time
+sensitive correction to previous surgery. Lost a couple days due to
+drugs/pain/sleep.
 
 .. _`libsnark #12`: https://github.com/scipr-lab/libsnark/issues/12
 .. _`zerocashd #153`: https://github.com/Electric-Coin-Company/zerocashd/issues/153
