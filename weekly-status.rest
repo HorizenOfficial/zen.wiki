@@ -49,24 +49,32 @@ Upcoming Goals
 * Road map.
 * Coordinate with PR/Marketing plan to prepare the public alpha.
 
-Accomplishments
-===============
+Accomplishmented Tasks
+======================
 
-…
+* `zerocashd #226`_ / `libsnark #12`_: We unblocked on this issue by switching to static linking of libsnark (which we needed to do anyway).
+* `zerocashd #175`_: Statically linking libsnark, seems done, just needs merged.
+* `zerocashd #239`_ / `zerocashd #153`_ : Upgrading to the latest public ``libsnark`` an ``libzerocash`` releases is close to complete.
+* `zerocashd #227`_: This became a "fix all the shit until the system
+  test succeeds" ticket, instead of separate issue tickets.  So far:
 
-Tasks
-=====
+  - Extends the system test to submit and mine the first Pour.
+  - Extends pour RPC api to take a fee parameter.
+  - This uncovered a deserialization bug in ``libzerocash`` we fixed internally.
+  - Now Pour signature verification fails, and we know this is because
+    when we rebased we switched signature verification APIs (by
+    necessity).
 
-* Fix `zerocashd #226`_ which would close out `Fix new dev snags`_
-* Fix `zerocashd #227`_ then continue on `testnet and automated tests`_.
+Upcoming Tasks
+==============
+
+* `zerocashd #227`_
+* Set up test servers
 
 Postponed
 ---------
 
 * Repair the regressions against upstream.
-* `zerocashd #153`_: Incorporate the recent public ``libzerocash`` /
-  ``libsnark`` release. (This may be necessary/helpful for
-  `zerocashd #226`_.)
 
 .. some link targets below:
 
@@ -82,3 +90,5 @@ Nathan has a medical appointment this week.
 .. _`zerocashd #153`: https://github.com/Electric-Coin-Company/zerocashd/issues/153
 .. _`zerocashd #226`: https://github.com/Electric-Coin-Company/zerocashd/issues/226
 .. _`zerocashd #227`: https://github.com/Electric-Coin-Company/zerocashd/issues/227
+.. _`zerocashd #175`: https://github.com/Electric-Coin-Company/zerocashd/issues/175
+.. _`zerocashd #239`: https://github.com/Electric-Coin-Company/zerocashd/issues/239
