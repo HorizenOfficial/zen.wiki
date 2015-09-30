@@ -52,13 +52,28 @@ Upcoming Goals
 Accomplishmented Tasks
 ======================
 
-…
+* `zerocashd #227`_:
+
+  - Some bug hunting to find that fee > input amounts.
+  - Some work on making "minimally functional Pour command line":
+    Currently the user cannot specify destination addresses nor amounts.
+  - Decided to postpone that work out of this ticket (use
+    ``relaypriority=0`` mode).
+  - Still need to use Pour as input to a second Pour (current test
+    doesn't exercise verifier path).
+
+* Started provisioning a testnet host.
 
 Upcoming Tasks
 ==============
 
-* `zerocashd #227`_
-* Set up test servers
+* `zerocashd #227`_ - Create a second Pour.
+* Deploy testnet.
+* Bonus tasks:
+
+  - Update commandline interface to allow user to specify destinations
+    and amounts.
+  - Add proper fees.
 
 Postponed
 ---------
@@ -73,9 +88,4 @@ Friction
 
 Nathan was in a post-surgery state for part of the week.
 
-.. _`libsnark #12`: https://github.com/scipr-lab/libsnark/issues/12
-.. _`zerocashd #153`: https://github.com/Electric-Coin-Company/zerocashd/issues/153
-.. _`zerocashd #226`: https://github.com/Electric-Coin-Company/zerocashd/issues/226
 .. _`zerocashd #227`: https://github.com/Electric-Coin-Company/zerocashd/issues/227
-.. _`zerocashd #175`: https://github.com/Electric-Coin-Company/zerocashd/issues/175
-.. _`zerocashd #239`: https://github.com/Electric-Coin-Company/zerocashd/issues/239

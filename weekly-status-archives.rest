@@ -2445,9 +2445,6 @@ Completed Goals
 * Feature Triage. Distinguished between `feature in 1.0`_,
   `feature maybe in 1.0`_, and `feature not in 1.0`_.
 
-.. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
-.. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20maybe%20in%201.0
-.. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20not%20in%201.0
 
 Current Goals
 ~~~~~~~~~~~~~
@@ -2462,7 +2459,6 @@ Current Goals
 
 * Improve testing of the "Pour critical path".
 
-.. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
 
 Upcoming Goals
 ~~~~~~~~~~~~~~
@@ -2524,8 +2520,6 @@ Travel to/from Scaling Bitcoin soaked up some work time.
 Nathan has a medical appointment this week.
 
 .. _`libsnark #12`: https://github.com/scipr-lab/libsnark/issues/12
-.. _`zerocashd #153`: https://github.com/Electric-Coin-Company/zerocashd/issues/153
-.. _`zerocashd #226`: https://github.com/Electric-Coin-Company/zerocashd/issues/226
 .. _`zerocashd #227`: https://github.com/Electric-Coin-Company/zerocashd/issues/227
 
 
@@ -2554,9 +2548,6 @@ Completed Goals
 * Feature Triage. Distinguished between `feature in 1.0`_,
   `feature maybe in 1.0`_, and `feature not in 1.0`_.
 
-.. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
-.. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20maybe%20in%201.0
-.. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20not%20in%201.0
 
 Current Goals
 ~~~~~~~~~~~~~
@@ -2571,7 +2562,6 @@ Current Goals
 
 * Improve testing of the "Pour critical path".
 
-.. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
 
 Upcoming Goals
 ~~~~~~~~~~~~~~
@@ -2618,9 +2608,4 @@ Nathan had an urgent/short-notice surgery. Not a major thing, but time
 sensitive correction to previous surgery. Lost a couple days due to
 drugs/pain/sleep.
 
-.. _`libsnark #12`: https://github.com/scipr-lab/libsnark/issues/12
-.. _`zerocashd #153`: https://github.com/Electric-Coin-Company/zerocashd/issues/153
-.. _`zerocashd #226`: https://github.com/Electric-Coin-Company/zerocashd/issues/226
-.. _`zerocashd #227`: https://github.com/Electric-Coin-Company/zerocashd/issues/227
-.. _`zerocashd #175`: https://github.com/Electric-Coin-Company/zerocashd/issues/175
-.. _`zerocashd #239`: https://github.com/Electric-Coin-Company/zerocashd/issues/239
+.. _`zerocashd #239`: https://github.com/Electric-Coin-Company/zerocashd/issues/239.. _`zerocashd #239`: https://github.com/Electric-Coin-Company/zerocashd/issues/239
