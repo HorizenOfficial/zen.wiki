@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-09-28
+ ZECC Weekly Status for 2015-10-05
 ===================================
 
 This is the engineering status report.
@@ -52,17 +52,7 @@ Upcoming Goals
 Accomplishmented Tasks
 ======================
 
-* `zerocashd #227`_:
-
-  - Some bug hunting to find that fee > input amounts.
-  - Some work on making "minimally functional Pour command line":
-    Currently the user cannot specify destination addresses nor amounts.
-  - Decided to postpone that work out of this ticket (use
-    ``relaypriority=0`` mode).
-  - Still need to use Pour as input to a second Pour (current test
-    doesn't exercise verifier path).
-
-* Started provisioning a testnet host.
+…
 
 Upcoming Tasks
 ==============
