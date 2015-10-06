@@ -4,6 +4,8 @@ Zcoin Testnet
 
 This page explains how you can connect to the Zcoin testnet to try mining, sending transactions, etc.
 
+.. contents::
+
 Infrastructure
 =================
 
@@ -31,3 +33,5 @@ All of the daemons run as the ``zcoin`` user. The config files are all stored in
 
 ``<N>`` is the daemon number. ``<start|stop>`` is either ``start`` or ``stop`` depending on what you want it to do.
 
+Connecting to the Testnet
+==========================
