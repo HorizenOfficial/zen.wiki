@@ -10,7 +10,9 @@ Infrastructure
 Overview
 ---------
 
-The ZCoin testnet daemons live on ``zcointest.leastauthority.com``. The following daemons currently exist:
+The ZCoin testnet daemons live on ``zcointest.leastauthority.com``. It is quite likely for the daemons to have crashed and be stopped. If the daemon is not started, and you want to connect, send email either to the zdep mailing list, or to ``taylor@leastauthority.com`` to have it restarted. The daemons run whichever revision of ``zc.v0.10.0.latest`` was last checked out on the server.
+
+The following daemons currently exist:
 
 Daemon 0
 ~~~~~~~~~~
@@ -20,3 +22,12 @@ Daemon 0
 
 Infrastructure Details
 -----------------------
+
+All of the daemons run as the ``zcoin`` user. The config files are all stored in ``/home/zcoin/testnet-data-dirs/<N>`` where ``<N>`` is the daemon number. For starting and stopping the daemons, there is a script called ``daemon-manage.sh`` in the ``zcoin`` user's home directory. Its usage is:
+
+.. code:: bash
+
+    ./daemon-manage.sh <N> <start|stop>
+
+``<N>`` is the daemon number. ``<start|stop>`` is either ``start`` or ``stop`` depending on what you want it to do.
+
