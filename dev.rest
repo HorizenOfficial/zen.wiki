@@ -201,8 +201,8 @@ Here is the script:
 
 .. code:: bash
 
-#!/bin/bash
-
+    #!/bin/bash
+    
     BRANCHES=($(git branch -a | tr -d "\*" | grep -v remotes | grep -P $1))
     
     if [ "${#BRANCHES[@]}" -lt "1" ]; then
