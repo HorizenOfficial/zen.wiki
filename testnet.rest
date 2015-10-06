@@ -60,6 +60,6 @@ Now you can interact with it using ``bitcoin-cli``. Here's how you can mine a bl
 
 .. code:: bash
 
-    $ ./src/bitcoin-cli setgenerate true 1
+    $ ./src/bitcoin-cli -datadir=./testnet-test-datadir setgenerate true 1
 
 The new block should show up on the testnet (you could verify this by having multiple nodes connected to the testnet node, and seeing if the testnet node propagates the new block to your nodes).
