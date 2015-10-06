@@ -220,7 +220,7 @@ Here is the script:
     
     exit 0
 
-If you put it in ~/.git-sco.sh`, install it with:
+If you put it in ``~/.git-sco.sh``, install it with:
 
 .. code:: bash
 
