@@ -184,3 +184,44 @@ important nuggets:
 
 * `Notes from the Boulder Hack Fest <https://github.com/Electric-Coin-Company/design-docs/blob/master/20141119-ZECC-meeting-notes.txt>`_
 * `zdep Google group <https://groups.google.com/forum/#!forum/zdep>`_ (requires login)
+
+Git Script to Help with Branch Names
+======================================
+
+Our branch names are so long that you usually have to copy-and-paste them. Usually, you know the ticket number, and the rebase number. That's usually enough to unambiguously select the branch. The following script adds functionality to your git so that you can do things like:
+
+.. code:: bash
+
+    $ git sco ticket227.*2$
+    Switched to branch 'zc.v0.10.0.ticket227.system-test-pour-verification.2'
+    $ git sco latest
+    Switched to branch 'zc.v0.10.0.latest'
+
+Here is the script:
+
+.. code:: bash
+
+#!/bin/bash
+
+    BRANCHES=($(git branch -a | tr -d "\*" | grep -v remotes | grep -P $1))
+    
+    if [ "${#BRANCHES[@]}" -lt "1" ]; then
+        echo "No matching branch found."
+        exit 1
+    elif [ "${#BRANCHES[@]}" -gt "1" ]; then
+        echo "Ambiguous query. Matches:"
+        for branch in "${BRANCHES[@]}"; do
+            echo "    $branch"
+        done
+        exit 1
+    else
+        git checkout "${BRANCHES[0]}"
+    fi
+    
+    exit 0
+
+If you put it in ~/.git-sco.sh`, install it with:
+
+.. code:: bash
+
+    git config --global alias.sco '!~/.git-sco.sh $1'
