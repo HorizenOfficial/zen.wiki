@@ -1,0 +1,22 @@
+===============
+Zcoin Testnet
+===============
+
+This page explains how you can connect to the Zcoin testnet to try mining, sending transactions, etc.
+
+Infrastructure
+=================
+
+Overview
+---------
+
+The ZCoin testnet daemons live on ``zcointest.leastauthority.com``. The following daemons currently exist:
+
+Daemon 0
+~~~~~~~~~~
+
+- Public port: 19000
+- RPC port: not public
+
+Infrastructure Details
+-----------------------
