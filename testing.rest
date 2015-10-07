@@ -1,20 +1,5 @@
 First build as described at [[building]].
 
-LD path snag
-------------
-
-Do this in each shell which needs to run any bitcoin related binary (such as system tests):
-
-.. code:: bash
-
-    $ export LD_LIBRARY_PATH="$(pwd)/depends/x86_64-unknown-linux-gnu/lib/"
-
-**Note:** The ``$(pwd)`` assumes you are still in the base git working
-directory (where ``.git`` lives). If not, replace that with the absolute
-path, since various subprocesses will have different working directories.
-
-**Background:** `zerocashd #175 <https://github.com/Electric-Coin-Company/zerocashd/issues/175>`_ should remove this step.
-
 Quick Build Check
 -----------------
 
