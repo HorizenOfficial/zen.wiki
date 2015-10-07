@@ -1,4 +1,6 @@
-First build as described at [[building]].
+This page assumes you have successfully built; see [[building]].
+
+.. contents::
 
 Quick Build Check
 -----------------
