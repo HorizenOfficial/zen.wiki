@@ -23,19 +23,53 @@ Can you run the binaries?
     OpenSSL Toolkit <https://www.openssl.org/> and cryptographic software written
     by Eric Young and UPnP software written by Thomas Bernard.
 
+Full Test Suite
+---------------
+
+The "full test suite" is the set of all automated tests that "should" pass for our dev branch. Over time this will grow to encompass more tests.
+
+Currently it includes the ``libzerocash`` automated tests and a "system test".
+
+You can run it with:
+
+.. code:: bash
+
+    $ ./qa/zerocash/full-test-suite.sh
+
+The tests are fairly "heavy" and will consume a lot of memory, CPU, and time. Anecdotally the full test suite takes about ~40 minutes.
+
 System Test
------------
+~~~~~~~~~~~
 
 We've written a fairly skeletal system test, which at the very least
 exercises the Mint and Pour code provided proper parameters are passed
 in.
+Invocation
+..........
+
+To invoke the system test:
+
+.. code:: bash
+
+    $ ./qa/zerocash/zc-system-test.py
+
+**Note:** If you see any line of the stdout beginning with ``error:``
+that's probably ``bitcoin-cli`` noticing a failure, so there's either
+a ticket or we need a new ticket.
+
+What it's doing
+...............
 
 It starts two ``bitcoind`` nodes which are networked together, and then
 it uses ``bitcoin-cli`` to control node 0 to mine for a bit, then to
-Mint some of the mined result, and then to Pour the newly Minted coin.
+Protect some of the mined result, and then to Pour the newly Protected
+buckets, then to mine that Pour and use one of its outputs as an input
+to a second Pour, which is then mined. This should exercise the
+``zkSNARK`` proving and verification codepaths, as well as the bitcoin
+consensus rules surrounding mining and special-cases for Protect/Pour.
 
-It currently has no verification to speak of, so that's where we humans
-come in. :-/
+Diagnosing Output
+.................
 
 It's very chatty, and results in logs in several locations. The stdout
 mainly describes which subprocesses are being launched, and what the
@@ -45,24 +79,6 @@ Additionally, the node logs (and configuration and state) live
 in ``~/.zc-system-test/{0,1}``. Since the cli interacts with
 node 0, it's log is usually the most interesting, and lives in
 ``~/.zc-system-test/0/stdout.log``.
-
-To invoke the system test:
-
-.. code:: bash
-
-    $ ./qa/zerocash/zc-system-test.py
-
-**Note:** One common failure is if you skipped the `LD path snag`_
-section.
-
-**Note:** Currently this process fails due to `zerocashd #206`_.
-If you see ``error: {"code":-26,"message":"16:
-mandatory-script-verify-flag-failed (unknown error)"}``, that's probably
-#206.
-
-**Note:** If you see any line of the stdout beginning with ``error:``
-that's probably ``bitcoin-cli`` noticing a failure, so there's either
-a ticket or we need a new ticket.
 
 Upstream Tests
 --------------
