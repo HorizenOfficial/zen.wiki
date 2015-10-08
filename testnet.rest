@@ -19,8 +19,8 @@ The following daemons currently exist:
 Daemon 0
 ~~~~~~~~~~
 
-- Public port: 19000
-- RPC port: not public
+- Public port: 29000
+- RPC port: 29001, but it isn't accessible on the public Internet.
 
 Infrastructure Details
 -----------------------
