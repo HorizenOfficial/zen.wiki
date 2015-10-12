@@ -120,7 +120,7 @@ are some example branch names for two different rebases:
   zc.v0.11.4.ticket1234.fix-thingy.5
 
 Workflow
---------------
+--------
 
 Our goal for the revision history is that each merge happens on the
 ``*.latest`` dev branch, and it merges a single linear set of commits
@@ -138,8 +138,11 @@ To merge, you must **never click the GitHub merge button**. The merge button doe
 
 The ``--ff-only`` is a safeguard to make sure you did the rebase correctly and that the final history will be linear.
 
+Note that we don't normally submit PRs to existing PR branches. If you find a case where this might be useful, first ask the PR owner how they would prefer to handle it.
+
+
 Review Process
------------------
+--------------
 
 When you believe a ticket is ready for review, add the `review-needed label`_.
 
