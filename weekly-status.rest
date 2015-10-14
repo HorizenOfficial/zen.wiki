@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-10-05
+ ZECC Weekly Status for 2015-10-12
 ===================================
 
 This is the engineering status report.
@@ -9,44 +9,36 @@ For previous status updates, see the [[weekly status archives]].
 To understand the purpose and editorial conventions, read
 [[about the weekly status]].
 
-High-Level Goals
-================
+Milestones
+==========
 
-Completed Goals
----------------
+**Completed Milestones:**
 
-* Rebase academic prototype to recent upstream; automate build process.
-* Continuous Integration Support (build, unittest, ``zc-system-test.py``)
-
-  **Caveat:** It's difficult to view the results due to access controls.
-  Once the repo is public, the build pages will become public urls.
-
+* Rebase to upstream v0.10.0
+* automate build process (milestone `Fix new dev snags`_)
+* Continuous Integration Support
 * Feature Triage. Distinguished between `feature in 1.0`_,
   `feature maybe in 1.0`_, and `feature not in 1.0`_.
+* Set up a persistent testnet (`testnet`_ milestone).
 
+.. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
+.. _`testnet`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=milestone%3A%22testnet+and+automated+tests%22
 .. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
 .. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20maybe%20in%201.0
 .. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20not%20in%201.0
 
-Current Goals
--------------
+**Current Milestone:** `private alpha`_
 
-* Make it easy for new devs to clone, build, and test (automated and interactively) the zerocashd codebase.  (Caveats: debian/ubuntu only, no gui, buggy...)
+* `zerocashd #266`_ - implement a new fully functional (but not userfriendly) RPC interface.
+* `zerocashd #187`_ - fix upstream unit test regressions.
 
-  **Github Milestone:** `Fix new dev snags`_
+.. _`private alpha`: https://github.com/Electric-Coin-Company/zerocashd/milestones/private%20alpha
 
-* Set up a persistent dev test grid (pre-alpha, non-public).
+**Upcoming Milestones:**
 
-  **Github Milestone:** `testnet and automated tests`_
-
-* Improve testing of the "Pour critical path".
-
-.. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
-
-Upcoming Goals
---------------
-
-* Road map.
+* Fixing issues uncovered by private alpha participants.
+* Automated Test Improvements.
+* Refactor Protect/Pour operations.
 * Coordinate with PR/Marketing plan to prepare the public alpha.
 
 Accomplishmented Tasks
@@ -54,28 +46,10 @@ Accomplishmented Tasks
 
 …
 
-Upcoming Tasks
-==============
-
-* `zerocashd #227`_ - Create a second Pour.
-* Deploy testnet.
-* Bonus tasks:
-
-  - Update commandline interface to allow user to specify destinations
-    and amounts.
-  - Add proper fees.
-
-Postponed
----------
-
-* Repair the regressions against upstream.
-
-.. some link targets below:
-
 
 Friction
 ========
 
-Nathan was in a post-surgery state for part of the week.
-
-.. _`zerocashd #227`: https://github.com/Electric-Coin-Company/zerocashd/issues/227
+None.
+.. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
+.. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
