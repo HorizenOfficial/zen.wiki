@@ -44,8 +44,10 @@ Milestones
 Accomplishmented Tasks
 ======================
 
-…
-
+* Welcomed Sean Bowe to the engineering team!
+* `zerocashd #293`_ - Moved away from our cut'n'paste ``libzerocash`` to using the external repository as dependency.
+* `zerocashd #227`_ - * Finished extending the system test to feed one Pour as input to another (and mine them).
+* Set up a persistent test net.
 
 Friction
 ========
@@ -54,3 +56,5 @@ None.
 
 .. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
 .. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
+.. _`zerocashd #227`: https://github.com/Electric-Coin-Company/zerocashd/issues/227
+.. _`zerocashd #293`: https://github.com/Electric-Coin-Company/zerocashd/issues/293
