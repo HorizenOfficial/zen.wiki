@@ -37,6 +37,7 @@ Milestones
 **Upcoming Milestones:**
 
 * Fixing issues uncovered by private alpha participants.
+* Start a concurrent engineering effort for multi-party parameter setup.
 * Automated Test Improvements.
 * Refactor Protect/Pour operations.
 * Coordinate with PR/Marketing plan to prepare the public alpha.
