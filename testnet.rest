@@ -29,9 +29,9 @@ All of the daemons run as the ``zcoin`` user. The config files are all stored in
 
 .. code:: bash
 
-    ./daemon-manage.sh <N> <start|stop>
+    ./daemon-manage.sh <N> <start|stop|reset>
 
-``<N>`` is the daemon number. ``<start|stop>`` is either ``start`` or ``stop`` depending on what you want it to do.
+``<N>`` is the daemon number. ``<start|stop|reset>`` is either ``start`` or ``stop`` depending on what you want it to do. ``start`` and ``stop`` do the obvious things. ``reset`` removes all state except for the configuration file, essentially starting a fresh testnet. It doesn't exactly start a fresh testnet, though, since if any nodes that were once a part of the testnet re-connect, they'll share the blocks they have, and the state will be restored.
 
 Interacting with the Testnet
 ==============================
