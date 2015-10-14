@@ -51,5 +51,6 @@ Friction
 ========
 
 None.
+
 .. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
 .. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
