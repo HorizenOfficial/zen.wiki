@@ -175,4 +175,3 @@ re-running the system test.
 
 I like to save every state with these backups in case I want to
 retroactively compare them.
-.. _`zerocashd #206`: https://github.com/Electric-Coin-Company/zerocashd/issues/206
