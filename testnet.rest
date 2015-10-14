@@ -63,6 +63,8 @@ Add the following contents to ``./testnet-data-dir/bitcoin.conf``:
 
 The first line of this file specifies which of the testnet nodes (domain and port number) to connect to.
 
+**WARNING:** Make sure your local testnet nodes don't listen on any of the ports the system test tries to connect to, or you might inadvertendly run the system test against the testnet.
+
 Start the node by running:
 
 .. code:: bash
