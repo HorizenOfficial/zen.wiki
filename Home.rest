@@ -9,7 +9,7 @@ including its revision history.
 Getting Started
 ---------------
 
-To use the software, start with the [[building]] and [[testing]] instructions.
+To use the software, start with the [[building]], local [[testing]], and public [[testnet]] instructions
 
 Developer information lives on the [[dev]] page.
 
