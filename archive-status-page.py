@@ -93,18 +93,18 @@ def update_datestamp(source):
                 'first three lines of input:\n{}'.format(source.splitlines()[:3])
                 ]))
 
-    title = ' ZECC Weekly Status for {}'.format(compute_next_monday_string())
+    title = ' ZECC Weekly Status for {}'.format(compute_next_meetingday_string())
     banner = '=' * (len(title) + 1)
 
     return '\n'.join([banner, title, banner, source[m.end():]])
 
 
-def compute_next_monday_string():
-    MONDAY = 0
+def compute_next_meetingday_string():
+    WEDNESDAY = 2
     oneday = datetime.timedelta(days=1)
     day = datetime.date.today() + oneday
 
-    while day.weekday() != MONDAY:
+    while day.weekday() != WEDNESDAY:
         day += oneday
 
     return day.isoformat()
