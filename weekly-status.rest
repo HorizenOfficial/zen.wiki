@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-10-12
+ ZECC Weekly Status for 2015-10-21
 ===================================
 
 This is the engineering status report.
@@ -9,10 +9,53 @@ For previous status updates, see the [[weekly status archives]].
 To understand the purpose and editorial conventions, read
 [[about the weekly status]].
 
-Milestones
-==========
+Current Milestone
+=================
 
-**Completed Milestones:**
+milestone: `private alpha`_
+due date: 2015-11-02
+
+**Primary tickets:**
+
+* `zerocashd #266`_ - implement a new fully functional (but not userfriendly) RPC interface.
+* `zerocashd #187`_ - fix upstream unit test regressions.
+
+.. _`private alpha`: https://github.com/Electric-Coin-Company/zerocashd/milestones/private%20alpha
+
+Accomplishments
+---------------
+
+* ``libzerocash`` build/test improvements: `zerocashd #309`_, `zerocashd #314`_, `zerocashd #329`_, `zerocashd #336`_, `zerocashd #339`_, `zerocashd #342`_, `zerocashd #329`_, `zerocashd #330`_, `zerocashd #336`_
+* Deeper merkle tree: `zerocashd #308`_, `zerocashd #317`_
+* build improvements: `zerocashd #316`_
+
+Upcoming Pull Requests
+~~~~~~~~~~~~~~~~~~~~~~
+
+* Update the RPC spec to include encryption/decryption: `zerocashd #281`_
+* First rpc interface method implementation: `zerocashd #350`_
+* Fixing blockchain reorgs (undo tracking): `zerocashd #345`_
+* Finish "externalizing" libzerocash: `zerocashd #263`_
+
+Upcoming Tasks:
+---------------
+
+* Alpha invitees list; start planning "waves" of invitees.
+* Implement the RPC interface.
+* (Partially) Fix unit test framework - well enough to add new tests,
+  even though some regressions remain.
+
+Upcoming Milestones
+===================
+
+* Fixing issues uncovered by private alpha participants.
+* Start a concurrent engineering effort for multi-party parameter setup.
+* Automated Test Improvements.
+* Refactor Protect/Pour operations.
+* Coordinate with PR/Marketing plan to prepare the public alpha.
+
+Completed Milestones
+====================
 
 * Rebase to upstream v0.10.0
 * automate build process (milestone `Fix new dev snags`_)
@@ -27,29 +70,6 @@ Milestones
 .. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20maybe%20in%201.0
 .. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20not%20in%201.0
 
-**Current Milestone:** `private alpha`_
-
-* `zerocashd #266`_ - implement a new fully functional (but not userfriendly) RPC interface.
-* `zerocashd #187`_ - fix upstream unit test regressions.
-
-.. _`private alpha`: https://github.com/Electric-Coin-Company/zerocashd/milestones/private%20alpha
-
-**Upcoming Milestones:**
-
-* Fixing issues uncovered by private alpha participants.
-* Start a concurrent engineering effort for multi-party parameter setup.
-* Automated Test Improvements.
-* Refactor Protect/Pour operations.
-* Coordinate with PR/Marketing plan to prepare the public alpha.
-
-Accomplishmented Tasks
-======================
-
-* Welcomed Sean Bowe to the engineering team!
-* `zerocashd #293`_ - Moved away from our cut'n'paste ``libzerocash`` to using the external repository as dependency.
-* `zerocashd #227`_ - * Finished extending the system test to feed one Pour as input to another (and mine them).
-* Set up a persistent test net.
-
 Friction
 ========
 
@@ -57,5 +77,17 @@ None.
 
 .. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
 .. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
-.. _`zerocashd #227`: https://github.com/Electric-Coin-Company/zerocashd/issues/227
-.. _`zerocashd #293`: https://github.com/Electric-Coin-Company/zerocashd/issues/293
+.. _`zerocashd #263`: https://github.com/Electric-Coin-Company/zerocashd/issues/263
+.. _`zerocashd #281`: https://github.com/Electric-Coin-Company/zerocashd/issues/281
+.. _`zerocashd #308`: https://github.com/Electric-Coin-Company/zerocashd/issues/308
+.. _`zerocashd #309`: https://github.com/Electric-Coin-Company/zerocashd/issues/309
+.. _`zerocashd #314`: https://github.com/Electric-Coin-Company/zerocashd/issues/314
+.. _`zerocashd #316`: https://github.com/Electric-Coin-Company/zerocashd/issues/316
+.. _`zerocashd #317`: https://github.com/Electric-Coin-Company/zerocashd/issues/317
+.. _`zerocashd #329`: https://github.com/Electric-Coin-Company/zerocashd/issues/329
+.. _`zerocashd #330`: https://github.com/Electric-Coin-Company/zerocashd/issues/330
+.. _`zerocashd #336`: https://github.com/Electric-Coin-Company/zerocashd/issues/336
+.. _`zerocashd #339`: https://github.com/Electric-Coin-Company/zerocashd/issues/339
+.. _`zerocashd #342`: https://github.com/Electric-Coin-Company/zerocashd/issues/342
+.. _`zerocashd #345`: https://github.com/Electric-Coin-Company/zerocashd/issues/345
+.. _`zerocashd #350`: https://github.com/Electric-Coin-Company/zerocashd/issues/350

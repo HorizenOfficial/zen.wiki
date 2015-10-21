@@ -2697,4 +2697,59 @@ Friction
 
 Nathan was in a post-surgery state for part of the week.
 
-.. _`zerocashd #227`: https://github.com/Electric-Coin-Company/zerocashd/issues/227
+
+
+ ZECC Weekly Status for 2015-10-12
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+Milestones
+----------
+
+**Completed Milestones:**
+
+* Rebase to upstream v0.10.0
+* automate build process (milestone `Fix new dev snags`_)
+* Continuous Integration Support
+* Feature Triage. Distinguished between `feature in 1.0`_,
+  `feature maybe in 1.0`_, and `feature not in 1.0`_.
+* Set up a persistent testnet (`testnet`_ milestone).
+
+.. _`testnet`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=milestone%3A%22testnet+and+automated+tests%22
+
+**Current Milestone:** `private alpha`_
+
+* `zerocashd #266`_ - implement a new fully functional (but not userfriendly) RPC interface.
+* `zerocashd #187`_ - fix upstream unit test regressions.
+
+.. _`private alpha`: https://github.com/Electric-Coin-Company/zerocashd/milestones/private%20alpha
+
+**Upcoming Milestones:**
+
+* Fixing issues uncovered by private alpha participants.
+* Start a concurrent engineering effort for multi-party parameter setup.
+* Automated Test Improvements.
+* Refactor Protect/Pour operations.
+* Coordinate with PR/Marketing plan to prepare the public alpha.
+
+Accomplishmented Tasks
+----------------------
+
+* Welcomed Sean Bowe to the engineering team!
+* `zerocashd #293`_ - Moved away from our cut'n'paste ``libzerocash`` to using the external repository as dependency.
+* `zerocashd #227`_ - * Finished extending the system test to feed one Pour as input to another (and mine them).
+* Set up a persistent test net.
+
+Friction
+--------
+
+None.
+
+.. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
+.. _`zerocashd #293`: https://github.com/Electric-Coin-Company/zerocashd/issues/293.. _`zerocashd #293`: https://github.com/Electric-Coin-Company/zerocashd/issues/293
