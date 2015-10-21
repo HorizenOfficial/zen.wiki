@@ -1,4 +1,4 @@
-This page assumes you have successfully built; see [[building]].
+This page assumes you have successfully built; see [[building]]. This is about testing your build on your local system. You may also want to join the public [[testnet]].
 
 .. contents::
 
