@@ -48,6 +48,7 @@ Upcoming Tasks:
 
 * Update the alpha invitees list; start sending out invitations to waves
   of invitees.
+* Fix merkle tree compact representation bug
 * Kick the tires of the testnet.
 * (Partially) Fix unit test framework - well enough to add new tests,
   even though some regressions remain.
