@@ -25,20 +25,34 @@ due date: 2015-11-02
 Accomplishments
 ---------------
 
-…
+* `zerocashd #350`_: Implemented ``zc-raw-keygen`` as part of `zerocashd #266`_.
+* Many other incidental tickets related to upgrading ``libsnark``,
+  ``libzerocash``, modifying ``libzerocash`` to meet our needs, fixing
+  build stuff...
+* Switching to a new Continuous Intergration system, a
+  `self-hosted buildbot`_ for a variety of reasons (larger resource
+  capacity, more configurability, build+test system is closer to our
+  dev platform).
+* Discovered some of our confusion around Pour signatures, perhaps a
+  useful zdep topic.
 
-Upcoming Pull Requests
-~~~~~~~~~~~~~~~~~~~~~~
-
-…
+.. _`self-hosted buildbot`: http://ci.leastauthority.com:8010/
 
 Upcoming Tasks:
 ---------------
 
-* Alpha invitees list; start planning "waves" of invitees.
-* Implement the RPC interface.
+* `zerocashd #266`_: Implement the RPC interface, specifically:
+
+  - Complete the implementations of ``zc-raw-protect`` and ``zc-raw-pour``.
+  - This involves adding ``ECIES`` decryption into ``libzerocash``.
+
+* Update the alpha invitees list; start sending out invitations to waves
+  of invitees.
+* Kick the tires of the testnet.
 * (Partially) Fix unit test framework - well enough to add new tests,
   even though some regressions remain.
+* Many non-essential but helpful tickets remain in the `private alpha`_
+  milestone.
 
 Upcoming Milestones
 ===================
@@ -72,3 +86,4 @@ None.
 
 .. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
 .. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
+.. _`zerocashd #350`: https://github.com/Electric-Coin-Company/zerocashd/issues/350
