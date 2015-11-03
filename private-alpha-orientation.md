@@ -180,7 +180,7 @@ spending buckets, and we call them *zcaddrs** to avoid confusion.
 }
 ```
 
-### Get two change addresses for the protect transaction
+### Get two change bcaddrs for the protect transaction
 
 We're going to protect both of the unspent `TxOut`s from above, in two separate protect transactions. Let's get change addresses for each:
 
