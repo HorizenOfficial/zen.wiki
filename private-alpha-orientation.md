@@ -147,7 +147,7 @@ mt49gjd98FXpmDp6GRZZRic52Y6fAov4M8
 
 ### Generate raw transactions
 
-The current RPC interface is stateless: you must construct the transaction for the protect yourself. All we have to do is construct the non-pour related parts of the transaction first. Let's spend from both of the above `TxOut`s, which are each 50 coins, by sending 10 to a change address in both transactions.
+The current RPC interface is stateless: you must construct the transaction for the protect yourself. All we have to do is construct the non-pour related parts of the transaction first. Let's spend from both of the above `TxOut`s, which are each 50 coins, by sending 25BTC as a fee and the remaining to our change address.
 
 --------
 
@@ -284,7 +284,7 @@ We need the private key for our change address because we sign the pour with it,
 
 ### Generate the pour transaction
 
-Now we have all the pieces for a pour transaction:
+Now we have all the pieces for a pour transaction. **This will take some time and quite a bit of memory to compute the proof.**
 
 ```
 SECRETKEY1=209bf61898c4ae7b8482ff284e4f6e94a39953a85809db6aa5aa5dbdc8fb85cafbfd1f013082011b0201003081ec06072a8648ce3d02013081e0020101302c06072a8648ce3d0101022100ffffffff00000001000000000000000000000000ffffffffffffffffffffffff30440420ffffffff00000001000000000000000000000000fffffffffffffffffffffffc04205ac635d8aa3a93e7b3ebbd55769886bc651d06b0cc53b0f63bce3c3e27d2604b0441046b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c2964fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5022100ffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc63255102010104273025020101042062a6694906bce5743a052ae4f4bcdc03a4d163d1e9eafc918d3a25f81388fd8c
