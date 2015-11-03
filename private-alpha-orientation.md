@@ -1,10 +1,26 @@
-Hi! Welcome to the zcash (name tentative) private alpha. Zcash is an implementation of the [zerocash protocol](http://zerocash-project.org/). This implementation is a *bit* wonky, there are a number of bugs and integration issues which we will address over the coming months. Essentially, we have added a new kind of value transfer mechanism that exists alongside traditional addresses, which can offer perfect anonymity of both the parties *and* values involved.
+Welcome to the zerocash private alpha. This implementation of the [zerocash protocol](http://zerocash-project.org/) is quite wonky: we expect to ditch this codebase very soon with a totally different implementation and overall design, and we aren't committed to forwards compatible with our RPC interface. Additionally, you will need to build our code from source. If you're okay with this and would like to play with highly alpha software anyway, read on...
 
-Currently, building and using our code will be a pain point. If you're up to the task, read on...
+# What is zerocash?
+
+Zerocash is a modification to Bitcoin which allows value to be transferred into cryptographic commitments. The tree of cryptographic commitments is permanent. In order to spend value which is "protected" by this scheme, you generate a [zero-knowledge proof](https://en.wikipedia.org/wiki/Zero-knowledge_proof) that you have authorized spending the protected value without exposing the cryptographic commitments, but also without the chance of double-spending.
+
+The following basic units of operation occur in zerocash currently. (We intend to unify the two eventually.)
+
+Protect: Value is transferred into a zc address from "cleartext" or traditional Bitcoin transaction value.
+
+Pour: Value is transferred between zc addresses, with an additional outlet called the "vpub" where value can be transferred out of this scheme as well. (Primarily, to pay fees to miners who accept cleartext value.)
 
 # Building
 
+Our implementation of zerocash differs little from upstream bitcoin in many respects. **If you have an existing installation of a Bitcoin wallet on the machine you're installing, you're strongly encouraged not to install zerocash on it.** Please consider installing on a VM or docker container instead.
+
 ## Dependencies
+
+On Debian, the install the following essential building components.
+
+```
+sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config
+```
 
 ## Let's go!
 
@@ -18,21 +34,48 @@ cd zerocashd
 
 ## Configure
 
-We have a dedicated server running a testnet node for zcoin. It's important that you configure your daemon to connect to it directly.
+Configure your daemon to connect strictly to our testnet server:
+
+```
+mkdir -p ~/0/
+```
+
+**~/0/bitcoin.conf**:
+
+```
+connect=46.105.126.215:29000
+dnsseed=0
+keypool=10
+listen=1
+port=29000
+regtest=1
+relaypriority=0
+rpcpassword=123
+rpcport=29001
+rpcuser=admin
+server=1
+upnp=0
+```
 
 ## Start the daemon
 
-# Using zcoin
+```
+./bitcoind -datadir=~/0/ -daemon
+```
 
-We call the traditional, bitcoin-style transaction system "cleartext" because it effectively exposes the sender, recipient and value of every transaction on the blockchain. "Protected" transactions come in two flavors: "protects" which turn your value into secret, cryptographic commitments, and "pours" which spend from these commitments completely anonymously. You can always turn your protected value back into cleartext value.
+Your daemon should now connect to our testnet.
+
+# Using zcoin
 
 ## Obtain testcoins
 
-TODO
+Currently, our testnet is in "regression test" mode which means you should be able to simply generate new blocks on command. Generate a couple hundred so that you have spendable value:
+
+``./src/bitcoin-cli -datadir=~/0/ setgenerate true 200``
 
 ## List your unspent coins
 
-``./src/bitcoin-cli -datadir=/home/sean/0/ listunspent``
+``./src/bitcoin-cli -datadir=~/0/ listunspent``
 
 ```
     {
@@ -122,7 +165,12 @@ Output: ``0100000001ffc0c710353d92c7a8f6dd370991935355de4242d5e3bd1185c712c25f5b
 
 Let's feed our raw transaction into the pour generation RPC command. This will take most of our value which is currently being sent as a fee in our transaction and instead send it to the zc addresses we generated before.
 
-``./src/bitcoin-cli -datadir=/home/sean/0/ zc-raw-protect 01000000014cda4f29dac9a851fbd3cf4222ed0bdd21f524bd4d12fbb9b8c57d5b1e51df020000000000ffffffff0100f90295000000001976a9145294277c908a1b57672883dcbe2daac0b476724988ac00000000 205e79227fc8a0161b48e9c857e36e2e2ca759be4a8b0cbb6f169226a2e831157ffd3401308201303081e906072a8648ce3d02013081dd020101302c06072a8648ce3d0101022100ffffffff00000001000000000000000000000000ffffffffffffffffffffffff30440420ffffffff00000001000000000000000000000000fffffffffffffffffffffffc04205ac635d8aa3a93e7b3ebbd55769886bc651d06b0cc53b0f63bce3c3e27d2604b0441046b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c2964fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5022100ffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc63255103420004e421b5a951ec15593f82855a491110d1fab9255f774daee321459102e9534557052e5ba5089f7baca3caa5469a548e5f9d5dc0ffd1db6a4ea4052beb972deed7 20.0``
+```bash
+RAWTX1=01000000014cda4f29dac9a851fbd3cf4222ed0bdd21f524bd4d12fbb9b8c57d5b1e51df020000000000ffffffff0100f90295000000001976a9145294277c908a1b57672883dcbe2daac0b476724988ac00000000
+ZCADDRESS1=205e79227fc8a0161b48e9c857e36e2e2ca759be4a8b0cbb6f169226a2e831157ffd3401308201303081e906072a8648ce3d02013081dd020101302c06072a8648ce3d0101022100ffffffff00000001000000000000000000000000ffffffffffffffffffffffff30440420ffffffff00000001000000000000000000000000fffffffffffffffffffffffc04205ac635d8aa3a93e7b3ebbd55769886bc651d06b0cc53b0f63bce3c3e27d2604b0441046b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c2964fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5022100ffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc63255103420004e421b5a951ec15593f82855a491110d1fab9255f774daee321459102e9534557052e5ba5089f7baca3caa5469a548e5f9d5dc0ffd1db6a4ea4052beb972deed7
+```
+
+``./src/bitcoin-cli -datadir=/home/sean/0/ zc-raw-protect $RAWTX1 $ZCADDRESS1 20.0``
 
 Output:
 
@@ -135,7 +183,12 @@ Output:
 
 ----
 
-``./src/bitcoin-cli -datadir=/home/sean/0/ zc-raw-protect 0100000001ffc0c710353d92c7a8f6dd370991935355de4242d5e3bd1185c712c25f5b9e050000000000ffffffff0100f90295000000001976a9148987e9ba7a0dfb754a890201b9345cb4fb373c4188ac00000000 20eb3020eee0d931959153d4b2d3775ecf9592505a7b2beb97e43e65866ee5b89bfd3401308201303081e906072a8648ce3d02013081dd020101302c06072a8648ce3d0101022100ffffffff00000001000000000000000000000000ffffffffffffffffffffffff30440420ffffffff00000001000000000000000000000000fffffffffffffffffffffffc04205ac635d8aa3a93e7b3ebbd55769886bc651d06b0cc53b0f63bce3c3e27d2604b0441046b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c2964fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5022100ffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551034200048b660a1658fe4aa14b3a5f1394f8de69a6181ab455dfe5dbb0bc46ff50b08fca24eb845e5436a84025136fd7fb6539f2bfa4066f2490cb6ce67fa28acd412224 20.0``
+```
+RAWTX2=0100000001ffc0c710353d92c7a8f6dd370991935355de4242d5e3bd1185c712c25f5b9e050000000000ffffffff0100f90295000000001976a9148987e9ba7a0dfb754a890201b9345cb4fb373c4188ac00000000
+ZCADDRESS2=20eb3020eee0d931959153d4b2d3775ecf9592505a7b2beb97e43e65866ee5b89bfd3401308201303081e906072a8648ce3d02013081dd020101302c06072a8648ce3d0101022100ffffffff00000001000000000000000000000000ffffffffffffffffffffffff30440420ffffffff00000001000000000000000000000000fffffffffffffffffffffffc04205ac635d8aa3a93e7b3ebbd55769886bc651d06b0cc53b0f63bce3c3e27d2604b0441046b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c2964fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5022100ffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551034200048b660a1658fe4aa14b3a5f1394f8de69a6181ab455dfe5dbb0bc46ff50b08fca24eb845e5436a84025136fd7fb6539f2bfa4066f2490cb6ce67fa28acd412224
+```
+
+``./src/bitcoin-cli -datadir=/home/sean/0/ zc-raw-protect $RAWTX2 $ZCADDRESS2 20.0``
 
 Output:
 
