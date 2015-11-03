@@ -1,5 +1,7 @@
 Welcome to the zerocash private alpha. This implementation of the [zerocash protocol](http://zerocash-project.org/) is quite wonky: we expect to ditch this codebase very soon with a totally different implementation and overall design, and we aren't committed to forwards compatiblity with our RPC interface. Additionally, you will need to build our code from source. If you're okay with this and would like to play with highly alpha software anyway, read on...
 
+(If you're struggling, come on IRC and we'll try to help! irc.oftc.net #leastauthority)
+
 # What is zerocash?
 
 Zerocash is a modification to Bitcoin which allows value to be transferred into cryptographic commitments. The tree of cryptographic commitments is permanent. In order to spend value which is "protected" by this scheme, you generate a [zero-knowledge proof](https://en.wikipedia.org/wiki/Zero-knowledge_proof) that you have authorized spending the protected value without exposing the cryptographic commitments, but also without the chance of double-spending.
