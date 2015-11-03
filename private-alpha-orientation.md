@@ -36,13 +36,13 @@ needs a lot of love. Caveat emptor.
 
 Zerocash is a modification to Bitcoin which allows value to be transferred into cryptographic commitments. The tree of cryptographic commitments is permanent. In order to spend value which is "protected" by this scheme, you generate a [zero-knowledge proof](https://en.wikipedia.org/wiki/Zero-knowledge_proof) that you have authorized spending the protected value without exposing the cryptographic commitments, but also without the chance of double-spending.
 
+In Bitcoin, all value lives in unspent transaction outputs (UTXOs). In zerocashd all value lives in either UTXOs or *buckets*. A bucket is similar to a TXO in that it holds a value and is either unspent or spent and can only be spent once. It is different from a UTXO because it requires a zc addr's secret key to be spent.
+
 The following basic units of operation occur in zerocash currently. (We intend to unify the two eventually.)
 
-Protect: Value is transferred into a zc address from "cleartext" or traditional Bitcoin transaction value. We call these *zcaddr* and *bcaddr* to avoid confusion.
+Protect: Value is transferred into a zc address from "cleartext" or traditional Bitcoin transaction value. We call these *zcaddr* and *bcaddr* to avoid confusion. A Protect consumes one or more UTXOs to create a bucket.
 
-Pour: Value is transferred between zcaddrs, with an additional outlet called the "vpub" where value can be transferred out of this scheme as well. (Primarily, to pay fees to miners who accept cleartext value.)
-
-In Bitcoin, all value lives in unspent transaction outputs (UTXOs). In zerocashd all value lives in either UTXOs or *buckets*. A bucket is similar to a TXO in that it holds a value and is either unspent or spent and can only be spent once. It is different from a UTXO because it requires a zc addr's secret key to be spent (via a Pour).
+Pour: Value is transferred between zcaddrs, with an additional outlet called the "vpub" where value can be transferred out of this scheme as well. A Pour consumes two buckets and creates two buckets and a UTXO.
 
 Verifying nodes rely on the Zerocash cryptographic proving machinery to ensure that the currency rules are being followed, but they cannot see the amount, sending address, or receiving address.
 
