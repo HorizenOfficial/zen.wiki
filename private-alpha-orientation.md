@@ -104,6 +104,10 @@ Your daemon should now connect to our testnet.
 
 # Using zerocashd
 
+Note that this tutorial mixes standard Bitcoin RPC calls with new
+zerocash-specific ones. All of the zerocash-specific ones have a
+``zc-raw-`` prefix.
+
 ## Obtain testcoins
 
 Currently, our testnet is in "regression test" mode which means you should be able to simply generate new blocks on command. Generate a couple hundred so that you have spendable value:
