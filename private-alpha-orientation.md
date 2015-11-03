@@ -1,8 +1,38 @@
-Welcome to the zerocash private alpha. This implementation of the [zerocash protocol](http://zerocash-project.org/) is quite wonky: we expect to ditch this codebase very soon with a totally different implementation and overall design, and we aren't committed to forwards compatiblity with our RPC interface. Additionally, you will need to build our code from source. If you're okay with this and would like to play with highly alpha software anyway, read on...
+Welcome to the zerocash private alpha.
 
-(If you're struggling, come on IRC and we'll try to help! irc.oftc.net #leastauthority)
+# What is zerocashd?
 
-# What is zerocash?
+[zerocashd](https://github.com/Electric-Coin-Company/zerocashd) is an
+implementation of the [zerocash protocol](http://zerocash-project.org/)
+integrated as a fork of Bitcoin.
+
+We intend to launch an altcoin based on this codebase (with a new name),
+but with extensive changes and improvements. Some of our goals for this
+altcoin include making as few changes to bitcoin consensus rules as
+possible and providing an RPC interface that's easy for existing Bitcoin
+consumers to integrate.
+
+## What's the status for this alpha?
+
+The current design and implementation are "prototype quality" and we will
+be making important changes in the next couple of months. We'd appreciate
+your feedback, especially in areas of the feature set, the consensus
+protocol, the RPC interface, and security.
+
+This alpha is based v0.10.0 release. The current use of zerocash privacy
+features is accomplished through a low-level RPC interface. This
+interface serves as a proof-of-concept and should be "conceptually"
+complete, but we will probably make compatibility-breaking changes to
+it without must notice.
+
+The gui wallet is unmodified / untested, may not even build, and has no
+zerocash-specific features. (If you're more interested in trying this
+out when it has a friendlier gui interface, let us know.)
+
+It has known regressions against ``test_bitcoin`` and the test coverage
+needs a lot of love. Caveat emptor.
+
+# What is the zerocash protocol?
 
 Zerocash is a modification to Bitcoin which allows value to be transferred into cryptographic commitments. The tree of cryptographic commitments is permanent. In order to spend value which is "protected" by this scheme, you generate a [zero-knowledge proof](https://en.wikipedia.org/wiki/Zero-knowledge_proof) that you have authorized spending the protected value without exposing the cryptographic commitments, but also without the chance of double-spending.
 
@@ -12,11 +42,16 @@ Protect: Value is transferred into a zc address from "cleartext" or traditional 
 
 Pour: Value is transferred between zc addresses, with an additional outlet called the "vpub" where value can be transferred out of this scheme as well. (Primarily, to pay fees to miners who accept cleartext value.)
 
-# Building
+# Getting started
+
+If at any point you're struggling, come on IRC and we'll try to
+help! irc.oftc.net #leastauthority
+
+## Building
 
 Our implementation of zerocash differs little from upstream bitcoin in many respects. **If you have an existing installation of a Bitcoin wallet on the machine you're installing, you're strongly encouraged not to install zerocash on it.** Please consider installing on a VM or docker container instead.
 
-## Dependencies
+### Dependencies
 
 On Debian, the install the following essential building components.
 
@@ -24,7 +59,7 @@ On Debian, the install the following essential building components.
 sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config
 ```
 
-## Let's go!
+### Let's go!
 
 Clone our git repository and build things just like you'd build bitcoind.
 
