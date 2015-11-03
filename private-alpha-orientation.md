@@ -102,7 +102,7 @@ upnp=0
 
 Your daemon should now connect to our testnet.
 
-# Using zcoin
+# Using zerocashd
 
 ## Obtain testcoins
 
