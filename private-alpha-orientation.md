@@ -146,7 +146,14 @@ We only need two of these unspent transaction outputs for demonstration purposes
 
 ## *Protecting* value
 
-A protect transaction is a special transaction which turns cleartext value into protected value that is backed by cryptographic commitments and zero-knowledge proofs.
+A protect transaction transforms one or more unspent transaction
+outputs (TXNs) into a "bucket". A bucket is similar to a TXO in that
+it holds a value and is either unspent or spent and can only be spent
+once. The difference is that to spend a bucket requires using the zkSNARK
+cryptographic machinery underlying the Zerocash protocol. The end result
+is that full verifying nodes can check the zeroknowledge proof to know
+currency rules are preserved, but cannot determine the amount, sending
+address, or receiving address.
 
 ### Get two zcash addresses
 
