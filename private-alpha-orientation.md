@@ -157,7 +157,10 @@ address, or receiving address.
 
 ### Get two zcash addresses
 
-Let's generate a couple addresses to send our cleartext value to.
+Let's generate a couple zc addresses to send our cleartext value to. These
+"zc addresses" are distinct from "cleartext addresses". The latter are
+just Bitcoin addresses, but the former are necessary for Protecting
+UTXOs into buckets and also for spending buckets.
 
 ``./src/bitcoin-cli -datadir=~/zcalpha/ zc-raw-keygen``
 
