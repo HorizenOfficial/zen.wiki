@@ -38,9 +38,13 @@ Zerocash is a modification to Bitcoin which allows value to be transferred into 
 
 The following basic units of operation occur in zerocash currently. (We intend to unify the two eventually.)
 
-Protect: Value is transferred into a zc address from "cleartext" or traditional Bitcoin transaction value.
+Protect: Value is transferred into a zc address from "cleartext" or traditional Bitcoin transaction value. We call these *zcaddr* and *bcaddr* to avoid confusion.
 
-Pour: Value is transferred between zc addresses, with an additional outlet called the "vpub" where value can be transferred out of this scheme as well. (Primarily, to pay fees to miners who accept cleartext value.)
+Pour: Value is transferred between zcaddrs, with an additional outlet called the "vpub" where value can be transferred out of this scheme as well. (Primarily, to pay fees to miners who accept cleartext value.)
+
+In Bitcoin, all value lives in unspent transaction outputs (UTXOs). In zerocashd all value lives in either UTXOs or *buckets*. A bucket is similar to a TXO in that it holds a value and is either unspent or spent and can only be spent once. It is different from a UTXO because it requires a zc addr's secret key to be spent (via a Pour).
+
+Verifying nodes rely on the Zerocash cryptographic proving machinery to ensure that the currency rules are being followed, but they cannot see the amount, sending address, or receiving address.
 
 # Getting started
 
@@ -147,13 +151,7 @@ We only need two of these unspent transaction outputs for demonstration purposes
 ## *Protecting* value
 
 A protect transaction transforms one or more unspent transaction
-outputs (TXNs) into a "bucket". A bucket is similar to a TXO in that
-it holds a value and is either unspent or spent and can only be spent
-once. The difference is that to spend a bucket requires using the zkSNARK
-cryptographic machinery underlying the Zerocash protocol. The end result
-is that full verifying nodes can check the zeroknowledge proof to know
-currency rules are preserved, but cannot determine the amount, sending
-address, or receiving address.
+outputs (TXNs) into a *bucket*.
 
 ### Get two zcash addresses
 
