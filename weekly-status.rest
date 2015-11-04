@@ -81,7 +81,16 @@ Completed Milestones
 Friction
 ========
 
-None.
+* Nathan had food poisoning, lost 1.5 days.
+
+Known PR Events
+---------------
+
+* **2015-11-04:** http://www.wired.com/2015/11/zerocoin-startup-revives-the-dream-of-truly-anonymous-money/
+
+
+.. links below
 
 .. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
 .. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
+.. _`BLOCKER tickets`: https://github.com/Electric-Coin-Company/zerocashd/labels/BLOCKER
