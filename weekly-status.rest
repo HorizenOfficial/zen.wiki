@@ -33,7 +33,7 @@ Accomplishments
 * Three `BLOCKER tickets`_ remain, but we've started sending out invites
   anyway, working around them.
 * Started adding alpha participants to github team and sending them
-  the instructions.
+  the instructions: https://github.com/Electric-Coin-Company/zerocashd/wiki/private-alpha-orientation
 * Phased out Travis-CI in favor of (self-hosted) buildbot, which gives
   us finer grained control and quicker turnaround time.
 
