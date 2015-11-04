@@ -386,3 +386,11 @@ SECRETKEY=2050b0524507b7326884eac79ca335019caafea20fcae91e0a691566fec6c5536ffd1f
 ```
 
 We can now use these decrypted buckets for future pours.
+
+# What's next?
+
+We'd really like your feedback on feature set, design, interface, and
+security. We are especially concerned about how our changes may interact
+with upstream Bitcoin's consensus in unexpected ways. We'd like to start
+documenting a set of invariants required by consensus and have started
+doing so here: [[design#overview-of-design-constraints]]
