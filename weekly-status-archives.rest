@@ -2840,3 +2840,87 @@ None.
 .. _`zerocashd #342`: https://github.com/Electric-Coin-Company/zerocashd/issues/342
 .. _`zerocashd #345`: https://github.com/Electric-Coin-Company/zerocashd/issues/345
 .. _`zerocashd #350`: https://github.com/Electric-Coin-Company/zerocashd/issues/350.. _`zerocashd #350`: https://github.com/Electric-Coin-Company/zerocashd/issues/350
+
+
+
+ ZECC Weekly Status for 2015-10-28
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+Current Milestone
+-----------------
+
+milestone: `private alpha`_
+due date: 2015-11-02
+
+**Primary tickets:**
+
+* `zerocashd #266`_ - implement a new fully functional (but not userfriendly) RPC interface.
+* `zerocashd #187`_ - fix upstream unit test regressions.
+
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* `zerocashd #350`_: Implemented ``zc-raw-keygen`` as part of `zerocashd #266`_.
+* Many other incidental tickets related to upgrading ``libsnark``,
+  ``libzerocash``, modifying ``libzerocash`` to meet our needs, fixing
+  build stuff...
+* Switching to a new Continuous Intergration system, a
+  `self-hosted buildbot`_ for a variety of reasons (larger resource
+  capacity, more configurability, build+test system is closer to our
+  dev platform).
+* Discovered some of our confusion around Pour signatures, perhaps a
+  useful zdep topic.
+
+.. _`self-hosted buildbot`: http://ci.leastauthority.com:8010/
+
+Upcoming Tasks:
+~~~~~~~~~~~~~~~
+
+* `zerocashd #266`_: Implement the RPC interface, specifically:
+
+  - Complete the implementations of ``zc-raw-protect`` and ``zc-raw-pour``.
+  - This involves adding ``ECIES`` decryption into ``libzerocash``.
+
+* Update the alpha invitees list; start sending out invitations to waves
+  of invitees.
+* Fix merkle tree compact representation bug
+* Kick the tires of the testnet.
+* (Partially) Fix unit test framework - well enough to add new tests,
+  even though some regressions remain.
+* Many non-essential but helpful tickets remain in the `private alpha`_
+  milestone.
+
+Upcoming Milestones
+-------------------
+
+* Fixing issues uncovered by private alpha participants.
+* Start a concurrent engineering effort for multi-party parameter setup.
+* Automated Test Improvements.
+* Refactor Protect/Pour operations.
+* Coordinate with PR/Marketing plan to prepare the public alpha.
+
+Completed Milestones
+--------------------
+
+* Rebase to upstream v0.10.0
+* automate build process (milestone `Fix new dev snags`_)
+* Continuous Integration Support
+* Feature Triage. Distinguished between `feature in 1.0`_,
+  `feature maybe in 1.0`_, and `feature not in 1.0`_.
+* Set up a persistent testnet (`testnet`_ milestone).
+
+
+Friction
+--------
+
+None.
+
+.. _`zerocashd #350`: https://github.com/Electric-Coin-Company/zerocashd/issues/350

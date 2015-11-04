@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-10-28
+ ZECC Weekly Status for 2015-11-04
 ===================================
 
 This is the engineering status report.
@@ -13,7 +13,7 @@ Current Milestone
 =================
 
 milestone: `private alpha`_
-due date: 2015-11-02
+due date: 2015-11-02 (overdue ~2 days).
 
 **Primary tickets:**
 
@@ -25,44 +25,42 @@ due date: 2015-11-02
 Accomplishments
 ---------------
 
-* `zerocashd #350`_: Implemented ``zc-raw-keygen`` as part of `zerocashd #266`_.
-* Many other incidental tickets related to upgrading ``libsnark``,
-  ``libzerocash``, modifying ``libzerocash`` to meet our needs, fixing
-  build stuff...
-* Switching to a new Continuous Intergration system, a
-  `self-hosted buildbot`_ for a variety of reasons (larger resource
-  capacity, more configurability, build+test system is closer to our
-  dev platform).
-* Discovered some of our confusion around Pour signatures, perhaps a
-  useful zdep topic.
-
-.. _`self-hosted buildbot`: http://ci.leastauthority.com:8010/
-
-Upcoming Tasks:
----------------
-
 * `zerocashd #266`_: Implement the RPC interface, specifically:
 
   - Complete the implementations of ``zc-raw-protect`` and ``zc-raw-pour``.
   - This involves adding ``ECIES`` decryption into ``libzerocash``.
 
-* Update the alpha invitees list; start sending out invitations to waves
-  of invitees.
-* Fix merkle tree compact representation bug
-* Kick the tires of the testnet.
-* (Partially) Fix unit test framework - well enough to add new tests,
-  even though some regressions remain.
+* Three `BLOCKER tickets`_ remain, but we've started sending out invites
+  anyway, working around them.
+* Started adding alpha participants to github team and sending them
+  the instructions.
+* Phased out Travis-CI in favor of (self-hosted) buildbot, which gives
+  us finer grained control and quicker turnaround time.
+
+Upcoming Tasks:
+---------------
+
+* Fix the remaining `BLOCKER tickets`_
+* Aid alpha testers as they run into issues.
+* Planning for the next several milestones towards a public beta (more
+  conversation after this report).
 * Many non-essential but helpful tickets remain in the `private alpha`_
   milestone.
+* Meet with a build/test infrastructure co. about operating a bitcoin +
+  zerocash buildbot automated test array.
 
 Upcoming Milestones
 ===================
 
-* Fixing issues uncovered by private alpha participants.
+* Redesign the Protocol Integration for Protect/Pour operations.
+
+  - new policies for automated test & stricter review
+  - stable CI infrastructure
+  - we will split "Calgary design" into several bite sized (~2 week) milestones)
+
 * Start a concurrent engineering effort for multi-party parameter setup.
-* Automated Test Improvements.
-* Refactor Protect/Pour operations.
-* Coordinate with PR/Marketing plan to prepare the public alpha.
+* Begin implementing `feature in 1.0`_ features while doing time release alpha/betas.
+* Coordinate with PR/Marketing plan to prepare the public beta/anouncements/website.
 
 Completed Milestones
 ====================
@@ -87,4 +85,3 @@ None.
 
 .. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
 .. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
-.. _`zerocashd #350`: https://github.com/Electric-Coin-Company/zerocashd/issues/350
