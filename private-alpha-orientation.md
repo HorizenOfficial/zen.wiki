@@ -19,9 +19,9 @@ be making important changes in the next couple of months. We'd appreciate
 your feedback, especially in areas of the feature set, the consensus
 protocol, the RPC interface, and security.
 
-This alpha is based v0.10.0 release. The current use of zerocash privacy
-features is accomplished through a low-level RPC interface. This
-interface serves as a proof-of-concept and should be "conceptually"
+This alpha is a fork from the v0.10.0 release of bitcoin. The current use of
+zerocash privacy features is accomplished through a low-level RPC interface.
+This interface serves as a proof-of-concept and should be "conceptually"
 complete, but we will probably make compatibility-breaking changes to
 it without much notice.
 
