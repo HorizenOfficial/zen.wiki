@@ -23,7 +23,7 @@ This alpha is based v0.10.0 release. The current use of zerocash privacy
 features is accomplished through a low-level RPC interface. This
 interface serves as a proof-of-concept and should be "conceptually"
 complete, but we will probably make compatibility-breaking changes to
-it without must notice.
+it without much notice.
 
 The gui wallet is unmodified / untested, may not even build, and has no
 zerocash-specific features. (If you're more interested in trying this
