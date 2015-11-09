@@ -2924,3 +2924,100 @@ Friction
 None.
 
 .. _`zerocashd #350`: https://github.com/Electric-Coin-Company/zerocashd/issues/350
+
+
+ ZECC Weekly Status for 2015-11-04
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+Current Milestone
+-----------------
+
+milestone: `private alpha`_
+due date: 2015-11-02 (overdue ~2 days).
+
+**Primary tickets:**
+
+* `zerocashd #266`_ - implement a new fully functional (but not userfriendly) RPC interface.
+* `zerocashd #187`_ - fix upstream unit test regressions.
+
+.. _`private alpha`: https://github.com/Electric-Coin-Company/zerocashd/milestones/private%20alpha
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* `zerocashd #266`_: Implement the RPC interface, specifically:
+
+  - Complete the implementations of ``zc-raw-protect`` and ``zc-raw-pour``.
+  - This involves adding ``ECIES`` decryption into ``libzerocash``.
+
+* Three `BLOCKER tickets`_ remain, but we've started sending out invites
+  anyway, working around them.
+* Started adding alpha participants to github team and sending them
+  the instructions: https://github.com/Electric-Coin-Company/zerocashd/wiki/private-alpha-orientation
+* Phased out Travis-CI in favor of (self-hosted) buildbot, which gives
+  us finer grained control and quicker turnaround time.
+
+Upcoming Tasks:
+~~~~~~~~~~~~~~~
+
+* Fix the remaining `BLOCKER tickets`_
+* Aid alpha testers as they run into issues.
+* Planning for the next several milestones towards a public beta (more
+  conversation after this report).
+* Many non-essential but helpful tickets remain in the `private alpha`_
+  milestone.
+* Meet with a build/test infrastructure co. about operating a bitcoin +
+  zerocash buildbot automated test array.
+
+Upcoming Milestones
+-------------------
+
+* Redesign the Protocol Integration for Protect/Pour operations.
+
+  - new policies for automated test & stricter review
+  - stable CI infrastructure
+  - we will split "Calgary design" into several bite sized (~2 week) milestones)
+
+* Start a concurrent engineering effort for multi-party parameter setup.
+* Begin implementing `feature in 1.0`_ features while doing time release alpha/betas.
+* Coordinate with PR/Marketing plan to prepare the public beta/anouncements/website.
+
+Completed Milestones
+--------------------
+
+* Rebase to upstream v0.10.0
+* automate build process (milestone `Fix new dev snags`_)
+* Continuous Integration Support
+* Feature Triage. Distinguished between `feature in 1.0`_,
+  `feature maybe in 1.0`_, and `feature not in 1.0`_.
+* Set up a persistent testnet (`testnet`_ milestone).
+
+.. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
+.. _`testnet`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=milestone%3A%22testnet+and+automated+tests%22
+.. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
+.. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20maybe%20in%201.0
+.. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20not%20in%201.0
+
+Friction
+--------
+
+* Nathan had food poisoning, lost 1.5 days.
+
+Known PR Events
+~~~~~~~~~~~~~~~
+
+* **2015-11-04:** http://www.wired.com/2015/11/zerocoin-startup-revives-the-dream-of-truly-anonymous-money/
+
+
+.. links below
+
+.. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
+.. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
+.. _`BLOCKER tickets`: https://github.com/Electric-Coin-Company/zerocashd/labels/BLOCKER
