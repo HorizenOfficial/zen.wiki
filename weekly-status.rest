@@ -25,6 +25,9 @@ due date: 2015-11-02 (overdue ~2 days).
 Accomplishments
 ---------------
 
+**Note:** Earlier versions of this document began accruing press
+links. Those have migrated to a dedicated [[press]] page.
+
 …
 
 Upcoming Tasks:
