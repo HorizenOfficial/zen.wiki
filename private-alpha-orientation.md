@@ -310,7 +310,7 @@ The pour takes two input buckets (and their respective `zcsecretkey`s) and autho
 }
 ```
 
-``./src/bitcoin-cli -datadir=/home/sean/zcalpha/ sendrawtransaction zc-raw-keygen``
+``./src/bitcoin-cli -datadir=/home/sean/zcalpha/ zc-raw-keygen``
 
 ```
 {
@@ -323,11 +323,11 @@ The pour takes two input buckets (and their respective `zcsecretkey`s) and autho
 
 The cleartext change portion of our pour allows us to take some of the value of the pour out of the protected value and back into cleartext value.
 
-``./src/bitcoin-cli -datadir=/home/sean/zcalpha/ sendrawtransaction getnewaddress``
+``./src/bitcoin-cli -datadir=/home/sean/zcalpha/ getnewaddress``
 
 ``mybTMtDcWxmBBjFW51kt7RAab5v72SPVK6``
 
-``./src/bitcoin-cli -datadir=/home/sean/zcalpha/ sendrawtransaction dumpprivkey mybTMtDcWxmBBjFW51kt7RAab5v72SPVK6``
+``./src/bitcoin-cli -datadir=/home/sean/zcalpha/ dumpprivkey mybTMtDcWxmBBjFW51kt7RAab5v72SPVK6``
 
 ``cQPYbKp92xUxM26mbc6f1NZz13RDyDwuYXrRog9JWrje8XNFJM7A``
 
