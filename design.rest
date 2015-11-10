@@ -133,4 +133,4 @@ Invariant Braindumps
 ====================
 
 * Every tx has at least one input or output.
-* Every tx has a unique hash (in bitcoin: prevout pointers plus the height-encoding in coinbase guarantees this).
+* Every tx has a unique hash (in bitcoin: prevout pointers plus the height-encoding in coinbase guarantees this). (HT: sipa on #bitcoin-wizards)
