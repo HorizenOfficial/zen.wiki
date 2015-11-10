@@ -49,7 +49,7 @@ Verifying nodes rely on the Zerocash cryptographic proving machinery to ensure t
 # Getting started
 
 If at any point you're struggling, come on IRC and we'll try to
-help! irc.oftc.net #leastauthority
+help! irc.oftc.net #zerocash
 
 ## Building
 
