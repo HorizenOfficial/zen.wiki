@@ -101,7 +101,7 @@ upnp=0
 ## Start the daemon
 
 ```
-./bitcoind -datadir=/home/sean/zcalpha/ -daemon
+./src/bitcoind -datadir=/home/sean/zcalpha/ -daemon
 ```
 
 Your daemon should now connect to our testnet.
