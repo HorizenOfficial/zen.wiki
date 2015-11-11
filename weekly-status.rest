@@ -16,6 +16,7 @@ milestone: `calgary design snowflake`_
 due date: 2015-11-18
 Primary tickets: `zerocashd #415`_
 
+.. _`calgary design snowflake`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Calgary%20Design%20Snowflake
 
 Past Due
 --------
