@@ -39,6 +39,8 @@ Accomplishments
 **Note:** Earlier versions of this document began accruing press
 links. Those have migrated to a dedicated [[press]] page.
 
+* Set up alpha test irc channel (``#zerocash`` on ``irc.oftc.net``)
+  and a `zcash-dev mailing list`_.
 * Almost finished with two alpha test blockers (both ready for review/testing/merge):
 
   - `zerocashd #394`_ / PR `zerocashd #413`_ - Enable Pour generation
@@ -46,7 +48,8 @@ links. Those have migrated to a dedicated [[press]] page.
   - `zerocashd #378`_ - Use consistent snark testnet parameters: generate
     with a standalone tool, then load those in the node.
 
-* Met about a Roadmap and planned 
+* Met about a Roadmap and planned the next milestone. We don't have a
+  longer term roadmap yet, so we need to fix that.
 
 Upcoming Tasks:
 ---------------
