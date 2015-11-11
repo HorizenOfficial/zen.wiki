@@ -4,9 +4,6 @@ Welcome to the zerocash private alpha.
 
 We highly recommend joining the mailing list and our IRC channel:
 
-If at any point you're struggling, come on IRC and we'll try to
-help!
-
 * Join the mailing list here: http://lists.zca.sh/listinfo/zcash-dev
 * IRC: the #zerocash room on irc.oftc.net
 
