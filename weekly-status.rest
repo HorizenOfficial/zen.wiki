@@ -12,13 +12,23 @@ To understand the purpose and editorial conventions, read
 Current Milestone
 =================
 
+milestone: `calgary design snowflake`_
+due date: 2015-11-18
+Primary tickets: `zerocashd #415`_
+
+
+Past Due
+--------
+
+This should be closed by today:
+
 milestone: `private alpha`_
-due date: 2015-11-02 (overdue ~2 days).
+due date: 2015-11-02 (overdue ~13 days).
 
 **Primary tickets:**
 
-* `zerocashd #266`_ - implement a new fully functional (but not userfriendly) RPC interface.
-* `zerocashd #187`_ - fix upstream unit test regressions.
+* **closed** `zerocashd #266`_ - implement a new fully functional (but not userfriendly) RPC interface.
+* **deferred** `zerocashd #187`_ - fix upstream unit test regressions.
 
 .. _`private alpha`: https://github.com/Electric-Coin-Company/zerocashd/milestones/private%20alpha
 
@@ -28,19 +38,26 @@ Accomplishments
 **Note:** Earlier versions of this document began accruing press
 links. Those have migrated to a dedicated [[press]] page.
 
-…
+* Almost finished with two alpha test blockers (both ready for review/testing/merge):
+
+  - `zerocashd #394`_ / PR `zerocashd #413`_ - Enable Pour generation
+    (and fix verification to match).
+  - `zerocashd #378`_ - Use consistent snark testnet parameters: generate
+    with a standalone tool, then load those in the node.
+
+* Met about a Roadmap and planned 
 
 Upcoming Tasks:
 ---------------
 
-* Fix the remaining `BLOCKER tickets`_
-* Aid alpha testers as they run into issues.
-* Planning for the next several milestones towards a public beta (more
-  conversation after this report).
-* Many non-essential but helpful tickets remain in the `private alpha`_
-  milestone.
-* Meet with a build/test infrastructure co. about operating a bitcoin +
-  zerocash buildbot automated test array.
+* Aid alpha testers as they run into issues, invite more participants,
+  solicit more feedback.
+* Create "The Roadmap" - it will start coarsely grained and be refined
+  as we go.
+* Start on `Calgary Design Snowflake`_ milestone:
+
+  - `zerocashd #415`_ - specify the new protocol integration design.
+  - solicit feedback from Bitcoin and crypto experts.
 
 Upcoming Milestones
 ===================
@@ -80,4 +97,7 @@ Friction
 
 .. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
 .. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
-.. _`BLOCKER tickets`: https://github.com/Electric-Coin-Company/zerocashd/labels/BLOCKER
+.. _`zerocashd #378`: https://github.com/Electric-Coin-Company/zerocashd/issues/378
+.. _`zerocashd #394`: https://github.com/Electric-Coin-Company/zerocashd/issues/394
+.. _`zerocashd #413`: https://github.com/Electric-Coin-Company/zerocashd/issues/413
+.. _`zerocashd #415`: https://github.com/Electric-Coin-Company/zerocashd/issues/415
