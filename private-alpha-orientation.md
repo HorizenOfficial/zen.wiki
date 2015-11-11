@@ -1,5 +1,15 @@
 Welcome to the zerocash private alpha.
 
+# Getting Involved
+
+We highly recommend joining the mailing list and our IRC channel:
+
+If at any point you're struggling, come on IRC and we'll try to
+help!
+
+* Join the mailing list here: http://lists.zca.sh/listinfo/zcash-dev
+* IRC: the #zerocash room on irc.oftc.net
+
 # What is zerocashd?
 
 [zerocashd](https://github.com/Electric-Coin-Company/zerocashd) is an
@@ -48,13 +58,8 @@ Verifying nodes rely on the Zerocash cryptographic proving machinery to ensure t
 
 # Getting started
 
-First, we highly recommend joining the mailing list and our IRC channel:
-
-If at any point you're struggling, come on IRC and we'll try to
-help!
-
-* Join the mailing list here: http://lists.zca.sh/listinfo/zcash-dev
-* IRC: the #zerocash room on irc.oftc.net
+You need to acquire the code, build it, run local tests, then connect
+to our test network and interact.
 
 ## Building
 
