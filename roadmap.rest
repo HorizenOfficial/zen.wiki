@@ -2,11 +2,34 @@
  Roadmap
 =========
 
-**FIXME:** This has too many words. Nuke many words. Also, rename it, since it's about Feature Triage conventions/process.
-
 Make sure to read our [[Home#Background]] and [[Home#Design Goals]].
 
 .. contents::
+
+Roadmap
+=======
+
+This is our roadmap, to be refined over time.
+
+#. `Private Alpha release` - introduces a functional (although perhaps
+   awkward) low-level rpc interface, the ``zc-raw-*`` operations.
+#. `Calgary Redesign` - alters the protocol to integrate Zerocash
+   operations in a more principled manner. Supports only the same
+   ``zc-raw-*`` API.
+#. … ill-defined intermediate stages …
+#. `Beta Release` - a public release with all of our `feature in 1.0`_
+   goals (see `Feature Selection`_ below).
+#. `1.0 Feature Freeze` - a cutoff after which no feature changes are
+   allowed.
+#. `Parameter Ceremony` - the official ceremony for secure parameter
+   selection.
+#. `1.0 Launch` - the birth of the official blockchain.
+#. `1.1 Release` - a set of `feature not in 1.0`_, `feature maybe in
+   1.0`_, and other features which:
+
+   - can be implemented without consensus changes.
+   - are the most valuable remaining tasks for the ecosystem.
+
 
 Feature Selection
 =================
@@ -26,7 +49,9 @@ which we call *Feature Selection labels*:
   not have in 1.0. There are some features which we *really would like*
   in this category, which hopefully can be deployed in post-1.0.
 
-Tickets which need to be categorized as above should be placed in the "Feature Triage queue" which is represented with the `needs prioritization`_ label.
+Tickets which need to be categorized as above should be placed in
+the "Feature Triage queue" which is represented with the `needs
+prioritization`_ label.
 
 * features to be triaged: `needs prioritization`_ label.
 
@@ -35,46 +60,3 @@ brainstorming phase. Now this query should have few tickets at any given
 time, and we have a process to check this query every week.
 
 .. _`needs prioritization`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+prioritization%22
-
-Any ticket which has more than one Feature Selection label is in an
-incoherent state, as well as any which also have the `needs
-prioritization`_ label.
-
-Triage Process
---------------
-
-Our triage process is how we move from the brainstorm phase to defining
-what ZCoin 1.0 will be, as well as how to spend our time and money on
-development work.
-
-There's a bootstrapping problem, since it takes time to decide what to
-spend our time on. For this reason we have two feature triage processes:
-a "quick pass triage" process and a more in depth feature-specific
-evaluation process.
-
-Quick Pass Triage
-~~~~~~~~~~~~~~~~~
-
-All of us, in real time, iterate through all tickets in the `features to
-be triaged`_ query, and for each one, decide which of the three Feature
-Selection labels to give it.
-
-Placing it in `feature maybe in 1.0`_ is the most conservative option,
-*but* it is costly in terms of future decision making process. Secondly,
-placing a feature in `feature not in 1.0`_ is conservative and typically
-safe and saves us time (especially after a long and fruitful brainstorming
-phase).
-
-Feature-Specific Evaluation
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Features in the `feature maybe in 1.0`_ category require specific
-evaluation, which should be spelled out in the ticket. The result of
-the evaluation should be added in a ticket comment, and then the ticket
-should be re-entered into the `features to be triaged`_ query.
-
-The result of evaluation should either include a sketch of a feasible
-design and an estimate of implementation difficulty (dev time, cognitive
-load) *or* it should describe some blockers in design, or an educated
-guest that the difficulty is too high.
-
