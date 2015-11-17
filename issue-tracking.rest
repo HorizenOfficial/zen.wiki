@@ -7,7 +7,38 @@ Here are some conventions we use with the issue tracker:
 Feature Selection
 =================
 
-See the [[roadmap#Feature Selection]] section for those labels.
+Note that our [[Home#Design Goals]] weigh features (which aren't in
+upstream Bitcoin) as very costly.
+
+We use github labels to track our feature selection decisions. Every
+feature ticket should eventually have exactly one of the following labels,
+which we call *Feature Selection labels*:
+
+* `feature in 1.0`_ - These are features we are committed to.
+* `feature maybe in 1.0`_ - These are features which require more analysis
+  before we decide to commit to them or not. *By default* we *will not*
+  incorporate these features.
+* `feature not in 1.0`_ - These are features which we certainly will
+  not have in 1.0. There are some features which we *really would like*
+  in this category, which hopefully can be deployed in post-1.0.
+
+Tickets which need to be categorized as above should be placed in
+the "Feature Triage queue" which is represented with the `needs
+prioritization`_ label.
+
+* features to be triaged: `needs prioritization`_ label.
+
+We've already cleared the initial glut of feature proposals from a long
+brainstorming phase. Now this query should have few tickets at any given
+time, and we have a process to check this query every week.
+
+.. _`needs prioritization`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+prioritization%22
+
+* `feature in 1.0`_ - These are features we are committed to.
+* `feature maybe in 1.0`_ - These are features which require more analysis
+  before we decide to commit to them or not. *By default* we *will not*
+  incorporate these features.
+* `feature not in 1.0`_ - These are features which we certainly will
 
 Triage Queues
 =============
