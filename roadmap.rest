@@ -30,6 +30,13 @@ This is our roadmap, to be refined over time.
    - can be implemented without consensus changes.
    - are the most valuable remaining tasks for the ecosystem.
 
+Concurrent Processes
+--------------------
+
+Note that the above `Roadmap`_ doesn't quite capture some "concurrent"
+processes that only have a partial order, most notably the parameter setup
+code, which can be developed independently until the `Parameter Ceremony`.
+
 
 Feature Selection
 =================
@@ -60,3 +67,9 @@ brainstorming phase. Now this query should have few tickets at any given
 time, and we have a process to check this query every week.
 
 .. _`needs prioritization`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+prioritization%22
+
+* `feature in 1.0`_ - These are features we are committed to.
+* `feature maybe in 1.0`_ - These are features which require more analysis
+  before we decide to commit to them or not. *By default* we *will not*
+  incorporate these features.
+* `feature not in 1.0`_ - These are features which we certainly will
