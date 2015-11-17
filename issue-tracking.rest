@@ -1,0 +1,66 @@
+================
+ Issue Tracking
+================
+
+Here are some conventions we use with the issue tracker:
+
+Feature Selection
+=================
+
+See the [[roadmap#Feature Selection]] section for those labels.
+
+Triage Queues
+=============
+
+Quick links:
+
+* `engineering queue`_
+* `science queue`_
+* The Whole Queue, which is just the `needs prioritization`_ label
+* `science needed`_ label (not by itself a triage queue)
+
+.. _`engineering queue`: https://github.com/Electric-Coin-Company/zerocashd/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22needs+prioritization%22+-label%3A%22science+needed%22
+.. _`science queue`: https://github.com/Electric-Coin-Company/zerocashd/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22needs+prioritization%22+label%3A%22science+needed%22
+.. _`needs prioritization`: https://github.com/Electric-Coin-Company/zerocashd/labels/needs%20prioritization
+.. _`science needed`: https://github.com/Electric-Coin-Company/zerocashd/labels/science%20needed
+
+Description
+-----------
+
+There are two triage queues (as well as their union):
+
+* The `engineering queue`_ have the `needs prioritization`_ label *but
+  not* the `science needed`_ label.
+* The `science queue`_ have the `needs prioritization`_ *and* the
+  `science needed`_ label.
+
+Note that all four combinations of these two labels are meaningful states:
+
+* Ticket with neither label have either never been considered for triage,
+  or we've already considered them and categorized them appropriately.
+* Any ticket with `needs prioritization`_ is in the `whole triage queue` which
+  is the union of the two queues above.
+* Any ticket with `science needed`_ but without `needs prioritization`_
+  is a ticket for which we'd like scientist help, but has already been
+  assigned/categorized, or has never been through this queue.
+
+The union of both queues is simply the `needs prioritization`_ label.
+
+Processes
+---------
+
+If at any time anyone creates a ticket and wants the team to review the
+ticket, they place them into the triage queue by adding
+`needs prioritization`_.
+
+**Engineering Meeting:** Every week we have an engineering meeting that
+reviews the `engineering queue`_ and empties the queue by appropriately
+categorizing tickets. (Notice that one way to remove a ticket from the
+queue is to *leave* the `needs prioritization`_ label and to *add* the
+`science needed`_ label to move it to the `science queue`_.)
+
+Every week we have a meeting with the scientists, and in that meeting
+we empty the `science queue`_ by appropriately categorizing the
+tickets. If the ticket is a priority, the best way to categorize it is
+to assign it to a specific person.
+
