@@ -12,26 +12,11 @@ To understand the purpose and editorial conventions, read
 Current Milestone
 =================
 
-milestone: `calgary design snowflake`_
-due date: 2015-11-18
-Primary tickets: `zerocashd #415`_
+* **Milestone:** `calgary design snowflake`_
+* **Due date:** 2015-11-18
+* **Primary tickets:** `zerocashd #415`_
 
 .. _`calgary design snowflake`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Calgary%20Design%20Snowflake
-
-Past Due
---------
-
-This should be closed by today:
-
-milestone: `private alpha`_
-due date: 2015-11-02 (overdue ~13 days).
-
-**Primary tickets:**
-
-* **closed** `zerocashd #266`_ - implement a new fully functional (but not userfriendly) RPC interface.
-* **deferred** `zerocashd #187`_ - fix upstream unit test regressions.
-
-.. _`private alpha`: https://github.com/Electric-Coin-Company/zerocashd/milestones/private%20alpha
 
 Accomplishments
 ---------------
