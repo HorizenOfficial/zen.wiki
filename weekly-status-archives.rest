@@ -1417,8 +1417,8 @@ Accomplishments
 
 * Daira and Nathan paired to each build locally the "messy but working"
   automated build branch, ``zc.v0.10.0.ticket163.zc-depends``
-* Zooko opened some feature request tickets for fork detection `zerocashd
-  #171`_ and auto-update `zerocashd #170`_.
+* Zooko opened some feature request tickets for fork detection
+  `zerocashd #171`_ and auto-update `zerocashd #170`_.
 * Nathan began running the system test (from `zerocashd #75`_)
   against the "messy but working" automated build branch,
   ``zc.v0.10.0.ticket163.zc-depends``.
@@ -2139,8 +2139,8 @@ Completed Goals
   **Caveat:** It's difficult to view the results due to access controls.
   Once the repo is public, the build pages will become public urls.
 
-* **New:** Feature Triage. Distinguished between `feature in 1.0`_, `feature
-  maybe in 1.0`_, and `feature not in 1.0`_.
+* **New:** Feature Triage. Distinguished between `feature in 1.0`_,
+  `feature maybe in 1.0`_, and `feature not in 1.0`_.
 
 .. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
 .. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20maybe%20in%201.0
@@ -2266,8 +2266,8 @@ Completed Goals
   **Caveat:** It's difficult to view the results due to access controls.
   Once the repo is public, the build pages will become public urls.
 
-* Feature Triage. Distinguished between `feature in 1.0`_, `feature
-  maybe in 1.0`_, and `feature not in 1.0`_.
+* Feature Triage. Distinguished between `feature in 1.0`_,
+  `feature maybe in 1.0`_, and `feature not in 1.0`_.
 
 
 Current Goals
@@ -2479,8 +2479,8 @@ Accomplishments
   - We aren't yet using the latest version of ``libsnark``, and have a
     separate ticket, `zerocashd #153`_ for that. We should also pair on
     that, although their ordering may not be strict. (We looked at the
-    latest version of the source and believe it still has the `libsnark
-    #12`_ issue.)
+    latest version of the source and believe it still has the
+    `libsnark #12`_ issue.)
 
 * Extended system test, `zerocashd #227`_:
 
@@ -3012,3 +3012,4 @@ Known PR Events
 .. links below
 
 .. _`BLOCKER tickets`: https://github.com/Electric-Coin-Company/zerocashd/labels/BLOCKER
+.. _`zerocashd #171`: https://github.com/Electric-Coin-Company/zerocashd/issues/171
