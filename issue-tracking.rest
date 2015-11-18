@@ -36,6 +36,8 @@ Quick links:
 .. _`science queue`: https://github.com/Electric-Coin-Company/zerocashd/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22needs+prioritization%22+label%3A%22science+needed%22
 
 
+.. _`needs prioritization`: https://github.com/Electric-Coin-Company/zerocashd/labels/needs%20prioritization
+
 .. _`science needed`: https://github.com/Electric-Coin-Company/zerocashd/labels/science%20needed
 
 .. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
