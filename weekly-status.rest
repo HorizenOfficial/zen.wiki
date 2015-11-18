@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-11-11
+ ZECC Weekly Status for 2015-11-18
 ===================================
 
 This is the engineering status report.
@@ -36,32 +36,20 @@ due date: 2015-11-02 (overdue ~13 days).
 Accomplishments
 ---------------
 
-**Note:** Earlier versions of this document began accruing press
-links. Those have migrated to a dedicated [[press]] page.
-
-* Set up alpha test irc channel (``#zerocash`` on ``irc.oftc.net``)
-  and a `zcash-dev mailing list`_.
-* Almost finished with two alpha test blockers (both ready for review/testing/merge):
-
-  - `zerocashd #394`_ / PR `zerocashd #413`_ - Enable Pour generation
-    (and fix verification to match).
-  - `zerocashd #378`_ - Use consistent snark testnet parameters: generate
-    with a standalone tool, then load those in the node.
-
-* Met about a Roadmap and planned the next milestone. We don't have a
-  longer term roadmap yet, so we need to fix that.
+* Closed the `private alpha`_ milestone.
+* Worked on the "Calgary Snowflake Design".
+* Changed out milestone usage to general "timeboxes".
+* Started on a rough roadmap to be refined as we go: [[roadmap]]
 
 Upcoming Tasks:
 ---------------
 
 * Aid alpha testers as they run into issues, invite more participants,
   solicit more feedback.
-* Create "The Roadmap" - it will start coarsely grained and be refined
-  as we go.
-* Start on `calgary design snowflake`_ milestone:
-
-  - `zerocashd #415`_ - specify the new protocol integration design.
-  - solicit feedback from Bitcoin and crypto experts.
+* Wrap up `calgary design snowflake`_ design spec and email it to
+  zcash-dev for feedback.
+* Begin on the implementation.
+* Begin incorporating other feature goals into the roadmap.
 
 Upcoming Milestones
 ===================
@@ -85,6 +73,7 @@ Completed Milestones
 * Feature Triage. Distinguished between `feature in 1.0`_,
   `feature maybe in 1.0`_, and `feature not in 1.0`_.
 * Set up a persistent testnet (`testnet`_ milestone).
+* Launched a `private alpha`_ with a new RPC interface.
 
 .. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
 .. _`testnet`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=milestone%3A%22testnet+and+automated+tests%22
@@ -101,7 +90,4 @@ Friction
 
 .. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
 .. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
-.. _`zerocashd #378`: https://github.com/Electric-Coin-Company/zerocashd/issues/378
-.. _`zerocashd #394`: https://github.com/Electric-Coin-Company/zerocashd/issues/394
-.. _`zerocashd #413`: https://github.com/Electric-Coin-Company/zerocashd/issues/413
 .. _`zerocashd #415`: https://github.com/Electric-Coin-Company/zerocashd/issues/415

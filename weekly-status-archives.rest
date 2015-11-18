@@ -3013,3 +3013,104 @@ Known PR Events
 
 .. _`BLOCKER tickets`: https://github.com/Electric-Coin-Company/zerocashd/labels/BLOCKER
 .. _`zerocashd #171`: https://github.com/Electric-Coin-Company/zerocashd/issues/171
+
+
+
+ ZECC Weekly Status for 2015-11-11
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+Current Milestone
+-----------------
+
+milestone: `calgary design snowflake`_
+due date: 2015-11-18
+Primary tickets: `zerocashd #415`_
+
+.. _`calgary design snowflake`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Calgary%20Design%20Snowflake
+
+Past Due
+~~~~~~~~
+
+This should be closed by today:
+
+milestone: `private alpha`_
+due date: 2015-11-02 (overdue ~13 days).
+
+**Primary tickets:**
+
+* **closed** `zerocashd #266`_ - implement a new fully functional (but not userfriendly) RPC interface.
+* **deferred** `zerocashd #187`_ - fix upstream unit test regressions.
+
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+**Note:** Earlier versions of this document began accruing press
+links. Those have migrated to a dedicated [[press]] page.
+
+* Set up alpha test irc channel (``#zerocash`` on ``irc.oftc.net``)
+  and a `zcash-dev mailing list`_.
+* Almost finished with two alpha test blockers (both ready for review/testing/merge):
+
+  - `zerocashd #394`_ / PR `zerocashd #413`_ - Enable Pour generation
+    (and fix verification to match).
+  - `zerocashd #378`_ - Use consistent snark testnet parameters: generate
+    with a standalone tool, then load those in the node.
+
+* Met about a Roadmap and planned the next milestone. We don't have a
+  longer term roadmap yet, so we need to fix that.
+
+Upcoming Tasks:
+~~~~~~~~~~~~~~~
+
+* Aid alpha testers as they run into issues, invite more participants,
+  solicit more feedback.
+* Create "The Roadmap" - it will start coarsely grained and be refined
+  as we go.
+* Start on `calgary design snowflake`_ milestone:
+
+  - `zerocashd #415`_ - specify the new protocol integration design.
+  - solicit feedback from Bitcoin and crypto experts.
+
+Upcoming Milestones
+-------------------
+
+* Redesign the Protocol Integration for Protect/Pour operations.
+
+  - new policies for automated test & stricter review
+  - stable CI infrastructure
+  - we will split "Calgary design" into several bite sized (~2 week) milestones)
+
+* Start a concurrent engineering effort for multi-party parameter setup.
+* Begin implementing `feature in 1.0`_ features while doing time release alpha/betas.
+* Coordinate with PR/Marketing plan to prepare the public beta/anouncements/website.
+
+Completed Milestones
+--------------------
+
+* Rebase to upstream v0.10.0
+* automate build process (milestone `Fix new dev snags`_)
+* Continuous Integration Support
+* Feature Triage. Distinguished between `feature in 1.0`_,
+  `feature maybe in 1.0`_, and `feature not in 1.0`_.
+* Set up a persistent testnet (`testnet`_ milestone).
+
+
+Friction
+--------
+
+* Nathan had food poisoning, lost 1.5 days.
+
+.. links below
+
+.. _`zerocashd #378`: https://github.com/Electric-Coin-Company/zerocashd/issues/378
+.. _`zerocashd #394`: https://github.com/Electric-Coin-Company/zerocashd/issues/394
+.. _`zerocashd #413`: https://github.com/Electric-Coin-Company/zerocashd/issues/413
+.. _`zerocashd #415`: https://github.com/Electric-Coin-Company/zerocashd/issues/415.. _`zerocashd #415`: https://github.com/Electric-Coin-Company/zerocashd/issues/415
