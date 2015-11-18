@@ -58,7 +58,7 @@ Upcoming Tasks:
   solicit more feedback.
 * Create "The Roadmap" - it will start coarsely grained and be refined
   as we go.
-* Start on `Calgary Design Snowflake`_ milestone:
+* Start on `calgary design snowflake`_ milestone:
 
   - `zerocashd #415`_ - specify the new protocol integration design.
   - solicit feedback from Bitcoin and crypto experts.
