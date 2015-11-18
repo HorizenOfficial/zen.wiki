@@ -36,7 +36,7 @@ You can run it with:
 
 .. code:: bash
 
-    $ ./qa/zerocash/full-test-suite.sh
+    $ ./qa/zerocash/full-test-suite.sh <proving-key-path> <verification-key-path>
 
 The tests are fairly "heavy" and will consume a lot of memory, CPU, and time. Anecdotally the full test suite takes about ~40 minutes.
 
@@ -53,7 +53,7 @@ To invoke the system test:
 
 .. code:: bash
 
-    $ ./qa/zerocash/zc-system-test.py
+    $ ./qa/zerocash/zc-system-test.py --pk-path=<proving-key-path> --vk-path=<verification-key-path>
 
 **Note:** If you see any line of the stdout beginning with ``error:``
 that's probably ``bitcoin-cli`` noticing a failure, so there's either
