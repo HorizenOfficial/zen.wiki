@@ -23,11 +23,17 @@ Triage Queues
 
 Quick links:
 
-* `engineering queue`_ - Tickets to prioritize in engineering team. ``label:"needs prioritization" -label:"science needed"``
-* `science queue`_ - Tickets to prioritize in zdep team. ``label:"needs prioritization" label:"science needed"``
+`engineering queue`_ - ``label:"needs prioritization" -label:"science needed"``
+  Tickets to prioritize in engineering team.
 
-* `needs prioritization`_ label is the union of both queues. ``label:"needs prioritization"``
-* `science needed`_ label (not by itself a triage queue)
+`science queue`_ - ``label:"needs prioritization" label:"science needed"``
+  Tickets to prioritize in zdep team.
+
+`needs prioritization`_ - ``label:"needs prioritization"``
+  The union of both queues above.
+
+`science needed`_ - ``label:"science needed"``
+  Not a triage queue by itself; all tickets which could use science attention.
 
 .. links:
 
