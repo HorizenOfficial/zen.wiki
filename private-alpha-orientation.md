@@ -55,12 +55,12 @@ Verifying nodes rely on the Zerocash cryptographic proving machinery to ensure t
 
 # Getting started
 
-You need to acquire the code, build it, run local tests, then connect
+You need to acquire the code, build it, obtain the zk-SNARK parameters, run local tests, then connect
 to our test network and interact.
 
 ## Building
 
-Our implementation of zerocash differs little from upstream bitcoin in many respects. **If you have an existing installation of a Bitcoin wallet on the machine you're installing, you're strongly encouraged not to install zerocash on it.** Please consider installing on a VM or docker container instead.
+Our implementation of zerocash differs little from upstream bitcoin in many respects. **If you have an existing installation of a Bitcoin wallet on the machine you're installing, you're strongly encouraged NOT to install zerocash on it.** Please consider installing on a VM or docker container instead.
 
 ### Dependencies
 
@@ -103,6 +103,14 @@ rpcport=29001
 rpcuser=admin
 server=1
 upnp=0
+```
+
+### Download the zk-SNARK parameters
+
+```
+mkdir -p ~/zcalpha/regtest
+wget http://zca.sh/downloads/zc-testnet-alpha-proving.key -O ~/zcalpha/regtest/zc-testnet-alpha-proving.key
+wget http://zca.sh/downloads/zc-testnet-alpha-verification.key -O ~/zcalpha/regtest/zc-testnet-alpha-verification.key
 ```
 
 ## Start the daemon
