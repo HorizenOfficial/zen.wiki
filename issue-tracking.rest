@@ -10,10 +10,6 @@ Feature Selection
 Note that our [[Home#Design Goals]] weigh features (which aren't in
 upstream Bitcoin) as very costly.
 
-We use github labels to track our feature selection decisions. Every
-feature ticket should eventually have exactly one of the following labels,
-which we call *Feature Selection labels*:
-
 * `feature in 1.0`_ - These are features we are committed to.
 * `feature maybe in 1.0`_ - These are features which require more analysis
   before we decide to commit to them or not. *By default* we *will not*
@@ -22,74 +18,16 @@ which we call *Feature Selection labels*:
   not have in 1.0. There are some features which we *really would like*
   in this category, which hopefully can be deployed in post-1.0.
 
-Tickets which need to be categorized as above should be placed in
-the "Feature Triage queue" which is represented with the
-`needs prioritization`_ label.
-
-* features to be triaged: `needs prioritization`_ label.
-
-We've already cleared the initial glut of feature proposals from a long
-brainstorming phase. Now this query should have few tickets at any given
-time, and we have a process to check this query every week.
-
-.. _`needs prioritization`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+prioritization%22
-
-* `feature in 1.0`_ - These are features we are committed to.
-* `feature maybe in 1.0`_ - These are features which require more analysis
-  before we decide to commit to them or not. *By default* we *will not*
-  incorporate these features.
-* `feature not in 1.0`_ - These are features which we certainly will
-
 Triage Queues
 =============
 
 Quick links:
 
-* `engineering queue`_
-* `science queue`_
-* The Whole Queue, which is just the `needs prioritization`_ label
+* `engineering queue`_ - Tickets to prioritize in engineering team. ``label:"needs prioritization" -label:"science needed"``
+* `science queue`_ - Tickets to prioritize in zdep team. ``label:"needs prioritization" label:"science needed"``
+
+* `needs prioritization`_ label is the union of both queues. ``label:"needs prioritization"``
 * `science needed`_ label (not by itself a triage queue)
-
-Description
------------
-
-There are two triage queues (as well as their union):
-
-* The `engineering queue`_ have the `needs prioritization`_ label *but
-  not* the `science needed`_ label.
-* The `science queue`_ have the `needs prioritization`_ *and* the
-  `science needed`_ label.
-
-Note that all four combinations of these two labels are meaningful states:
-
-* Ticket with neither label have either never been considered for triage,
-  or we've already considered them and categorized them appropriately.
-* Any ticket with `needs prioritization`_ is in the `whole triage queue` which
-  is the union of the two queues above.
-* Any ticket with `science needed`_ but without `needs prioritization`_
-  is a ticket for which we'd like scientist help, but has already been
-  assigned/categorized, or has never been through this queue.
-
-The union of both queues is simply the `needs prioritization`_ label.
-
-Processes
----------
-
-If at any time anyone creates a ticket and wants the team to review the
-ticket, they place them into the triage queue by adding
-`needs prioritization`_.
-
-**Engineering Meeting:** Every week we have an engineering meeting that
-reviews the `engineering queue`_ and empties the queue by appropriately
-categorizing tickets. (Notice that one way to remove a ticket from the
-queue is to *leave* the `needs prioritization`_ label and to *add* the
-`science needed`_ label to move it to the `science queue`_.)
-
-Every week we have a meeting with the scientists, and in that meeting
-we empty the `science queue`_ by appropriately categorizing the
-tickets. If the ticket is a priority, the best way to categorize it is
-to assign it to a specific person.
-
 
 .. links:
 
