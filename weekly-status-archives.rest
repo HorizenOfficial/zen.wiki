@@ -3114,3 +3114,75 @@ Friction
 .. _`zerocashd #394`: https://github.com/Electric-Coin-Company/zerocashd/issues/394
 .. _`zerocashd #413`: https://github.com/Electric-Coin-Company/zerocashd/issues/413
 .. _`zerocashd #415`: https://github.com/Electric-Coin-Company/zerocashd/issues/415.. _`zerocashd #415`: https://github.com/Electric-Coin-Company/zerocashd/issues/415
+
+
+
+ ZECC Weekly Status for 2015-11-18
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+To understand the purpose and editorial conventions, read
+[[about the weekly status]].
+
+Current Milestone
+-----------------
+
+* **Milestone:** `calgary design snowflake`_
+* **Due date:** 2015-11-18
+* **Primary tickets:** `zerocashd #415`_
+
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* Closed the `private alpha`_ milestone.
+* Worked on the "Calgary Snowflake Design".
+* Changed out milestone usage to general "timeboxes".
+* Started on a rough roadmap to be refined as we go: [[roadmap]]
+
+Upcoming Tasks:
+~~~~~~~~~~~~~~~
+
+* Aid alpha testers as they run into issues, invite more participants,
+  solicit more feedback.
+* Wrap up `calgary design snowflake`_ design spec and email it to
+  zcash-dev for feedback.
+* Begin on the implementation.
+* Begin incorporating other feature goals into the roadmap.
+
+Upcoming Milestones
+-------------------
+
+* Redesign the Protocol Integration for Protect/Pour operations.
+
+  - new policies for automated test & stricter review
+  - stable CI infrastructure
+  - we will split "Calgary design" into several bite sized (~2 week) milestones)
+
+* Start a concurrent engineering effort for multi-party parameter setup.
+* Begin implementing `feature in 1.0`_ features while doing time release alpha/betas.
+* Coordinate with PR/Marketing plan to prepare the public beta/anouncements/website.
+
+Completed Milestones
+--------------------
+
+* Rebase to upstream v0.10.0
+* automate build process (milestone `Fix new dev snags`_)
+* Continuous Integration Support
+* Feature Triage. Distinguished between `feature in 1.0`_,
+  `feature maybe in 1.0`_, and `feature not in 1.0`_.
+* Set up a persistent testnet (`testnet`_ milestone).
+* Launched a `private alpha`_ with a new RPC interface.
+
+
+Friction
+--------
+
+* Nathan had food poisoning, lost 1.5 days.
+
+.. links below
+
+.. _`zerocashd #415`: https://github.com/Electric-Coin-Company/zerocashd/issues/415

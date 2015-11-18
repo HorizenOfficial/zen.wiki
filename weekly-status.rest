@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-11-18
+ ZECC Weekly Status for 2015-11-25
 ===================================
 
 This is the engineering status report.
@@ -21,10 +21,7 @@ Current Milestone
 Accomplishments
 ---------------
 
-* Closed the `private alpha`_ milestone.
-* Worked on the "Calgary Snowflake Design".
-* Changed out milestone usage to general "timeboxes".
-* Started on a rough roadmap to be refined as we go: [[roadmap]]
+…
 
 Upcoming Tasks:
 ---------------
@@ -73,6 +70,4 @@ Friction
 
 .. links below
 
-.. _`zerocashd #187`: https://github.com/Electric-Coin-Company/zerocashd/issues/187
-.. _`zerocashd #266`: https://github.com/Electric-Coin-Company/zerocashd/issues/266
 .. _`zerocashd #415`: https://github.com/Electric-Coin-Company/zerocashd/issues/415
