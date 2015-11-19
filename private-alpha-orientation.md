@@ -60,25 +60,7 @@ to our test network and interact.
 
 ## Building
 
-Our implementation of zerocash differs little from upstream bitcoin in many respects. **If you have an existing installation of a Bitcoin wallet on the machine you're installing, you're strongly encouraged NOT to install zerocash on it.** Please consider installing on a VM or docker container instead.
-
-### Dependencies
-
-On Debian, the install the following essential building components.
-
-```
-sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config
-```
-
-### Let's go!
-
-Clone our git repository and build things just like you'd build bitcoind.
-
-```
-git clone https://github.com/Electric-Coin-Company/zerocashd.git
-cd zerocashd
-./zcutil/build.sh
-```
+Our building instructions live in [[building]], and if you're the cautious kind, you'd also follow the [[testing]] instructions after that.
 
 ## Configure
 

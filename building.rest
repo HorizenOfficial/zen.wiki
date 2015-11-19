@@ -4,6 +4,10 @@
 
 Currently building ``zerocashd`` is slightly different than upstream ``bitcoin``.
 
+**Warning:** If you have an existing installation of a Bitcoin wallet on the machine you're installing, you're strongly encouraged not to install zerocash on it. Please consider installing on a VM or docker container instead. See: `zerocashd #436`_
+
+.. _`zerocashd #436`: https://github.com/Electric-Coin-Company/zerocashd/issues/436
+
 System Setup
 ============
 
