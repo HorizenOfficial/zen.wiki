@@ -9,7 +9,7 @@ including its revision history.
 Getting Started
 ---------------
 
-Watch the [[Buildbot]]. Because the Buildbot is watching you.
+Watch the `Buildbot`_. Because the Buildbot is watching you.
 
 .. _`buildbot`: http://ci.leastauthority.com:8010/
 
