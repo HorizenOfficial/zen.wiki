@@ -9,6 +9,10 @@ including its revision history.
 Getting Started
 ---------------
 
+Watch the [[Buildbot]]. Because the Buildbot is watching you.
+
+.. _`buildbot`: http://ci.leastauthority.com:8010/
+
 To use the software, start with the [[building]], local [[testing]], and public [[testnet]] instructions
 
 Developer information lives on the [[dev]] page.
