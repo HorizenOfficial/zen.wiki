@@ -19,7 +19,7 @@ This is our roadmap, to be refined over time.
 #. `Calgary Implementation` - see: https://github.com/Electric-Coin-Company/zerocashd/blob/zc.v0.10.0.latest/doc/zcash/calgary.md#stage-1-foundations
 #. … ill-defined intermediate stages …
 #. **Target Date: 2016-01-15** `Public Alpha` - Coincides with PR.
-#. `Beta Release` - a public release with all of our `feature in 1.0`_
+#. **Target Date: 2016-04-01** `Beta Release` - a public release with all of our `feature in 1.0`_
    goals (see `Feature Selection`_ below).
 #. `1.0 Feature Freeze` - a cutoff after which no feature changes are
    allowed.
