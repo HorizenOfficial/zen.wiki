@@ -53,7 +53,7 @@ Upcoming Milestones
 ===================
 
 **FIXME:** This section should be removed from this document and
-integrated into the roadmap:
+integrated into the `development roadmap`_:
 
 * Public Alpha: not feature complete, publicly available, launched
   prior to Wired article, *hopefully* easier to use than private alpha
@@ -68,20 +68,7 @@ integrated into the roadmap:
 Completed Milestones
 ====================
 
-* Rebase to upstream v0.10.0
-* automate build process (milestone `Fix new dev snags`_)
-* Continuous Integration Support
-* Feature Triage. Distinguished between `feature in 1.0`_,
-  `feature maybe in 1.0`_, and `feature not in 1.0`_.
-* Set up a persistent testnet (`testnet`_ milestone).
-* Launched a `private alpha`_ with a new RPC interface.
-* Specified a new design for zerocash <-> bitcoin protocol integration.
-
-.. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
-.. _`testnet`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=milestone%3A%22testnet+and+automated+tests%22
-.. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
-.. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20maybe%20in%201.0
-.. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20not%20in%201.0
+This section has been removed and is redundant with the `development roadmap`_.
 
 Friction
 ========
@@ -93,4 +80,4 @@ Friction
 .. _`libzerocash #19`: https://github.com/zerocash/libzerocash/issues/19
 .. _`Dec 7 Timebox`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Dec%207%20Timebox
 .. _`development roadmap`: https://github.com/Electric-Coin-Company/zerocashd/wiki/roadmap
-.. _`private alpha`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=milestone%3A%22private+alpha%22
+.. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
