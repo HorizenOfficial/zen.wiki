@@ -107,26 +107,26 @@ Task Summary
   format in the zerocash paper. In Fig 2.
 
 Science discussion
-==================
+------------------
 
 These are all far-from-exact-quotes:
 
 engineering update followup
----------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Daira points out she isn't clear which academics to ask questions / make requests to for which specializations.
 
 Eli: send highlevel circuit spec/design (not C++ code) my way.
 
 Deterministic Generation
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sean: Can we deterministically generate as many as possible Coin/Bucket values as possible rather than relying on random generation?
 
 Matt: We already have a proposal to do that, but [...security issue?].
 
 Changing Pour performance
--------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sean: some ideas:
 
@@ -160,7 +160,7 @@ Matt, Daira, Ian, Andrew, Eran, Nathan, Zooko
 
 
 Bootstrapped Circuits that are "more efficient" when the tree is less full
---------------------------------------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sean summarizes the idea. [FIXME]
 
@@ -180,7 +180,7 @@ Daira: Less than I expected, and if you do multiple heights at each layer
 
 
 Collision Resistant Hash Function
----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Andrew: I posted about Ajtai [sp?] ... Elaine's students... needs 4 rows rather than 1 row.
 
@@ -188,7 +188,7 @@ Eran: Hasn't looked at the analysis, but is not surprised because 1 row was susp
 
 
 Non-collision-resistant hash functions
---------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sean: We had a lot of discussion about collision resistance in the Merkle Tree, and we need it for the commitment tracking.  There are "work-arounds" but they may have scary edge conditions (eg: miners have an attack).
 
@@ -214,7 +214,7 @@ Andrew: It's configurable. It doesn't use blocks. A lattice might be at least 24
 
 
 Precomputation
---------------
+~~~~~~~~~~~~~~
 
 Nathan: I'll arrange a meeting for "precomputation"
 
