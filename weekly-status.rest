@@ -93,6 +93,8 @@ Task Summary
 
 - Nathan:
 
+  + arrange a meeting with topic of "precomputation" with attendees:
+    Sean, Matt, Daira, Ian, Andrew, Eran, Nathan, Zooko
   + add engineering process: elevate any circuit changes to zdep meeting.
   + separate design and impl review processes: rfc repo vs libzerocash PRs
   + figure out label or something to mark some PRs as "not mergeable
