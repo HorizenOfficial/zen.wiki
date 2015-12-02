@@ -81,3 +81,148 @@ Friction
 .. _`Dec 7 Timebox`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Dec%207%20Timebox
 .. _`development roadmap`: https://github.com/Electric-Coin-Company/zerocashd/wiki/roadmap
 .. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
+
+
+Meeting Notes
+=============
+
+Task Summary
+------------
+
+- Nathan:
+
+  + add engineering process: elevate any circuit changes to zdep meeting.
+  + separate design and impl review processes: rfc repo vs libzerocash PRs
+  + figure out label or something to mark some PRs as "not mergeable
+    without academic team green light." (Implies need for assignment to
+    a specific scientist.)
+
+- Everyone: join zcash-dev.
+- Ian:
+  + join IRC to get the best chance of hearing circuit and other design chatter.
+  + send Nathan the paper source.
+- Engineering Team: Eli proposes when circuits are specified, use the
+  format in the zerocash paper. In Fig 2.
+
+Science discussion
+==================
+
+These are all far-from-exact-quotes:
+
+engineering update followup
+---------------------------
+
+Daira points out she isn't clear which academics to ask questions / make requests to for which specializations.
+
+Eli: send highlevel circuit spec/design (not C++ code) my way.
+
+Deterministic Generation
+------------------------
+
+Sean: Can we deterministically generate as many as possible Coin/Bucket values as possible rather than relying on random generation?
+
+Matt: We already have a proposal to do that, but [...security issue?].
+
+Changing Pour performance
+-------------------------
+
+Sean: some ideas:
+
+* low hanging fruit like changing Merkle Tree hash function
+* multiple circuits for variable arity Pours where fewer inputs require less proving time.
+* [... I totally lost this proposal from Sean ...]
+
+Matt: The last proposal is concerning due to performance reasons. It's also scary because of "leakage".
+
+[Nathan wonders: Side channel leakage?]
+
+Zooko [summarizing convo]: It's plausible and may help with runtime expense, and/or precomputation.
+
+Zooko: question: isn't this similar to Pour-to-self as a pre-computation, then a cleartext xfer on demand.
+
+Sean: This leaks the transfer value.
+
+Matt: This is concerning because it's so speculative and requires so many changes that it would take months and months of effort.
+
+[Nathan thinks: -and introduces security risk and development-failure-risk.]
+
+Zooko: I agree with Matt the schedule/effort/risk is concerning, but I also have a concern that Pours are too expensive for the 1.0 launch.
+
+[... lost some convo...]
+
+Zooko: Engineering is now much more efficient.
+
+
+**Task:** Nathan will set up a meeting for Pour pre-computation discussion: Sean,
+Matt, Daira, Ian, Andrew, Eran, Nathan, Zooko
+
+
+Bootstrapped Circuits that are "more efficient" when the tree is less full
+--------------------------------------------------------------------------
+
+Sean summarizes the idea. [FIXME]
+
+Eran: the overhead is non-negligible, eg: 5 to 10 seconds per cycle for bootstrapping overhead, not application payload.
+
+Daira: If application payload is large enough, then it might justify bootstrapping.
+
+Eran: My gut feeling after other optimizations (new hash function, lower tree depth), bootstrapping wouldn't pay-off.
+
+Daira: My intuition is the same, but we should measure the overhead
+
+Madars: Bootstrapping numbers in paper are for 80bit security, 128 would be even more.
+
+Ian: In the past, Eran said it's "roughly same cost as sha256 circuit, at least as expensive".
+
+Daira: Less than I expected, and if you do multiple heights at each layer
+
+
+Collision Resistant Hash Function
+---------------------------------
+
+Andrew: I posted about Ajtai [sp?] ... Elaine's students... needs 4 rows rather than 1 row.
+
+Eran: Hasn't looked at the analysis, but is not surprised because 1 row was suspicious. This means bootstrapping would be more expensive.
+
+
+Non-collision-resistant hash functions
+--------------------------------------
+
+Sean: We had a lot of discussion about collision resistance in the Merkle Tree, and we need it for the commitment tracking.  There are "work-arounds" but they may have scary edge conditions (eg: miners have an attack).
+
+Daira: It's possible to have collision-resistance in the Merkle Tree construction, even when the hash function does *not* have collision resistance.
+
+Ian: What's the rationale or is there a specific hash function we want motivating this?
+
+Nathan: I think it's a security argument - (second?) pre-image resistance seems like a much sturdier foundation than collision resistance.
+
+Ian & Daira discuss ways to do this efficiently enough to do even if we have a hash function currently believed to be collision resistant as a "defense in depth".
+
+Sean: Can we drop the IV for efficiency?
+
+Daira: Some hash function research models attackers controlling IV, but this isn't generally assumed.
+
+Ian: ... something I missed.
+
+Daira: It's a non-standard assumption for hash functions.
+
+Ian: How wide is the Ajtai block?
+
+Andrew: It's configurable. It doesn't use blocks. A lattice might be at least 240 bits.
+
+
+Precomputation
+--------------
+
+Nathan: I'll arrange a meeting for "precomputation"
+
+Ian: We need to know what the motivation for precomputation is. If it's memory, rather than time, precomp doesn't help.  What is the use case for zcash at all?  Depending on what it is, 3min Pours may be acceptable.
+
+Eran asks about memory cost for current circuit, discusses some modeling on phones.
+
+Ian: There's potential for "streaming" proofs, but there's been no progress.
+
+Eran: There's some work on it, but there are some FFT blocks somewhere that define the minimum bound on memory high-water-mark. You *can* turn down FFT windows as much as you want, but then there's a non-linear time cost that's expensive.
+
+
+
