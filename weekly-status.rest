@@ -103,6 +103,7 @@ Task Summary
 
 - Everyone: join zcash-dev.
 - Ian:
+
   + join IRC to get the best chance of hearing circuit and other design chatter.
   + send Nathan the paper source.
 - Engineering Team: Eli proposes when circuits are specified, use the
