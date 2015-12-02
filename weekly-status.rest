@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-11-25
+ ZECC Weekly Status for 2015-12-02
 ===================================
 
 This is the engineering status report.
@@ -9,42 +9,61 @@ For previous status updates, see the [[weekly status archives]].
 To understand the purpose and editorial conventions, read
 [[about the weekly status]].
 
+Announcements
+=============
+
+* We're switching to "timeboxed milestones" on Github. All work we do
+  will show up here, even when it's on different topics.
+* Ensure everyone at this meeting knows about our `development roadmap`_.
+  We refine this at each timeboxed milestone.
+* We're modifying the Zerocash circuit, so we need a feedback loop
+  between our circuit changes and the research's security reasoning. The
+  only changes we have in the works currently are `libzerocash #19`_.
+
 Current Milestone
 =================
 
-* **Milestone:** `calgary design snowflake`_
-* **Due date:** 2015-11-18
-* **Primary tickets:** `zerocashd #415`_
-
-.. _`calgary design snowflake`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Calgary%20Design%20Snowflake
+* **Milestone:** `Dec 7 Timebox`_
+* **Due date:** 2015-12-07
 
 Accomplishments
 ---------------
 
-…
+* Began the implementation of the `Calgary Snowflake design`_
+* Improved automated tests of `libzerocash`; discovered a few bugs and fixed some.
+* (review-ready) Improved the private alpha branch by renaming the
+  binaries and data directories to not be named ``bitcoin``. (which *could*
+  be dangerous if any alpha users had live bitcoin installs!
+* Started a new implementation branch atop upstream ``v0.11.2``. This
+  is *not* a rebase, but a rewrite of the ``zc-raw-*`` interface with the
+  new design, using rigorous review and testing.
+
+.. _`Calgary Snowflake design`: https://github.com/Electric-Coin-Company/zerocashd/blob/zc.v0.10.0.latest/doc/zcash/calgary.md
 
 Upcoming Tasks:
 ---------------
 
-* Aid alpha testers as they run into issues, invite more participants,
-  solicit more feedback.
-* Wrap up `calgary design snowflake`_ design spec and email it to
-  zcash-dev for feedback.
-* Begin on the implementation.
-* Begin incorporating other feature goals into the roadmap.
+* Add a design doc for the zerocash circuit which has specification,
+  rationale, and known tradeoffs in security / efficiency (all distinct).
+* Link and build `libzerocash` into the new branch.
+* Ensure new branch automated tests are executed by buildbot.
+* Begin on `CTransaction` changes in the new branch.
 
 Upcoming Milestones
 ===================
 
-* Redesign the Protocol Integration for Protect/Pour operations.
+**FIXME:** This section should be removed from this document and
+integrated into the roadmap:
 
-  - new policies for automated test & stricter review
-  - stable CI infrastructure
-  - we will split "Calgary design" into several bite sized (~2 week) milestones)
-
+* Public Alpha: not feature complete, publicly available, launched
+  prior to Wired article, *hopefully* easier to use than private alpha
+  (bonus goal).
 * Start a concurrent engineering effort for multi-party parameter setup.
-* Begin implementing `feature in 1.0`_ features while doing time release alpha/betas.
-* Coordinate with PR/Marketing plan to prepare the public beta/anouncements/website.
+* Begin implementing `feature in 1.0`_ features while doing time release
+  alpha/betas.
+* Coordinate with PR/Marketing plan to prepare the public
+  beta/anouncements/website. Main coordination point: "public alpha"
+  just before Wired article.
 
 Completed Milestones
 ====================
@@ -56,6 +75,7 @@ Completed Milestones
   `feature maybe in 1.0`_, and `feature not in 1.0`_.
 * Set up a persistent testnet (`testnet`_ milestone).
 * Launched a `private alpha`_ with a new RPC interface.
+* Specified a new design for zerocash <-> bitcoin protocol integration.
 
 .. _`Fix new dev snags`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Fix%20new%20dev%20snags
 .. _`testnet`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=milestone%3A%22testnet+and+automated+tests%22
@@ -70,4 +90,4 @@ Friction
 
 .. links below
 
-.. _`zerocashd #415`: https://github.com/Electric-Coin-Company/zerocashd/issues/415
+.. _`libzerocash #19`: https://github.com/zerocash/libzerocash/issues/19
