@@ -11,6 +11,7 @@ Getting Started
 
 Watch the `Buildbot`_. Because the Buildbot is watching you.
 
+.. _`Buildbot`: http://ci.leastauthority.com:8010/
 
 To use the software, start with the [[building]], local [[testing]], and public [[testnet]] instructions
 
