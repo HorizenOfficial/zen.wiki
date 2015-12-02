@@ -26,6 +26,8 @@ Current Milestone
 * **Milestone:** `Dec 7 Timebox`_
 * **Due date:** 2015-12-07
 
+.. _`Dec 7 Timebox`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Dec%207%20Timebox
+
 Accomplishments
 ---------------
 
@@ -91,3 +93,7 @@ Friction
 .. links below
 
 .. _`libzerocash #19`: https://github.com/zerocash/libzerocash/issues/19
+
+.. _`private alpha`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=milestone%3A%22private+alpha%22
+
+.. _`development roadmap`: https://github.com/Electric-Coin-Company/zerocashd/wiki/roadmap'
