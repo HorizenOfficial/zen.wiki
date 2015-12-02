@@ -77,7 +77,7 @@ Friction
 
 .. links below
 
-.. _`libzerocash #19`: https://github.com/zerocash/libzerocash/issues/19
+.. _`libzerocash #19`: https://github.com/Electric-Coin-Company/libzerocash/pull/19
 .. _`Dec 7 Timebox`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Dec%207%20Timebox
 .. _`development roadmap`: https://github.com/Electric-Coin-Company/zerocashd/wiki/roadmap
 .. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
