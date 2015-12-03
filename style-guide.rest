@@ -1,5 +1,15 @@
+Formats
+-------
+
 rst for wiki pages.
 
 md for docs in source repo.
 
-FIXME!
+Source code
+-----------
+
+Naming
+``````
+
+Zcash-specific member variables or struct fields should have a "zc_" prefix identifying them as such. This goes before any Hungarian notation.
+
