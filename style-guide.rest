@@ -16,5 +16,5 @@ Zcash-specific member variables or struct fields should have a "zc_" prefix iden
 Macro Constants
 ````````````````
 
-Macro constants should be prefixed with a library-specific name, and be in `UPPERCASE`. Arithmetic expressions in macros MUST be surrounded by parenthesis.
+Macro constants should be prefixed with a library-specific name, and be in ``UPPERCASE``. Arithmetic expressions in macros MUST be surrounded by parenthesis.
 
