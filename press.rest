@@ -5,6 +5,8 @@
 **Note:** This is an *informal* collection of press related to zerocash,
 zerocoin, The Zerocoin Electric Coin Company, or this project.
 
+**2015-12-08:** http://allcoinsnews.com/2015/12/07/building-consensus-or-kicking-the-can-down-the-road-scaling-bitcoin-hong-kong-showcases-core-bips/
+
 **2015-11-04:** http://www.wired.com/2015/11/zerocoin-startup-revives-the-dream-of-truly-anonymous-money/
 
 - Follow up chatter: https://news.ycombinator.com/item?id=10516760
