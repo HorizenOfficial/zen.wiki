@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-12-02
+ ZECC Weekly Status for 2015-12-09
 ===================================
 
 This is the engineering status report.
@@ -14,33 +14,17 @@ To understand the purpose and editorial conventions, read
 Announcements
 =============
 
-* We're switching to "timeboxed milestones" on Github. All work we do
-  will show up here, even when it's on different topics.
-* Ensure everyone at this meeting knows about our `development roadmap`_.
-  We refine this at each timeboxed milestone.
-* We're modifying the Zerocash circuit, so we need a feedback loop
-  between our circuit changes and the research's security reasoning. The
-  only changes we have in the works currently are `libzerocash #19`_.
+* New link added to [[press]]: http://allcoinsnews.com/2015/12/07/building-consensus-or-kicking-the-can-down-the-road-scaling-bitcoin-hong-kong-showcases-core-bips/
 
 Current Milestone
 =================
 
-* **Milestone:** `Dec 7 Timebox`_
-* **Due date:** 2015-12-07
+* **Milestone:** `Dec 21 Timebox`_
 
 Accomplishments
 ---------------
 
-* Began the implementation of the `Calgary Snowflake design`_
-* Improved automated tests of `libzerocash`; discovered a few bugs and fixed some.
-* (review-ready) Improved the private alpha branch by renaming the
-  binaries and data directories to not be named ``bitcoin``. (which *could*
-  be dangerous if any alpha users had live bitcoin installs!
-* Started a new implementation branch atop upstream ``v0.11.2``. This
-  is *not* a rebase, but a rewrite of the ``zc-raw-*`` interface with the
-  new design, using rigorous review and testing.
-
-.. _`Calgary Snowflake design`: https://github.com/Electric-Coin-Company/zerocashd/blob/zc.v0.10.0.latest/doc/zcash/calgary.md
+…
 
 Upcoming Tasks:
 ---------------
