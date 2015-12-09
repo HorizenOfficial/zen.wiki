@@ -18,12 +18,16 @@ This is our roadmap, to be refined over time.
    ``zc-raw-*`` API.
 #. `Calgary Implementation` - see: https://github.com/Electric-Coin-Company/zerocashd/blob/zc.v0.10.0.latest/doc/zcash/calgary.md#stage-1-foundations
 #. … ill-defined intermediate stages …
-#. **Target Date: 2016-01-15** `Public Alpha` - Coincides with PR.
-#. **Target Date: 2016-04-01** `Beta Release` - a public release with all of our `feature in 1.0`_
-   goals (see `Feature Selection`_ below).
+#. **Synchronization Point - Target Date: 2016-01-??**: Website launch
+#. **Target Date: 2016-01-15**: `Public Alpha` - ``zc-raw-*`` RPC interface. Few features.
+#. Start mpc engineering track.
+#. **Synchronization Point - Target Date: 2016-01-16?** PR event - online article.
+#. **Synchronization Point - Target Date: 2016-01-20?** PR event - print article.
+#. **Target Date: 2016-04-01** `Beta Release` - a public release with
+   all of our `feature in 1.0`_ goals (see `Feature Selection`_ below).
 #. `1.0 Feature Freeze` - a cutoff after which no feature changes are
    allowed.
-#. `Parameter Ceremony` - the official ceremony for secure parameter
+#. **Synchronization Point - Target Date: ???**: `Parameter Ceremony` - the official ceremony for secure parameter
    selection.
 #. **Target Date: 2016-08-01** - `1.0 Launch` - the birth of the official blockchain.
 #. `1.1 Release` - a set of `feature not in 1.0`_,
