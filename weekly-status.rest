@@ -26,8 +26,8 @@ Accomplishments
 * In-Progress: Changes to ``CTransaction`` to fit new design.
 * In-Progress: Building/linking new ``libzerocash`` into new ``zc.v0.11.2.latest`` branch.
 
-Upcoming Tasks:
----------------
+Upcoming Tasks
+--------------
 
 * Add a design doc for the zerocash circuit which has specification,
   rationale, and known tradeoffs in security / efficiency (all distinct).
