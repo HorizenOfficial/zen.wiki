@@ -22,7 +22,9 @@ Current Milestone
 Accomplishments
 ---------------
 
-…
+* `zerocashd #391`_ - Fixed compact Merkle Tree bug.
+* In-Progress: Changes to ``CTransaction`` to fit new design.
+* In-Progress: Building/linking new ``libzerocash`` into new ``zc.v0.11.2.latest`` branch.
 
 Upcoming Tasks:
 ---------------
