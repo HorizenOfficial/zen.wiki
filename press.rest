@@ -5,6 +5,16 @@
 **Note:** This is an *informal* collection of press related to zerocash,
 zerocoin, The Zerocoin Electric Coin Company, or this project.
 
+
+**2015-12-08:** https://medium.com/@lopp/scaling-bitcoin-hong-kong-recap-9a28f5a57f43#.nan8iykay
+
+Contains factual error:
+
+    However, if any participant in the setup procedure retains the private
+    data corresponding to the public parameters, the system would continue
+    to provide anonymity guarantees, but it would be possible to forge
+    fraudulent coins.
+
 **2015-12-08:** http://allcoinsnews.com/2015/12/07/building-consensus-or-kicking-the-can-down-the-road-scaling-bitcoin-hong-kong-showcases-core-bips/
 
 **2015-11-04:** http://www.wired.com/2015/11/zerocoin-startup-revives-the-dream-of-truly-anonymous-money/
