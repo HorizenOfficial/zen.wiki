@@ -3185,7 +3185,6 @@ Friction
 
 .. links below
 
-.. _`zerocashd #415`: https://github.com/Electric-Coin-Company/zerocashd/issues/415
 
 
  ZECC Weekly Status for 2015-12-02
@@ -3271,7 +3270,6 @@ Friction
 .. _`libzerocash #19`: https://github.com/Electric-Coin-Company/libzerocash/pull/19
 .. _`Dec 7 Timebox`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Dec%207%20Timebox
 .. _`development roadmap`: https://github.com/Electric-Coin-Company/zerocashd/wiki/roadmap
-.. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zerocashd/labels/feature%20in%201.0
 
 
 Meeting Notes
