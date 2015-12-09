@@ -17,6 +17,7 @@ Current Milestone
 =================
 
 * **Milestone:** `Dec 21 Timebox`_
+* See where we are in the [[Roadmap]].
 
 Accomplishments
 ---------------
