@@ -28,6 +28,7 @@ This is our roadmap, to be refined over time.
    allowed.
 #. **Target Date: 2016-05-01?** MPC software ready for practice runs / refinement.
 #. **Synchronization Point - Target Date: ???**: `Parameter Ceremony` - the official ceremony for secure parameter selection.
+#. **Synchronization Point - Target Date: 2016-05-??** - Stewardship Org established.
 #. **Target Date: 2016-08-01** - `1.0 Launch` - the birth of the official blockchain.
 #. `1.1 Release` - a set of `feature not in 1.0`_, `feature maybe in 1.0`_, and other features which:
 
