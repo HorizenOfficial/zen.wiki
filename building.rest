@@ -47,7 +47,7 @@ You need to install git, the basic build tools, and python (for the system test)
     $ sudo apt-get install \
         build-essential pkg-config libgtest-dev libc6-dev m4 \
         g++-multilib autoconf libtool ncurses-dev unzip git python \
-        zlib1g-dev wget
+        zlib1g-dev wget bsdmainutils
 
 Note: You shouldn't need to install *any* dependencies. These should all
 be fetched and built by the build process. (If this is not true work
