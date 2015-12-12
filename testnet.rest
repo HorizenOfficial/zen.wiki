@@ -67,8 +67,9 @@ The first line of this file specifies which of the testnet nodes (domain and por
 
 
 Fetch the proving / verifying keys:
-    http://zca.sh/downloads/zc-testnet-alpha-proving.key
-    http://zca.sh/downloads/zc-testnet-alpha-verification.key
+
+    - http://zca.sh/downloads/zc-testnet-alpha-proving.key
+    - http://zca.sh/downloads/zc-testnet-alpha-verification.key
 
 
 Start the node by running:
