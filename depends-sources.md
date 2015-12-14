@@ -11,4 +11,6 @@ To update the `depends-sources`, you must first have used the `./depends` system
 rsync -zuvr -e ssh ./depends/sources/ taylor@zca.sh:/var/www/html/depends-sources/
 ```
 
+Replace `taylor` with your username on `zca.sh`.
+
 **WARNING:** Currently, if you upload attacker-controlled things that Apache will execute, like perhaps PHP scripts, then you're giving the attacker arbitrary code execution as `www-data`. This will be fixed in the future.
