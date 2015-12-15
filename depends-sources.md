@@ -3,7 +3,7 @@ We mirror all of the depends packages at:
 ```
 https://zca.sh/depends-sources/*
 ```
-To update the `depends-sources` mirror, first make sure you have access to an account on `zca.sh` that can modify the `/var/www/html/depends-sources` directory. If you don't, then ask Taylor to create an account and add you to the `websiteeditors` group.
+To update the `depends-sources` mirror, first make sure you have access to an account on `zca.sh` that can modify the `/var/www/depends-sources` directory. If you don't, then ask Taylor to create an account and add you to the `dependseditors` group.
 
 To update the `depends-sources`, you must first have used the `./depends` system to download the files from their upstream locations. Do this simply by running the regular build process. They will appear in the `./depends/sources/` directory. To update `zca.sh/depends-sources`, make sure all the files that exist there exist on the server:
 
