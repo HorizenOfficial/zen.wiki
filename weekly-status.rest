@@ -52,7 +52,20 @@ Meeting Notes
 Tasks
 -----
 
-* Ping Madars if there any changes to the Parameter setup code.
+* Nathan:
+
+  - Ping Madars if there any changes to the Parameter setup code. Also,
+    get an answer for `zerocashd #505`_ so we know how to provide
+    constraints as input to parameter setup.
+  - Email zdep about meeting cancelations for the next two weeks.
+  - Arrange a meeting for Eli and others to give feedback on the
+    protocol spec. Make sure to invite the rest of zdep, because, eg
+    Ian is probably interested.
+
+* Zooko:
+
+  - Add DJB/Tanje Lange team and Eli to the set of recipients for the
+    lattice query.
 
 Transcript
 ----------
