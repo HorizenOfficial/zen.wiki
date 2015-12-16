@@ -53,7 +53,7 @@ Meeting Notes
 
 .. _`zerocashd #391`: https://github.com/Electric-Coin-Company/zerocashd/issues/391
 .. _`Dec 21 Timebox`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Dec%2021%20Timebox
-.. _`libzerocash #23`: https://github.com/zerocash/libzerocash/issues/23
+.. _`libzerocash #23`: https://github.com/zerocash/libzerocash/pull/23
 .. _`zerocashd #462`: https://github.com/Electric-Coin-Company/zerocashd/issues/462
 .. _`zerocashd #480`: https://github.com/Electric-Coin-Company/zerocashd/issues/480
 .. _`zerocashd #505`: https://github.com/Electric-Coin-Company/zerocashd/issues/505
