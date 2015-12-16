@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-12-09
+ ZECC Weekly Status for 2015-12-16
 ===================================
 
 This is the engineering status report.
@@ -11,7 +11,10 @@ For previous status updates, see the [[weekly status archives]].
 Announcements
 =============
 
-* New link added to [[press]]: http://allcoinsnews.com/2015/12/07/building-consensus-or-kicking-the-can-down-the-road-scaling-bitcoin-hong-kong-showcases-core-bips/
+* Added new [[press]] links:
+
+  - http://allcoinsnews.com/2015/12/07/building-consensus-or-kicking-the-can-down-the-road-scaling-bitcoin-hong-kong-showcases-core-bips/
+  - http://www.datanami.com/2015/11/24/data-privacy-gets-a-makeover-with-zero-knowledge-scheme/?utm_content=buffer086b2&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
 Current Milestone
 =================
@@ -22,27 +25,35 @@ Current Milestone
 Accomplishments
 ---------------
 
+* Merged PR `libzerocash #23`_ - *Add Pour symmetry and variable input coin arity*
+* Started a `protocol specification`_.
 * `zerocashd #391`_ - Fixed compact Merkle Tree bug.
-* In-Progress: Changes to ``CTransaction`` to fit new design.
-* In-Progress: Building/linking new ``libzerocash`` into new ``zc.v0.11.2.latest`` branch.
+* `zerocashd #462`_ - In-Progress: Changes to ``CTransaction`` to fit new design.
+* `zerocashd #480`_ - In-Progress: Building/linking new ``libzerocash`` into new ``zc.v0.11.2.latest`` branch.
+
+.. _`protocol specification`: https://github.com/Electric-Coin-Company/zips/blob/master/protocol/protocol.pdf
 
 Upcoming Tasks
 --------------
 
-* Add a design doc for the zerocash circuit which has specification,
-  rationale, and known tradeoffs in security / efficiency (all distinct).
-* Link and build `libzerocash` into the new branch.
-* Ensure new branch automated tests are executed by buildbot.
-* Begin on `CTransaction` changes in the new branch.
+* tickets in `Dec 21 Timebox`_ milestone.
+* sync up on website
+* get scientist help on security impact of circuit changes
+* get latest update for MPC code
 
+Science Topics
+==============
 
-.. links below
-
-
+* `zerocashd #505`_ - *How do we configure the MPC setup for a particular circuit?*
 
 Meeting Notes
 =============
 
 …
+
 .. _`zerocashd #391`: https://github.com/Electric-Coin-Company/zerocashd/issues/391
 .. _`Dec 21 Timebox`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Dec%2021%20Timebox
+.. _`libzerocash #23`: https://github.com/zerocash/libzerocash/issues/23
+.. _`zerocashd #462`: https://github.com/Electric-Coin-Company/zerocashd/issues/462
+.. _`zerocashd #480`: https://github.com/Electric-Coin-Company/zerocashd/issues/480
+.. _`zerocashd #505`: https://github.com/Electric-Coin-Company/zerocashd/issues/505

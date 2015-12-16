@@ -17,6 +17,8 @@ Contains factual error:
 
 **2015-12-08:** http://allcoinsnews.com/2015/12/07/building-consensus-or-kicking-the-can-down-the-road-scaling-bitcoin-hong-kong-showcases-core-bips/
 
+**2015-11-25:** - http://www.datanami.com/2015/11/24/data-privacy-gets-a-makeover-with-zero-knowledge-scheme/?utm_content=buffer086b2&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 **2015-11-04:** http://www.wired.com/2015/11/zerocoin-startup-revives-the-dream-of-truly-anonymous-money/
 
 - Follow up chatter: https://news.ycombinator.com/item?id=10516760
