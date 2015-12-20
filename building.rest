@@ -82,8 +82,8 @@ build state, which is probably okay (and saves time) but there's some
 chance of weirdness there.
 
 This requires network use (to fetch all dependency sources) and
-builds all transitive dependencies, then builds ``./src/bitcoind`` and
-``./src/bitcoin-cli``. This takes something around 30-45 minutes,
+builds all transitive dependencies, then builds ``./src/zcashd`` and
+``./src/zcash-cli``. This takes something around 30-45 minutes,
 anecdotally.
 
 Non-debian-like Platforms
