@@ -1,10 +1,10 @@
 ====================
- Building Zerocashd
+ Building Zcash
 ====================
 
 Currently building ``zcash`` is slightly different than upstream ``bitcoin``.
 
-**Warning:** If you have an existing installation of a Bitcoin wallet on the machine you're installing, you're strongly encouraged not to install zerocash on it. Please consider installing on a VM or docker container instead. See: `zcash #436`_
+**Warning:** If you have an existing installation of a Bitcoin wallet on the machine you're installing, you're strongly encouraged not to install Zcash on it. Please consider installing on a VM or docker container instead. See: `zcash #436`_
 
 .. _`zcash #436`: https://github.com/Electric-Coin-Company/zcash/issues/436
 

@@ -1,7 +1,7 @@
 About
 =====
 
-A wiki for everything related to Zerocash design and implementation.
+A wiki for everything related to Zcash design and implementation.
 
 Please keep in mind that this repository may eventually become public,
 including its revision history.

@@ -1,11 +1,11 @@
-Welcome to the zerocash private alpha.
+Welcome to the Zcash private alpha.
 
 # Getting Involved
 
 We highly recommend joining the mailing list and our IRC channel:
 
 * Join the mailing list here: http://lists.zca.sh/listinfo/zcash-dev
-* IRC: the #zerocash room on irc.oftc.net
+* IRC: the #zcash room on irc.oftc.net
 
 # What is zcash?
 
@@ -27,13 +27,13 @@ your feedback, especially in areas of the feature set, the consensus
 protocol, the RPC interface, and security.
 
 This alpha is a fork from the v0.10.0 release of bitcoin. The current use of
-zerocash privacy features is accomplished through a low-level RPC interface.
+Zcash privacy features is accomplished through a low-level RPC interface.
 This interface serves as a proof-of-concept and should be "conceptually"
 complete, but we will probably make compatibility-breaking changes to
 it without much notice.
 
 The gui wallet is unmodified / untested, may not even build, and has no
-zerocash-specific features. (If you're more interested in trying this
+Zcash-specific features. (If you're more interested in trying this
 out when it has a friendlier gui interface, let us know.)
 
 It has known regressions against ``test_bitcoin`` and the test coverage
@@ -45,7 +45,7 @@ Zerocash is a modification to Bitcoin which allows value to be transferred into 
 
 In Bitcoin, all value lives in unspent transaction outputs (UTXOs). In zcash all value lives in either UTXOs or *buckets*. A bucket is similar to a TXO in that it holds a value and is either unspent or spent and can only be spent once. It is different from a UTXO because it requires a zc addr's secret key to be spent.
 
-The following basic units of operation occur in zerocash currently. (We intend to unify the two eventually.)
+The following basic units of operation occur in Zcash currently. (We intend to unify the two eventually.)
 
 Protect: Value is transferred into a zc address from "cleartext" or traditional Bitcoin transaction value. We call these *zcaddr* and *bcaddr* to avoid confusion. A Protect consumes one or more UTXOs to create a bucket.
 
@@ -109,7 +109,7 @@ Your daemon should now connect to our testnet.
 # Using zcash
 
 Note that this tutorial mixes standard Bitcoin RPC calls with new
-zerocash-specific ones. All of the zerocash-specific ones have a
+Zcash-specific ones. All of the Zcash-specific ones have a
 ``zc-raw-`` prefix.
 
 ## Obtain testcoins
@@ -156,7 +156,7 @@ outputs (TXNs) into a *bucket*.
 ### Get two zcash addresses
 
 Let's generate a couple zc addresses to send our cleartext value to. These
-"zerocash addresses" are distinct from "cleartext addresses". The latter are
+"Zcash addresses" are distinct from "cleartext addresses". The latter are
 just Bitcoin addresses and we call them *bcaddrs* for short, but the
 former are necessary for Protecting UTXOs into buckets and also for
 spending buckets, and we call them *zcaddrs** to avoid confusion.

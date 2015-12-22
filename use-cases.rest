@@ -1,16 +1,16 @@
 ====================
- Zerocash Use Cases
+ Zcash Use Cases
 ====================
 
 Related:
 
 * `zcash #72`_ *Create a use case document.*
-* A `google doc: Zerocash Use Case Brainstorm`_ which served as the seed for this document.
+* A `google doc: Zcash Use Case Brainstorm`_ which served as the seed for this document.
 
 
 .. _`zcash #72`: https://github.com/Electric-Coin-Company/zcash/issues/72
 
-.. _`google doc: Zerocash Use Case Brainstorm`: https://docs.google.com/a/leastauthority.com/document/d/1qjhDQ5rP4a2cwhJ8bEdZbRRxsRKMV-PRE4hiK8F97cA/edit#
+.. _`google doc: Zcash Use Case Brainstorm`: https://docs.google.com/a/leastauthority.com/document/d/1qjhDQ5rP4a2cwhJ8bEdZbRRxsRKMV-PRE4hiK8F97cA/edit#
 
 Use Cases
 =========
@@ -60,7 +60,7 @@ subset of that history.
 **Crash-only** - The ??? **FIXME**
 
 **Forward security for confidentiality of transaction history** - I use
-zerocash for a time, sending and receiving transactions, then my secrets
+Zcash for a time, sending and receiving transactions, then my secrets
 are compromised by an attacker, but they are unable to learn about my
 transactions prior to their compromise. (This does not refer to whether
 they can spend all of the money that I currently control.)
@@ -69,7 +69,7 @@ This is mutually exclusive with the subset of the Backup and
 Recovery use case in which I regain my own transaction
 records. (TODO: separate transaction history of spends vs receives.)
 
-**Forward security for spending authority** - I use zerocash for a
+**Forward security for spending authority** - I use Zcash for a
 time, sending and receiving transactions, then my secrets
 are compromised by an attacker, but they are unable to spend any of
 the money I currently control. (This does not refer to whether they

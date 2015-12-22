@@ -158,7 +158,7 @@ distinct issue numbers, so please add a cross-link in a comment on the PR. Comme
 Releases
 ========
 
-Zerocash release tags will take the following form:
+Zcash release tags will take the following form:
 
 ::
 
@@ -170,7 +170,7 @@ The parts are:
   Described above.
 
 ``<N>``
-  The zerocash revision. This number resets to zero every time ``<UPSTREAM TAG>`` changes, and increments with each new zerocash release upon the same ``<UPSTREAM TAG>``.
+  The Zcash revision. This number resets to zero every time ``<UPSTREAM TAG>`` changes, and increments with each new Zcash release upon the same ``<UPSTREAM TAG>``.
 
 
 Commit messages
