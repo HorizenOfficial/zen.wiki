@@ -1,8 +1,8 @@
 ===============
-Zcoin Testnet
+Zcash Testnet
 ===============
 
-This page explains how you can connect to the Zcoin testnet to try mining, sending transactions, etc.
+This page explains how you can connect to the Zcash testnet to try mining, sending transactions, etc.
 
 .. contents::
 
@@ -12,7 +12,7 @@ Infrastructure
 Overview
 ---------
 
-The ZCoin testnet daemons live on ``zcointest.leastauthority.com``. It is quite likely for the daemons to have crashed and be stopped. If the daemon is not started, and you want to connect, send email either to the zdep mailing list, or to ``taylor@leastauthority.com`` to have it restarted. The daemons run whichever revision of ``zc.v0.10.0.latest`` was last checked out on the server.
+The Zcash testnet daemons live on ``zcointest.leastauthority.com``. It is quite likely for the daemons to have crashed and be stopped. If the daemon is not started, and you want to connect, send email either to the zdep mailing list, or to ``taylor@leastauthority.com`` to have it restarted. The daemons run whichever revision of ``zc.v0.10.0.latest`` was last checked out on the server.
 
 The following daemons currently exist:
 

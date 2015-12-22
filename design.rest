@@ -2,12 +2,12 @@
  Design
 ========
 
-This page discusses the design of the ZCoin protocol as well as the
+This page discusses the design of the Zcash protocol as well as the
 reference implementation code design.
 
 .. contents::
 
-The ZCoin protocol integrates the Bitcoin protocol with the Zerocash
+The Zcash protocol integrates the Bitcoin protocol with the Zerocash
 protocol. There exist several approaches to this integration with a
 multitude of engineering constraints and design tradeoffs.
 
@@ -66,7 +66,7 @@ majority-implementation is de facto consensus, whether or not it is a
 
 Any code paths which affect consensus that are different versus Bitcoin
 core carry a risk of *implicit exceptions* to upstream consensus. The
-risk is that ZCoin may fork where Bitcoin does not fork, even when users
+risk is that Zcash may fork where Bitcoin does not fork, even when users
 behave identically.
 
 Consensus vs Standard Policy
@@ -77,7 +77,7 @@ and the "standard policy" (eg: the default policy of the most commonly
 deployed software).
 
 For example, Bitcoin clients can choose whether or not to relay
-transactions based on a heuristic "priority" system. How ZCoin integrates
+transactions based on a heuristic "priority" system. How Zcash integrates
 Zerocash into the protocol may affect the standard policy as well as
 consensus rules itself.
 
