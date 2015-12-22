@@ -7,9 +7,9 @@ We highly recommend joining the mailing list and our IRC channel:
 * Join the mailing list here: http://lists.zca.sh/listinfo/zcash-dev
 * IRC: the #zerocash room on irc.oftc.net
 
-# What is zerocashd?
+# What is zcash?
 
-[zerocashd](https://github.com/Electric-Coin-Company/zerocashd) is an
+[zcash](https://github.com/Electric-Coin-Company/zcash) is an
 implementation of the [zerocash protocol](http://zerocash-project.org/)
 integrated as a fork of Bitcoin.
 
@@ -43,7 +43,7 @@ needs a lot of love. Caveat emptor.
 
 Zerocash is a modification to Bitcoin which allows value to be transferred into cryptographic commitments. The tree of cryptographic commitments is permanent. In order to spend value which is "protected" by this scheme, you generate a [zero-knowledge proof](https://en.wikipedia.org/wiki/Zero-knowledge_proof) that you have authorized spending the protected value without exposing the cryptographic commitments, but also without the chance of double-spending.
 
-In Bitcoin, all value lives in unspent transaction outputs (UTXOs). In zerocashd all value lives in either UTXOs or *buckets*. A bucket is similar to a TXO in that it holds a value and is either unspent or spent and can only be spent once. It is different from a UTXO because it requires a zc addr's secret key to be spent.
+In Bitcoin, all value lives in unspent transaction outputs (UTXOs). In zcash all value lives in either UTXOs or *buckets*. A bucket is similar to a TXO in that it holds a value and is either unspent or spent and can only be spent once. It is different from a UTXO because it requires a zc addr's secret key to be spent.
 
 The following basic units of operation occur in zerocash currently. (We intend to unify the two eventually.)
 
@@ -106,7 +106,7 @@ These parameters were not generated on a secure machine, and should not be trust
 
 Your daemon should now connect to our testnet.
 
-# Using zerocashd
+# Using zcash
 
 Note that this tutorial mixes standard Bitcoin RPC calls with new
 zerocash-specific ones. All of the zerocash-specific ones have a
@@ -160,7 +160,7 @@ Let's generate a couple zc addresses to send our cleartext value to. These
 just Bitcoin addresses and we call them *bcaddrs* for short, but the
 former are necessary for Protecting UTXOs into buckets and also for
 spending buckets, and we call them *zcaddrs** to avoid confusion.
-[ref: #324](https://github.com/Electric-Coin-Company/zerocashd/issues/324)
+[ref: #324](https://github.com/Electric-Coin-Company/zcash/issues/324)
 
 ``./src/zcash-cli zc-raw-keygen``
 

@@ -27,9 +27,9 @@ Accomplishments
 
 * Merged PR `libzerocash #23`_ - *Add Pour symmetry and variable input coin arity*
 * Started a `protocol specification`_.
-* `zerocashd #391`_ - Fixed compact Merkle Tree bug.
-* `zerocashd #462`_ - In-Progress: Changes to ``CTransaction`` to fit new design.
-* `zerocashd #480`_ - In-Progress: Building/linking new ``libzerocash`` into new ``zc.v0.11.2.latest`` branch.
+* `zcash #391`_ - Fixed compact Merkle Tree bug.
+* `zcash #462`_ - In-Progress: Changes to ``CTransaction`` to fit new design.
+* `zcash #480`_ - In-Progress: Building/linking new ``libzerocash`` into new ``zc.v0.11.2.latest`` branch.
 
 .. _`protocol specification`: https://github.com/Electric-Coin-Company/zips/blob/master/protocol/protocol.pdf
 
@@ -44,7 +44,7 @@ Upcoming Tasks
 Science Topics
 ==============
 
-* `zerocashd #505`_ - *How do we configure the MPC setup for a particular circuit?*
+* `zcash #505`_ - *How do we configure the MPC setup for a particular circuit?*
 
 Meeting Notes
 =============
@@ -55,7 +55,7 @@ Tasks
 * Nathan:
 
   - Ping Madars if there any changes to the Parameter setup code. Also,
-    get an answer for `zerocashd #505`_ so we know how to provide
+    get an answer for `zcash #505`_ so we know how to provide
     constraints as input to parameter setup.
   - Email zdep about meeting cancelations for the next two weeks.
   - Arrange a meeting for Eli and others to give feedback on the
@@ -113,9 +113,9 @@ Nathan: I'll arrange the protocol-spec review meeting.
 
 ...
 
-.. _`zerocashd #391`: https://github.com/Electric-Coin-Company/zerocashd/issues/391
-.. _`Dec 21 Timebox`: https://github.com/Electric-Coin-Company/zerocashd/milestones/Dec%2021%20Timebox
+.. _`zcash #391`: https://github.com/Electric-Coin-Company/zcash/issues/391
+.. _`Dec 21 Timebox`: https://github.com/Electric-Coin-Company/zcash/milestones/Dec%2021%20Timebox
 .. _`libzerocash #23`: https://github.com/Electric-Coin-Company/libzerocash/pull/23
-.. _`zerocashd #462`: https://github.com/Electric-Coin-Company/zerocashd/issues/462
-.. _`zerocashd #480`: https://github.com/Electric-Coin-Company/zerocashd/issues/480
-.. _`zerocashd #505`: https://github.com/Electric-Coin-Company/zerocashd/issues/505
+.. _`zcash #462`: https://github.com/Electric-Coin-Company/zcash/issues/462
+.. _`zcash #480`: https://github.com/Electric-Coin-Company/zcash/issues/480
+.. _`zcash #505`: https://github.com/Electric-Coin-Company/zcash/issues/505

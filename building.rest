@@ -2,11 +2,11 @@
  Building Zerocashd
 ====================
 
-Currently building ``zerocashd`` is slightly different than upstream ``bitcoin``.
+Currently building ``zcash`` is slightly different than upstream ``bitcoin``.
 
-**Warning:** If you have an existing installation of a Bitcoin wallet on the machine you're installing, you're strongly encouraged not to install zerocash on it. Please consider installing on a VM or docker container instead. See: `zerocashd #436`_
+**Warning:** If you have an existing installation of a Bitcoin wallet on the machine you're installing, you're strongly encouraged not to install zerocash on it. Please consider installing on a VM or docker container instead. See: `zcash #436`_
 
-.. _`zerocashd #436`: https://github.com/Electric-Coin-Company/zerocashd/issues/436
+.. _`zcash #436`: https://github.com/Electric-Coin-Company/zcash/issues/436
 
 System Setup
 ============
@@ -28,7 +28,7 @@ at: https://github.com/settings/ssh
 
 **Note:** If you do not want to grant the virtual machine guest access to
 your github account, you can create a custom github user merely for the
-purpose of gaining read access to ``zerocashd``. To do so, please name the
+purpose of gaining read access to ``zcash``. To do so, please name the
 user ``zecc-builder-<N>`` where ``N`` is the smallest unclaimed integer or
 your name, then bug Nathan to add that user to the ``zc-builders`` group.
 
@@ -61,8 +61,8 @@ Clone the repository then build it as follows:
 
 .. code:: bash
 
-    $ git clone 'git@github.com:Electric-Coin-Company/zerocashd'
-    $ cd zerocashd
+    $ git clone 'git@github.com:Electric-Coin-Company/zcash'
+    $ cd zcash
     $ time ./zcutil/build.sh
 
 **Note:** If you already had a checkout, then switch to our dev branch
@@ -70,7 +70,7 @@ and update it, then build:
 
 .. code:: bash
 
-    $ cd zerocashd
+    $ cd zcash
     $ git fetch
     $ git checkout zc.v0.10.0.latest
     $ git pull --ff-only

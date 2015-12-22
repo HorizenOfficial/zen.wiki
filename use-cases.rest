@@ -4,11 +4,11 @@
 
 Related:
 
-* `zerocashd #72`_ *Create a use case document.*
+* `zcash #72`_ *Create a use case document.*
 * A `google doc: Zerocash Use Case Brainstorm`_ which served as the seed for this document.
 
 
-.. _`zerocashd #72`: https://github.com/Electric-Coin-Company/zerocashd/issues/72
+.. _`zcash #72`: https://github.com/Electric-Coin-Company/zcash/issues/72
 
 .. _`google doc: Zerocash Use Case Brainstorm`: https://docs.google.com/a/leastauthority.com/document/d/1qjhDQ5rP4a2cwhJ8bEdZbRRxsRKMV-PRE4hiK8F97cA/edit#
 
@@ -40,14 +40,14 @@ https://bitcointalk.org/index.php?topic=83794.msg923921#msg923921
 Dependencies
 ~~~~~~~~~~~~
 
-* `zerocashd #32`_ *change Mint operations to include a "coin encrypted to self" field*
+* `zcash #32`_ *change Mint operations to include a "coin encrypted to self" field*
 
 Security Risks
 ~~~~~~~~~~~~~~
 
 * Backup and recovery is inconsistent with automatic forward security of the recovered data (transaction history confidentiality and spend authority) for a given address. It is not inconsistent with achieving forward security by manually transferring coins to a new address.
-* `zerocashd #108`_ *Are Mint/Pour TxIns unsigned by base address keys?* - naive implementations may leak transaction linking details.
-* `zerocashd #120`_ *What does an attacker learn if they recover only a target's ``sk_enc``?*
+* `zcash #108`_ *Are Mint/Pour TxIns unsigned by base address keys?* - naive implementations may leak transaction linking details.
+* `zcash #120`_ *What does an attacker learn if they recover only a target's ``sk_enc``?*
 
 Bonus Features
 ~~~~~~~~~~~~~~
@@ -79,7 +79,7 @@ This is mutually exclusive with the subset of the Backup and
 Recovery use case in which I regain the ability to spend coins I control.
 
 Security caveat: base transaction linkability
-https://github.com/Electric-Coin-Company/zerocashd/issues/108
+https://github.com/Electric-Coin-Company/zcash/issues/108
 
 
 
@@ -110,7 +110,7 @@ Bonus Features
 Third Party Wallet
 ------------------
 
-User uses the mainline zerocashd (written by us) but a wallet implemented
+User uses the mainline zcash (written by us) but a wallet implemented
 by some other party. Nathan points out that some design decisions
 trade off between protocol complexity and wallet complexity, and tuning
 that toward wallet simplicity makes it easier for third party makers
@@ -260,9 +260,9 @@ Drop-in bitcoind replacement
 ----------------------------
 
 A service has an existing (large) deployment of many bitcoind instances,
-and they want to switch to- or add- zerocashd support. The use the same
+and they want to switch to- or add- zcash support. The use the same
 deployment process and operational infrastructure to fetch, build, deploy,
-operate, and monitor zerocashd, and it behaves almost identically to
+operate, and monitor zcash, and it behaves almost identically to
 bitcoind. Operational resource usage is one caveat (different blockchain
 size, bandwidth, timing, etc…). Another caveat is this new “drop
 in” deployment doesn’t take advantage of ZC privacy features without
@@ -283,17 +283,17 @@ Bonus Features
 
 …
 
-.. _`zerocashd #32`: https://github.com/Electric-Coin-Company/zerocashd/issues/32
+.. _`zcash #32`: https://github.com/Electric-Coin-Company/zcash/issues/32
 
 
-.. _`zerocashd #108`: https://github.com/Electric-Coin-Company/zerocashd/issues/108
-.. _`zerocashd #120`: https://github.com/Electric-Coin-Company/zerocashd/issues/120
+.. _`zcash #108`: https://github.com/Electric-Coin-Company/zcash/issues/108
+.. _`zcash #120`: https://github.com/Electric-Coin-Company/zcash/issues/120
 
 
 Memo-fields for Embedded Applications
 -------------------------------------
 
-If there are memo-fields (as per `zerocashd #85`_, then embedded
+If there are memo-fields (as per `zcash #85`_, then embedded
 applications would inevitably use them. Those applications would have
 nice confidentiality properties out of the box.
 
@@ -319,4 +319,4 @@ Bonus Features
 
 …
 
-.. _`zerocashd #85`: https://github.com/Electric-Coin-Company/zerocashd/issues/85
+.. _`zcash #85`: https://github.com/Electric-Coin-Company/zcash/issues/85

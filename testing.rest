@@ -94,7 +94,7 @@ There are some upstream automated tests; but one of these fails on Travis:
 These are known to fail! Search for the `regression v. upstream`_ label
 on github to see known regressions for these tests.
 
-.. _`regression v. upstream`: https://github.com/Electric-Coin-Company/zerocashd/issues?q=is%3Aopen+is%3Aissue+label%3A%22regression+v.+upstream%22
+.. _`regression v. upstream`: https://github.com/Electric-Coin-Company/zcash/issues?q=is%3Aopen+is%3Aissue+label%3A%22regression+v.+upstream%22
 
 Manual Testing
 --------------
@@ -160,7 +160,7 @@ Let's call those ``COIN1`` and ``COIN2`` environment variables, then:
 **Note:** These Mint/Pour instructions are a transliteration of
 `zc-system-test.py lines 54-68`_.
 
-.. _`zc-system-test.py lines 54-68`: https://github.com/Electric-Coin-Company/zerocashd/blob/37c1aad1ba9f3cd47de6d6245ea9625b6fdf2c0b/qa/zerocash/zc-system-test.py#L54
+.. _`zc-system-test.py lines 54-68`: https://github.com/Electric-Coin-Company/zcash/blob/37c1aad1ba9f3cd47de6d6245ea9625b6fdf2c0b/qa/zerocash/zc-system-test.py#L54
 
 Other Tips
 ~~~~~~~~~~

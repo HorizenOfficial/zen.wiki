@@ -153,7 +153,7 @@ Often for tickets to be closed they must modify the repository, and in
 that case they must use (at least one) github pull request. PRs have
 distinct issue numbers, so please add a cross-link in a comment on the PR. Comments specific to the code changes should go into the pull request. Anything else should go into the issue ticket.
 
-.. _`review-needed label`: https://github.com/Electric-Coin-Company/zerocashd/labels/review-needed
+.. _`review-needed label`: https://github.com/Electric-Coin-Company/zcash/labels/review-needed
 
 Releases
 ========
