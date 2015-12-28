@@ -19,7 +19,7 @@ This is our roadmap, to be refined over time.
 #. `Calgary Implementation` - see: https://github.com/Electric-Coin-Company/zcash/blob/zc.v0.10.0.latest/doc/zcash/calgary.md#stage-1-foundations
 #. **Synchronization Point - Target Date: 2016-01-15**: Website launch
 #. **Target Date: 2016-01-15**: `Public Alpha` - ``zc-raw-*`` RPC interface. Few features.
-#. Start mpc engineering track.
+#. **Synchronization Point - Target Date: 2016-01-22** Handoff of mpc code to us (create GitHub repository).
 #. **Synchronization Point - Target Date: 2016-01-16?** PR event - online article.
 #. **Synchronization Point - Target Date: 2016-01-20?** PR event - print article.
 #. **Target Date: 2016-04-01** `Beta Release` - a public release with
