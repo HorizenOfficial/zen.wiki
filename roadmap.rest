@@ -24,6 +24,7 @@ This is our roadmap, to be refined over time.
 #. **Synchronization Point - Target Date: 2016-01-20?** PR event - print article.
 #. **Target Date: 2016-04-01** `Beta Release` - a public release with
    all of our `feature in 1.0`_ goals (see `Feature Selection`_ below).
+#. **Target Date: 2016-04-01** Assemble external security review team.
 #. `1.0 Feature Freeze` - a cutoff after which no feature changes are
    allowed.
 #. **Target Date: 2016-05-01?** MPC software ready for practice runs / refinement.
