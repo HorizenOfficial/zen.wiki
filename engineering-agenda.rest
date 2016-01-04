@@ -2,11 +2,6 @@
  Weekly Engineering Meeting Agenda
 ===================================
 
-Common Agenda
-=============
-
-Do this every week:
-
 #. Are there any exceptional agenda items for this meeting?
 #. Look at the [[roadmap]].
 
@@ -46,6 +41,7 @@ Do this every week:
 
 #. For all meeting types: look at current open tickets, discuss who
    intends to do what in the coming week.
+#. Are there any big picture issues to discuss now?
 #. Are there any issues to bring up in zdep meeting?
 #. Review any tasks that came out of the meeting and who'll complete them.
 
