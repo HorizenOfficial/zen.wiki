@@ -12,6 +12,7 @@ Announcements
 =============
 
 * `z.cash`_ website should be up this week.
+* We'd like to do something with `zerocash-project.org`_ website (redirect, add a banner, etc...)
 * Renamed the repo to `zcash`_; decided on branding: "zcash" is the
   software and altcoin, zerocash the (non-bitcoin part of the) protocol.
 * We're aiming for a public alpha by the 18th (15th engineering soft launch).
@@ -21,6 +22,8 @@ Announcements
 .. _`protocol specification`: https://github.com/Electric-Coin-Company/zips/blob/master/protocol/protocol.pdf
 
 .. _`z.cash`: https://z.cash/
+
+.. _`zerocash-project.org`: https://zerocash-project.org/
 
 Current Milestone
 =================
@@ -59,68 +62,13 @@ Meeting Notes
 Tasks
 -----
 
-* Nathan:
-
-  - Ping Madars if there any changes to the Parameter setup code. Also,
-    get an answer for `zcash #505`_ so we know how to provide
-    constraints as input to parameter setup.
-  - Email zdep about meeting cancelations for the next two weeks.
-  - Arrange a meeting for Eli and others to give feedback on the
-    protocol spec. Make sure to invite the rest of zdep, because, eg
-    Ian is probably interested.
-
-* Zooko:
-
-  - Add DJB/Tanje Lange team and Eli to the set of recipients for the
-    lattice query.
+* Nathan fills out this task section after the meeting based on transcript.
 
 Transcript
 ----------
 
-Zooko: amiller, Madars(?), and zooko are preparing a request for lattice experts.
-
-Daira: Let's ask DJB / Tanje Lange about this.
-
-Zooko: Ok. Not sure if we should ask one group or many?
-
-Zooko: Eli, Eran: If we propose a question to scientists like you that was interesting, would you be incentivized or turned off if we offered money?
-
-Eli: The money doesn't really matter.  I'd also be interested in looking at the Lattice issue.
-
-Daira: How confident are we about Ajtai dimension 4 security?
-
-Eli: My gut feeling is that it's not very safe in small/constant dimension.
-
-Zooko: I'll send you the query and ask for your response in writing.
-
-Daira: Can we make it more conservative besides increasing dimension?
-
-Eli: Nice thing about it is that whole construction can be reduced to an algebraic problem, very pleasant to work with. Real world constructions are messier, non-algebraic. Once a hash has clean algebra... [dropped].  For example, if we switch from lattice to "here's a string of bits, let's do something totally different, then bring it back to algebraic space" and do that a few times it may be stronger.
-
-Daira: That's why I recommended DJB since he has experience with the messy / nuts-and-bolts stuff.
-
-Eli: As a mathematician I'm not sure how to deal with real hash functions that have, eg, a key and mash bits.  I wouldn't be surprised if at the end of an algebraic analysis of Ajtai, we still need something non-algebraic [messy/heuristic?] that scientists can't say anything about.
-
-Zooko: Let's cancel next week's meeting.
-
-Nathan: Let's email about that and delete the event.
-
-Zooko: Also, the week after that.  So we need to make an effort to communicate / sync up even without the meetings.
-
-Daira: Let's use explicit calendar events, eg: have a meeting to 
-
-Eli: Ian is really interested in this protocol stuff.
-
-Nathan: I'll arrange the protocol-spec review meeting.
-
-
-
-
-
-
 ...
 
-.. _`zcash #505`: https://github.com/Electric-Coin-Company/zcash/issues/505
 .. _`Dec 21 Timebox`: https://github.com/Electric-Coin-Company/zcash/milestones/Dec%2021
 .. _`Jan 4 Timebox`: https://github.com/Electric-Coin-Company/zcash/milestones/Jan%204%20Timebox
 .. _`Jan 18 Timebox`: https://github.com/Electric-Coin-Company/zcash/milestones/Jan%2018%20Timebox
