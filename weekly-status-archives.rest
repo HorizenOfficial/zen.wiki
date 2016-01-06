@@ -3417,3 +3417,126 @@ Ian: There's potential for "streaming" proofs, but there's been no progress.
 Eran: There's some work on it, but there are some FFT blocks somewhere that define the minimum bound on memory high-water-mark. You *can* turn down FFT windows as much as you want, but then there's a non-linear time cost that's expensive.
 
 
+
+
+
+ ZECC Weekly Status for 2015-12-16
+==================================
+
+This is the engineering status report.
+
+For previous status updates, see the [[weekly status archives]].
+
+.. contents::
+
+Announcements
+-------------
+
+* Added new [[press]] links:
+
+  - http://allcoinsnews.com/2015/12/07/building-consensus-or-kicking-the-can-down-the-road-scaling-bitcoin-hong-kong-showcases-core-bips/
+  - http://www.datanami.com/2015/11/24/data-privacy-gets-a-makeover-with-zero-knowledge-scheme/?utm_content=buffer086b2&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
+Current Milestone
+-----------------
+
+* **Milestone:** `Dec 21 Timebox`_
+* See where we are in the [[Roadmap]].
+
+Accomplishments
+~~~~~~~~~~~~~~~
+
+* Merged PR `libzerocash #23`_ - *Add Pour symmetry and variable input coin arity*
+* Started a `protocol specification`_.
+* `zcash #391`_ - Fixed compact Merkle Tree bug.
+* `zcash #462`_ - In-Progress: Changes to ``CTransaction`` to fit new design.
+* `zcash #480`_ - In-Progress: Building/linking new ``libzerocash`` into new ``zc.v0.11.2.latest`` branch.
+
+.. _`protocol specification`: https://github.com/Electric-Coin-Company/zips/blob/master/protocol/protocol.pdf
+
+Upcoming Tasks
+~~~~~~~~~~~~~~
+
+* tickets in `Dec 21 Timebox`_ milestone.
+* sync up on website
+* get scientist help on security impact of circuit changes
+* get latest update for MPC code
+
+Science Topics
+--------------
+
+* `zcash #505`_ - *How do we configure the MPC setup for a particular circuit?*
+
+Meeting Notes
+-------------
+
+Tasks
+~~~~~
+
+* Nathan:
+
+  - Ping Madars if there any changes to the Parameter setup code. Also,
+    get an answer for `zcash #505`_ so we know how to provide
+    constraints as input to parameter setup.
+  - Email zdep about meeting cancelations for the next two weeks.
+  - Arrange a meeting for Eli and others to give feedback on the
+    protocol spec. Make sure to invite the rest of zdep, because, eg
+    Ian is probably interested.
+
+* Zooko:
+
+  - Add DJB/Tanje Lange team and Eli to the set of recipients for the
+    lattice query.
+
+Transcript
+~~~~~~~~~~
+
+Zooko: amiller, Madars(?), and zooko are preparing a request for lattice experts.
+
+Daira: Let's ask DJB / Tanje Lange about this.
+
+Zooko: Ok. Not sure if we should ask one group or many?
+
+Zooko: Eli, Eran: If we propose a question to scientists like you that was interesting, would you be incentivized or turned off if we offered money?
+
+Eli: The money doesn't really matter.  I'd also be interested in looking at the Lattice issue.
+
+Daira: How confident are we about Ajtai dimension 4 security?
+
+Eli: My gut feeling is that it's not very safe in small/constant dimension.
+
+Zooko: I'll send you the query and ask for your response in writing.
+
+Daira: Can we make it more conservative besides increasing dimension?
+
+Eli: Nice thing about it is that whole construction can be reduced to an algebraic problem, very pleasant to work with. Real world constructions are messier, non-algebraic. Once a hash has clean algebra... [dropped].  For example, if we switch from lattice to "here's a string of bits, let's do something totally different, then bring it back to algebraic space" and do that a few times it may be stronger.
+
+Daira: That's why I recommended DJB since he has experience with the messy / nuts-and-bolts stuff.
+
+Eli: As a mathematician I'm not sure how to deal with real hash functions that have, eg, a key and mash bits.  I wouldn't be surprised if at the end of an algebraic analysis of Ajtai, we still need something non-algebraic [messy/heuristic?] that scientists can't say anything about.
+
+Zooko: Let's cancel next week's meeting.
+
+Nathan: Let's email about that and delete the event.
+
+Zooko: Also, the week after that.  So we need to make an effort to communicate / sync up even without the meetings.
+
+Daira: Let's use explicit calendar events, eg: have a meeting to 
+
+Eli: Ian is really interested in this protocol stuff.
+
+Nathan: I'll arrange the protocol-spec review meeting.
+
+
+
+
+
+
+,,,
+
+.. _`zcash #391`: https://github.com/Electric-Coin-Company/zcash/issues/391
+.. _`Dec 21 Timebox`: https://github.com/Electric-Coin-Company/zcash/milestones/Dec%2021%20Timebox
+.. _`libzerocash #23`: https://github.com/Electric-Coin-Company/libzerocash/pull/23
+.. _`zcash #462`: https://github.com/Electric-Coin-Company/zcash/issues/462
+.. _`zcash #480`: https://github.com/Electric-Coin-Company/zcash/issues/480
+.. _`zcash #505`: https://github.com/Electric-Coin-Company/zcash/issues/505.. _`zcash #505`: https://github.com/Electric-Coin-Company/zcash/issues/505

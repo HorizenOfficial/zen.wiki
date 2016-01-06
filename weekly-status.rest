@@ -1,5 +1,5 @@
 ===================================
- ZECC Weekly Status for 2015-12-16
+ ZECC Weekly Status for 2016-01-06
 ===================================
 
 This is the engineering status report.
@@ -11,40 +11,37 @@ For previous status updates, see the [[weekly status archives]].
 Announcements
 =============
 
-* Added new [[press]] links:
+* `z.cash`_ website should be up this week.
+* We're aiming for a public alpha by the 18th (15th engineering soft launch).
+* We're still refining the `protocol specification`_ and can use more
+  eyes on it.
 
-  - http://allcoinsnews.com/2015/12/07/building-consensus-or-kicking-the-can-down-the-road-scaling-bitcoin-hong-kong-showcases-core-bips/
-  - http://www.datanami.com/2015/11/24/data-privacy-gets-a-makeover-with-zero-knowledge-scheme/?utm_content=buffer086b2&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+.. _`protocol specification`: https://github.com/Electric-Coin-Company/zips/blob/master/protocol/protocol.pdf
+
+.. _`z.cash`: https://z.cash/
 
 Current Milestone
 =================
 
-* **Milestone:** `Dec 21 Timebox`_
-* See where we are in the [[Roadmap]].
+* **Milestone:** `Jan 18 Timebox`_
+* See where we are in the [[Roadmap]], and upcoming timebox `milestones`_.
+
 
 Accomplishments
 ---------------
 
-* Merged PR `libzerocash #23`_ - *Add Pour symmetry and variable input coin arity*
-* Started a `protocol specification`_.
-* `zcash #391`_ - Fixed compact Merkle Tree bug.
-* `zcash #462`_ - In-Progress: Changes to ``CTransaction`` to fit new design.
-* `zcash #480`_ - In-Progress: Building/linking new ``libzerocash`` into new ``zc.v0.11.2.latest`` branch.
+...
 
-.. _`protocol specification`: https://github.com/Electric-Coin-Company/zips/blob/master/protocol/protocol.pdf
 
 Upcoming Tasks
 --------------
 
-* tickets in `Dec 21 Timebox`_ milestone.
-* sync up on website
-* get scientist help on security impact of circuit changes
-* get latest update for MPC code
+...
 
 Science Topics
 ==============
 
-* `zcash #505`_ - *How do we configure the MPC setup for a particular circuit?*
+* Can we get parameter setup code to begin tinkering with?
 
 Meeting Notes
 =============
@@ -113,9 +110,4 @@ Nathan: I'll arrange the protocol-spec review meeting.
 
 ...
 
-.. _`zcash #391`: https://github.com/Electric-Coin-Company/zcash/issues/391
-.. _`Dec 21 Timebox`: https://github.com/Electric-Coin-Company/zcash/milestones/Dec%2021%20Timebox
-.. _`libzerocash #23`: https://github.com/Electric-Coin-Company/libzerocash/pull/23
-.. _`zcash #462`: https://github.com/Electric-Coin-Company/zcash/issues/462
-.. _`zcash #480`: https://github.com/Electric-Coin-Company/zcash/issues/480
 .. _`zcash #505`: https://github.com/Electric-Coin-Company/zcash/issues/505
