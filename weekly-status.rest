@@ -12,6 +12,8 @@ Announcements
 =============
 
 * `z.cash`_ website should be up this week.
+* Renamed the repo to `zcash`_; decided on branding: "zcash" is the
+  software and altcoin, zerocash the (non-bitcoin part of the) protocol.
 * We're aiming for a public alpha by the 18th (15th engineering soft launch).
 * We're still refining the `protocol specification`_ and can use more
   eyes on it.
@@ -26,17 +28,23 @@ Current Milestone
 * **Milestone:** `Jan 18 Timebox`_
 * See where we are in the [[Roadmap]], and upcoming timebox `milestones`_.
 
-
 Accomplishments
 ---------------
 
-...
-
+* Collaboration w/ website design team and a PR consultant / copy editor.
+* `zcash #472`_ *Describe and document protocol and circuit*
+* `zcash #456`_ *Modify circuit to unify Pour/Protect behavior*
+* And other tickets in the `Dec 21 Timebox`_.
+* `Jan 4 Timebox`_: Renamed repo, fix dependency builds on upstream
+  ``v0.11.2``, update continuous integration to match these, improved
+  documentation wrt new circuit.
 
 Upcoming Tasks
 --------------
 
-...
+* `Jan 18 Timebox`_ is about preparing the public alpha:
+
+  ...
 
 Science Topics
 ==============
@@ -111,3 +119,7 @@ Nathan: I'll arrange the protocol-spec review meeting.
 ...
 
 .. _`zcash #505`: https://github.com/Electric-Coin-Company/zcash/issues/505
+.. _`Dec 21 Timebox`: https://github.com/Electric-Coin-Company/zcash/milestones/Dec%2021
+.. _`zcash`: https://github.com/Electric-Coin-Company/zcash/issues/
+.. _`zcash #456`: https://github.com/Electric-Coin-Company/zcash/issues/456
+.. _`zcash #472`: https://github.com/Electric-Coin-Company/zcash/issues/472
