@@ -28,6 +28,8 @@ Current Milestone
 * **Milestone:** `Jan 18 Timebox`_
 * See where we are in the [[Roadmap]], and upcoming timebox `milestones`_.
 
+.. _`milestones`: https://github.com/Electric-Coin-Company/zcash/milestones
+
 Accomplishments
 ---------------
 
@@ -120,6 +122,8 @@ Nathan: I'll arrange the protocol-spec review meeting.
 
 .. _`zcash #505`: https://github.com/Electric-Coin-Company/zcash/issues/505
 .. _`Dec 21 Timebox`: https://github.com/Electric-Coin-Company/zcash/milestones/Dec%2021
+.. _`Jan 4 Timebox`: https://github.com/Electric-Coin-Company/zcash/milestones/Jan%204%20Timebox
+.. _`Jan 18 Timebox`: https://github.com/Electric-Coin-Company/zcash/milestones/Jan%2018%20Timebox
 .. _`zcash`: https://github.com/Electric-Coin-Company/zcash/issues/
 .. _`zcash #456`: https://github.com/Electric-Coin-Company/zcash/issues/456
 .. _`zcash #472`: https://github.com/Electric-Coin-Company/zcash/issues/472
