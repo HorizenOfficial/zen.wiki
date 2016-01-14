@@ -1,4 +1,4 @@
-# Zcash Alpha Orientation (Disorientation?)
+# Zcash Technology Preview
 
 Zcash currently only works on Linux. It is also recommended that your hardware has around 4GB of memory and a few GB of storage space. (We plan to improve the space-efficiency of our construction in the following months.)
 
@@ -154,6 +154,8 @@ If it returns a transaction ID, congrats! It needs to enter a block before it ca
 ```
 
 This will decrypt your bucket -- it should show the correct value, and return a `bucket` which you need for spending later. This is a sample output:
+
+
 
 # TODO FROM HERE
 
