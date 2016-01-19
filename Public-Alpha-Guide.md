@@ -1,8 +1,8 @@
 # Zcash Technology Preview
 
-Zcash currently only works on Linux. It is also recommended that your hardware has around 4GB of memory and a few GB of storage space. (We plan to improve the space-efficiency of our construction in the following months.)
+Zcash currently only works on Linux. It is also recommended that your hardware has around 4GB of memory and a few GB of free storage space. (We plan to improve the space-efficiency of our construction in the following months.)
 
-In addition, the RPC is very "low-level" and a UI has not been developed yet.
+In addition, the RPC is very "low-level" and a user interface has not been developed yet.
 
 Fetch our repository with git and run `fetch-params.sh` like so:
 
@@ -24,7 +24,7 @@ This should compile our dependencies and build **zcashd**.
 
 ## Running
 
-Place a configuration file at `~/.zcash/bitcoin.conf` with the following contents:
+Place a configuration file at `~/.zcash/bitcoin.conf` with the following contents (you don't need to modify anything):
 
 ```
 testnet=1
@@ -49,7 +49,7 @@ You should be able to use the RPC after it finishes loading. Here's a quick way 
 
 ## Getting Zcash Testcoins
 
-You need test zcash! You can mine it, but you'd probably be better off just asking us for some, since we've mined a lot ourselves.
+You need test zcash! You can mine it, but you'd probably be better off just asking us for some, since we've mined a lot ourselves. Zcash on the testnet doesn't have any value. Be prepared for the testnet to be reset which will cause you to lose your zcash.
 
 Generate a new "transparent" (Bitcoin-style) address like so:
 
@@ -107,7 +107,7 @@ You should see something like:
 ]
 ```
 
-Notice that this particular "UTXO" has a value of 50 ZEC -- yours may be different. Using one of your unspent outputs, create the raw transaction like so:
+Notice that this particular "UTXO" has a value of 50 ZEC -- yours may be different. Using one of your unspent outputs, create the raw transaction by copying and pasting the `txid` field you got from `listunspent` like so:
 
 ```bash
 RAWTX=$(./src/zcash-cli createrawtransaction '[{"txid":"e3eb7d61e9f98162ac5301c94573d9ce9d50131fe4d108a56fdd7d73418478fb","vout":0}]' '{}')
@@ -135,7 +135,7 @@ When it's done, it'll produce an output like this:
 
 `encryptedbucket1` is an encrypted "bucket" which you must send to your recipient. In this case, that's you! `encryptedbucket2` is another encrypted bucket, but in our transaction we only have one output, so this bucket is of zero value; don't worry about it. `rawtxn` is the raw transaction with the pour added.
 
-Now, sign the raw transaction.
+Now, sign the raw transaction, by copying and pasting the `rawtxn` field from the output you got from `zcrawpour`:
 
 ```bash
 ./src/zcash-cli signrawtransaction "$RAWTXN_FROM_ZCRAWPOUR"
