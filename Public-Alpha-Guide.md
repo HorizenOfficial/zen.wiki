@@ -28,7 +28,7 @@ Place a configuration file at `~/.zcash/bitcoin.conf` with the following content
 
 ```
 testnet=1
-addnode=46.105.126.215
+addnode=alphatestnet.z.cash
 rpcuser=username
 rpcpassword=password
 ```
