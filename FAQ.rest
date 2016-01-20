@@ -34,13 +34,22 @@ It's still possible to use scripts for things such as CLTV, but currently they d
 
 Our protocol is based off of Bitcoin and adds a new field to Bitcoin Transactions.  All of the old fields have similar semantics, such as ``nLockTime`` and the ``scriptPubKey`` and ``scriptSig`` system.
 
+Q. What is the mining consensus system?
+=======================================
+
+The current tech preview testnet uses PoW mining identical to Bitcoin. We will be changing the mining algorithm, and we'll write a blog post about our design selection, rationale, and process.
+
+Q. What is monetary policy, such as the distribution of coins?
+==============================================================
+
+The monetary policy is very similar to Bitcoin. In particular there will be the same issuance curve with the same eventual finite cap of just shy of 21M units.
+
+Q. Is Mining Private?
+=====================
+
+No. Mining produces globally transparent balances, just as in Bitcoin.
+
 Unanswered Questions
 ====================
 
-Don't forget the `Forum`_.
-
-* Is Mining Private?
-
-* What is the mining consensus system?
-
-* What is monetary policy, such as the distribution of coins?
+If your question isn't here, try our `Forum`_.
