@@ -8,13 +8,18 @@ Getting Started
 
 A good place to start is the [[Public Alpha Guide]].
 
-Other details are in the [[building]], local [[testing]], and public [[testnet]] instructions.
+Understanding the Design
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+Our [[specification]] is a work in progress.
+
+Developer Guidelines
+~~~~~~~~~~~~~~~~~~~~
 
 Developer information lives on the [[dev]] page.
 
-Watch the `Buildbot`_. Because the Buildbot is watching you.
-
-.. _`Buildbot`: http://ci.leastauthority.com:8010/
+Other details are in the [[building]], local [[testing]], and public
+[[testnet]] instructions.
 
 Background
 ----------
