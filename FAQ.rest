@@ -11,6 +11,15 @@ Note, if you don't find the answer you need here, try our `Forum`_.
 .. contents::
    :depth: 4
 
+Q. How does Zcash compare to X financial privacy technology?
+============================================================
+
+There are many alternatives, and we hope to blog about the differences and similarities in the months to come.
+
+If your X happens to be Confidential Transactions, then you're in luck because we've already blogged about `Zcash and Confidential Transactions`_.
+
+https://leastauthority.com/blog/zerocash_and_confidential_transactions.html
+
 Q. How do Bitcoin-style scripts and opcodes interact with this protocol? Such as CLTV?
 ======================================================================================
 
