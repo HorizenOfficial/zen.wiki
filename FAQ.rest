@@ -4,6 +4,10 @@
 
 Some even have answers!
 
+Note, if you don't find the answer you need here, try our `Forum`_.
+
+.. _`Forum`: https://forum.z.cash
+
 .. contents::
 
 Questions and Answers
