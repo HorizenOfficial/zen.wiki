@@ -11,6 +11,13 @@ Note, if you don't find the answer you need here, try our `Forum`_.
 .. contents::
    :depth: 4
 
+Q. Is there a whitepaper?
+=========================
+
+Not yet.
+
+There is some pretty detailed background references on our [[specification]] page, and we have a very rough early protocol specification.
+
 Q. How does Zcash compare to X financial privacy technology?
 ============================================================
 
