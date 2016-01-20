@@ -1,3 +1,0 @@
-**Q:** How do Bitcoin-style scripts and opcodes interact with this protocol? Such as CLTV?
-
-**A:** It's still possible to use scripts for things such as CLTV, but currently they do not get our privacy benefits. Our scheme is independent of these scripts: we only allow transfer of value between addresses. It's possible to add scriptable outputs for pours in various ways, some which preserve privacy but have high cost, and some which don't and have low cost, but this is still being considered.
