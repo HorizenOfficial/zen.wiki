@@ -2,7 +2,7 @@
  References
 ============
 
-If you can't find it here, try the [[FAQ]] or our `Forum`.
+If you can't find it here, try the [[FAQ]] or our `Forum`_.
 
 .. _`Forum`: https://forum.z.cash
 
