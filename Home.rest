@@ -32,7 +32,7 @@ is different.
 Design Goals
 ------------
 
-* Add *fungability* and *security* to transactions, primarily via the
+* Add *fungibility* and *security* to transactions, primarily via the
   `Zerocash protocol`_.
 * Change the upstream Bitcoin protocol as minimally as possible. This
   is a usability goal as well as an engineering and security goal.
