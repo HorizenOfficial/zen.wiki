@@ -56,6 +56,8 @@ Q. What about the block target interval?
 
 We have not yet decided. We're following a "conservative defaults" principle, though. See `Q. What are you changing from Bitcoin's Design?`_.
 
+We plan a protocol tuning phase relatively late in our development, so after we've implemented some remaining key functional features. In this phase we may decide to tweak any number of easy-to-modify parameters based on our analysis of usability, security, and scaling.  Target block time seems like a good candidate parameter for this phase.
+
 Q. Is Mining Private?
 =====================
 
