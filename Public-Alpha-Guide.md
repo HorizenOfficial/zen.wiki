@@ -2,7 +2,7 @@
 
 Zcash currently only works on Linux. It is also recommended that your hardware has around 4GB of memory and a few GB of free storage space. (We plan to improve the space-efficiency of our construction in the following months.)
 
-In addition, the RPC is very "low-level" and a user interface has not been developed yet.
+In addition, the RPC (remote procedure call) is very "low-level" and a user interface has not been developed yet.
 
 Fetch our repository with git and run `fetch-params.sh` like so:
 
