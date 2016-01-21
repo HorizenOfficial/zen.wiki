@@ -70,6 +70,13 @@ It's still possible to use scripts for things such as CLTV, but currently they d
 
 Our protocol is based off of Bitcoin and adds a new field to Bitcoin Transactions.  All of the old fields have similar semantics, such as ``nLockTime`` and the ``scriptPubKey`` and ``scriptSig`` system.
 
+Q. Does Zcash have private multi-signature transfers?
+=====================================================
+
+No.
+
+Note that it's possible to do any Bitcoin transaction semantics transparently (with the same privacy as Bitcoin). By sandwiching any Bitcoin transaction with privacy-preserving transactions, *some* privacy benefits may be preserved. We would caution against assuming this gives blanket privacy in general for any use, though, so this is an area for future study.
+
 Unanswered Questions
 ====================
 
