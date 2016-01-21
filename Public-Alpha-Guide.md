@@ -22,15 +22,6 @@ This will fetch our public alpha proving and verifying keys and place them into 
 
 This should compile our dependencies and build **zcashd**.
 
-What if you get errors, such as?:
-`collect2: error: ld returned 1 exit status
-make[2]: *** [test/test_bitcoin] Error 1
-make[2]: Leaving directory `/home/user/Documents/dev/zcash/src'
-make[1]: *** [all-recursive] Error 1
-make[1]: Leaving directory `/home/user/Documents/dev/zcash/src'
-make: *** [all-recursive] Error 1
-`
-
 ## Running
 
 Place a configuration file at `~/.zcash/bitcoin.conf` (you may need to mkdir ~/.zcash) with the following contents (you don't need to modify anything):
