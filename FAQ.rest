@@ -34,10 +34,27 @@ If your X happens to be Confidential Transactions, then you're in luck because w
 
 .. _`Zcash and Confidential Transactions`:. https://leastauthority.com/blog/zerocash_and_confidential_transactions.html
 
+Q. What are you changing from Bitcoin's Design?
+===============================================
+
+We're following a general principle of "conservative innovation". Aside from the inclusion privacy of the Zerocash proving system (itself already a massive technological achievement), we wish to avoid making changes from Bitcoin's design without a strong rationale.
+
+A few other specific changes are detailed in questions below.
+
 Q. What is the mining consensus system?
 =======================================
 
 The current tech preview testnet uses PoW mining identical to Bitcoin. We will be changing the mining algorithm, and we'll write a blog post about our design selection, rationale, and process.
+
+Q. Which PoW algorithm?
+=======================
+
+We have not yet decided, although we are actively reviewing research in this area and refining our requirements.
+
+Q. What about the block target interval?
+========================================
+
+We have not yet decided. We're following a "conservative defaults" principle, though. See `Q. What are you changing from Bitcoin's Design?`_.
 
 Q. Is Mining Private?
 =====================
