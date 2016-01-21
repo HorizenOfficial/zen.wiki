@@ -100,8 +100,10 @@ See [[testing]].
 Improvements
 ============
 
-If you follow these instructions and hit any snags, please ping
-``nathan@leastauthority.com``.
+If you follow these instructions and hit any snags, please ping email
+the mailing list, post on the user `Forum`_, or ask us in IRC.
+
+.. _`Forum`: https://forum.z.cash
 
 In the Glorious Future™, I hope this page will go away since the
 build instructions will be identical to upstream and users can follow
