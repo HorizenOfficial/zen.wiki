@@ -32,7 +32,7 @@ There are many alternatives, and we hope to blog about the differences and simil
 
 If your X happens to be Confidential Transactions, then you're in luck because we've already blogged about `Zcash and Confidential Transactions`_.
 
-.. _`Zcash and Confidential Transactions`:. https://leastauthority.com/blog/zerocash_and_confidential_transactions.html
+.. _`Zcash and Confidential Transactions`: https://leastauthority.com/blog/zerocash_and_confidential_transactions.html
 
 Q. What are you changing from Bitcoin's Design?
 ===============================================
