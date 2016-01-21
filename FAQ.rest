@@ -18,6 +18,13 @@ Not yet.
 
 There is some pretty detailed background references on our [[specification]] page, and we have a very rough early protocol specification.
 
+Q. What's the release schedule?
+===============================
+
+When it's ready. We're aiming for by the end of 2016 to have the live persistent network running.
+
+Prior to that, we aim to have frequent development releases on a no-value testnet.
+
 Q. How does Zcash compare to X financial privacy technology?
 ============================================================
 
