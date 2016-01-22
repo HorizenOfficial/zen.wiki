@@ -19,10 +19,10 @@ This will fetch our public alpha proving and verifying keys and place them into 
 First install the dependencies:
 
 ```bash
-    $ sudo apt-get install \
-        build-essential pkg-config libgtest-dev libc6-dev m4 \
-        g++-multilib autoconf libtool ncurses-dev unzip git python \
-        zlib1g-dev wget bsdmainutils
+sudo apt-get install \
+    build-essential pkg-config libgtest-dev libc6-dev m4 \
+    g++-multilib autoconf libtool ncurses-dev unzip git python \
+    zlib1g-dev wget bsdmainutils
 ```
 
 Now run the build:
