@@ -118,13 +118,11 @@ You should see something like:
 ]
 ```
 
-Notice that this particular "UTXO" has a value of 50 ZEC -- yours may be different. Using one of your unspent outputs, create the raw transaction by copying and pasting the `txid` field you got from `listunspent` like so:
+Notice that this particular "UTXO" has a value of 50 ZEC -- yours may be different. Using one of your unspent outputs, create the raw transaction by copying and pasting the `txid` and `vout` fields you got from `listunspent` like so:
 
 ```bash
 RAWTX=$(./src/zcash-cli createrawtransaction '[{"txid":"e3eb7d61e9f98162ac5301c94573d9ce9d50131fe4d108a56fdd7d73418478fb","vout":0}]' '{}')
 ```
-
-(Be sure to use the correct `vout` that `listunspent` told you about as well as the correct `txid`!)
 
 This will place the raw transaction in the environment variable `RAWTX`. It sends the entire value (in my case, 50 ZEC) as a fee, but we're going to use another operation to send it to our private zcash address:
 
