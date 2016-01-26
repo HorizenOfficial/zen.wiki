@@ -202,4 +202,4 @@ Let's send 10ZEC to this person for a pizza.
 
 As you can see, we sent 39.8 back to *our* zcaddress as change, and sent 0.1 as a fee.
 
-Send the first encrypted bucket to your friend. They should be able to `zc-raw-receive` it with their `zcsecretkey`. The second encrypted bucket the "change output" which you should keep so that you can spend it!
+Send the first encrypted bucket to your friend. They should be able to `zcrawreceive` it with their `zcsecretkey` like you did earlier. The second encrypted bucket the "change output" which you should keep so that you can spend it!
