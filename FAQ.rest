@@ -33,7 +33,7 @@ Our full list of open source projects is available under the `Zcash company gith
 Q. Will Zcash contain a backdoor?
 =================================
 
-Neither Zcash, Zerocash, or any designs or software we produce contains a backdoor. And they never will.
+Neither Zcash nor any other cryptographic algorithms or software we've made contains a backdoor, and they never will.
 
 Q. Is Zcash peer reviewed?
 ==========================
@@ -42,7 +42,6 @@ Yes.
 
 Zcash is based on the peer-reviewed Zerocash protocol, which was published in the IEEE Security & Privacy conference in 2014. The Zerocash paper provides a detailed technical overview of the specification.
 
-The design of Bitcoin has received scrutiny during 7 years of successful operation, as well as peer reviewed scientific analysis.
 
 Q. Is there a whitepaper?
 =========================
