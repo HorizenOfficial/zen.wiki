@@ -35,8 +35,6 @@ Q. Will Zcash contain a backdoor?
 
 Neither Zcash, Zerocash, or any designs or software we produce contains a backdoor. And they never will.
 
-We also do not rely solely on our superb reputations and intent in this area, but we will actively work to ensure our designs, source code, and operations are robust *even if we are compromised, coerced, bribed, or just decide one day to become evil*.
-
 Q. Is there a whitepaper?
 =========================
 
