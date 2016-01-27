@@ -11,6 +11,11 @@ Note, if you don't find the answer you need here, try our `Forum`_.
 .. contents::
    :depth: 4
 
+Q. What is Zcash?
+=================
+
+Zcash is an open source, decentralized cryptocurrency, with system-wide privacy. Please visit the `z.cash <https://z.cash>`_ website, especially the `technology page <https:/z.cash/tech.html>`_ for more background.
+
 Q. Is there a whitepaper?
 =========================
 
@@ -25,14 +30,15 @@ When it's ready. We're aiming for by the end of 2016 to have the live persistent
 
 Prior to that, we aim to have frequent development releases on a no-value testnet.
 
-Q. How does Zcash compare to X financial privacy technology?
-============================================================
+Q. Is Zcash built on the Bitcoin blockchain?
+============================================
 
-There are many alternatives, and we hope to blog about the differences and similarities in the months to come.
+No. Zcash is its own separate blockchain.
 
-If your X happens to be Confidential Transactions, then you're in luck because we've already blogged about `Zcash and Confidential Transactions`_.
+Q. Have you considered making Zcash a sidechain, Ethereum contract, or embedded Bitcoin protocol?
+===============================================================================================
 
-.. _`Zcash and Confidential Transactions`: https://leastauthority.com/blog/zerocash_and_confidential_transactions.html
+Yes. And we've decided on the current design taking into consideration those alternatives.
 
 Q. What are you changing from Bitcoin's Design?
 ===============================================
@@ -81,6 +87,15 @@ Q. Can you re-use addresses in Zcash?
 =====================================
 
 Yes, depending on what you're doing. Addresses are effectively identities, because transactions do not "leak" the address they send to publicly, even to others that have the address. It's recommended to provide others with different "addresses" if you suspect they will communicate with each other with the intention of de-anonymizing you.
+
+Q. How does Zcash compare to X financial privacy technology?
+============================================================
+
+There are many alternatives, and we hope to blog about the differences and similarities in the months to come.
+
+If your X happens to be Confidential Transactions, then you're in luck because we've already blogged about `Zcash and Confidential Transactions`_.
+
+.. _`Zcash and Confidential Transactions`: https://leastauthority.com/blog/zerocash_and_confidential_transactions.html
 
 Unanswered Questions
 ====================
