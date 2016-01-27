@@ -24,7 +24,9 @@ Our team includes the scientists who invented the Zerocash protocol, engineers w
 Q. Will the source code for Zcash be open source?
 =================================================
 
-Yes. Every software component will be open source well before the launch. `This repository <https://github.com/Electric-Coin-Company/zcash>`_ has the reference node which serves as a full verifying node, a miner, and (eventually) a wallet. All other software we develop which has any bearing on security, network consensus, and the currency will be made open source.
+Yes, all of Zcash is open source.
+
+This `Zcash repository <https://github.com/Electric-Coin-Company/zcash>`_ has the reference node which serves as a full verifying node, a miner, and minimal wallet functionality.
 
 Our full list of open source projects is available under the `Zcash company github account <https://github.com/Electric-Coin-Company/>`_.
 
