@@ -14,14 +14,29 @@ Note, if you don't find the answer you need here, try our `Forum`_.
 Q. What is Zcash?
 =================
 
-Zcash is an open source, decentralized cryptocurrency, with system-wide privacy. Please visit the `z.cash <https://z.cash>`_ website, especially the `technology page <https:/z.cash/tech.html>`_ for more background.
+Zcash is an open source, decentralized cryptocurrency, with system-wide privacy. Zcash uses advanced cryptographic techniques to ensure the maximum possible anonymity for all transactions conducted within the network. Please visit the `z.cash <https://z.cash>`_ website, especially the `technology page <https:/z.cash/tech.html>`_ for more background.
 
-Q. Is there a whitepaper?
+Q. Who is the Zcash team?
 =========================
 
-Not yet.
+Our team includes open privacy technology specialists, as well as the seven scientists who invented the Zerocash protocol. See our `team page <https://z.cash/team.html>`_ for detailed biographical information on our team.
 
-There is some pretty detailed background references on our [[specification]] page, and we have a very rough early protocol specification.
+Q. Will the source code for Zcash be open source?
+=================================================
+
+Yes. At every stage of the process, the source code for Zcash will be open source. Feel free to clone our git.
+
+Q. Does Zerocash contain a backdoor?
+====================================
+
+Zerocash does not, and will never contain a backdoor.
+
+Q. Is there a white paper?
+==========================
+
+Zcash is based on the peer-reviewed Zerocash protocol, which was published in the IEEE Security & Privacy conference in 2014. The Zerocash paper provides a detailed technical overview of the specification.
+
+We are working on an a public white paper detailing the implementation decisions we have made in adapting Zerocash for deployment. This will be public in the coming months. For the moment, there are some detailed background references on our specification page, and we have a very rough early protocol specification.. 
 
 Q. What's the release schedule?
 ===============================
