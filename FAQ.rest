@@ -62,7 +62,7 @@ Yes. And we've decided on the current design taking into consideration those alt
 Q. What are you changing from Bitcoin's Design?
 ===============================================
 
-We're following a general principle of "conservative innovation". Aside from the inclusion privacy of the Zerocash proving system (itself already a massive technological achievement), we wish to avoid making changes from Bitcoin's design without a strong rationale.
+We're following a general principle of "conservative innovation". Aside from including the privacy innovation of the Zerocash proving system (itself already a massive technological achievement), we wish to avoid making changes from Bitcoin's design without a strong rationale.
 
 A few other specific changes are detailed in questions below.
 
