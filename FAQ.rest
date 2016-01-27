@@ -42,11 +42,10 @@ Yes.
 
 Zcash is based on the peer-reviewed Zerocash protocol, which was published in the IEEE Security & Privacy conference in 2014. The Zerocash paper provides a detailed technical overview of the specification.
 
+Q. Where can I learn about the protocol?
+========================================
 
-Q. Is there a whitepaper?
-=========================
-
-We are working on an a public white paper detailing the implementation decisions we have made in adapting Zerocash for deployment. For the moment, there are some detailed background references on our specification page, and we have very rough in-progress details on our [[specification]] page.
+We are working on rough, in-progress details on our [[specification]] page.
 
 Q. What's the release schedule?
 ===============================
