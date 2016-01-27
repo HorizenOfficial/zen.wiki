@@ -14,7 +14,7 @@ Note, if you don't find the answer you need here, try our `Forum`_.
 Q. What is Zcash?
 =================
 
-Zcash is an open source, decentralized cryptocurrency, with system-wide privacy. Zcash uses advanced cryptographic techniques to ensure the maximum possible anonymity for transactions conducted within the network. Please visit the `z.cash <https://z.cash>`_ website, especially the `technology page <https:/z.cash/tech.html>`_ for more background.
+Zcash is an open source, decentralized cryptocurrency, with system-wide privacy. Zcash uses advanced cryptographic techniques to ensure the maximum possible privacy for transactions conducted within the network. Please visit the `z.cash <https://z.cash>`_ website, especially the `technology page <https:/z.cash/tech.html>`_ for more background.
 
 Q. Who is the Zcash team?
 =========================
@@ -105,7 +105,7 @@ Note that it's possible to do any Bitcoin transaction semantics transparently (w
 Q. Can you re-use addresses in Zcash?
 =====================================
 
-Yes, depending on what you're doing. Addresses are effectively identities, because transactions do not "leak" the address they send to publicly, even to others that have the address. It's recommended to provide others with different "addresses" if you suspect they will communicate with each other with the intention of de-anonymizing you.
+Yes, depending on what you're doing. Addresses are effectively identities, because transactions do not "leak" the address they send to publicly, even to others that have the address. It's recommended to provide others with different "addresses" if you suspect they will communicate with each other with the intention of compromising your privacy.
 
 Q. How does Zcash compare to X financial privacy technology?
 ============================================================
