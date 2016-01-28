@@ -41,6 +41,12 @@ The tests take a while to run. If you would rather get started right away, you c
 ./qa/zerocash/full-test-suite.sh
 ```
 
+You can also run the RPC tests, which take much longer:
+
+```
+./qa/pull-tester/rpc-tests.py
+```
+
 ## Running
 
 Place a configuration file at `~/.zcash/bitcoin.conf` (you may need to mkdir ~/.zcash) with the following contents (you don't need to modify anything):
