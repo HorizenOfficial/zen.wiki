@@ -33,6 +33,14 @@ Now run the build:
 
 This should compile our dependencies and build **zcashd**.
 
+## Testing
+
+The tests take a while to run. If you would rather get started right away, you can skip to the next section. If you want to run the tests to make sure Zcash is working, run:
+
+```bash
+./qa/zerocash/full-test-suite.sh
+```
+
 ## Running
 
 Place a configuration file at `~/.zcash/bitcoin.conf` (you may need to mkdir ~/.zcash) with the following contents (you don't need to modify anything):
