@@ -1,1 +1,1 @@
-Please visit the [Public Alpha Guide](https://github.com/Electric-Coin-Company/zcash/wiki/Public-Alpha-Guide) which is under construction.
+Please visit the [Public Alpha Guide](https://github.com/Electric-Coin-Company/zcash/wiki/Public-Alpha-Guide).
