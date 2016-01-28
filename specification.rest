@@ -1,38 +1,35 @@
 ============
- References
+ Further Reading
 ============
 
-If you can't find it here, try the [[FAQ]] or our `Forum`_.
-
-.. _`Forum`: https://forum.z.cash
 
 Zcash
 =====
+Zcash is an implementation of the Zerocash cryptographic protocol operating over a blockchain provided by a fork of the Bitcoin source code. Sitting between the two is the Zcash protocol itself.
 
-Zcash does not have a rigorous specification or whitepaper yet. We're
-working on it. In the meantime, here are the key background references
-and our in-progress specification:
+Zerocash
+^^^^^^^^^^
+  Zerocash is a peer reviewed  cryptographic protocol providing decentralized anonymous e-cash given on top of a blockchain. The details of which, along with a proof of security, can be found at http://zerocash-project.org/paper.
+
+
+Zcash Protocol (in progress):
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  https://github.com/Electric-Coin-Company/zips/blob/master/protocol/protocol.pdf
+
+  The details of how to integrate the Zerocash cryptographic scheme into a
+  Bitcoin consensus protocol are crucial to overall usability, security,
+  and performance. This specification is still very much a work in
+  progress.
 
 Bitcoin Developer Reference:
-
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
   https://bitcoin.org/en/developer-reference
 
   Zcash is based off of Bitcoin, so much of the underlying consensus
   protocol is the same.
 
-Zerocash:
 
-  http://zerocash-project.org/paper
 
-  Zcash is based on a research paper Zerocash, and integrates that work
-  into a Bitcoin-like consensus protocol.
+If you can't find it here, try the [[FAQ]] or our `Forum`_.
 
-Zcash Protocol (in progress):
-
-  https://github.com/Electric-Coin-Company/zips/blob/master/protocol/protocol.pdf
-
-  The details of how to integrate the Zerocash research results into a
-  Bitcoin consensus protocol are crucial to overall usability, security,
-  and performance. This specification is still very much a work in
-  progress.
-
+.. _`Forum`: https://forum.z.cash
