@@ -42,6 +42,16 @@ Yes.
 
 Zcash is based on the peer-reviewed Zerocash protocol, which was published in the IEEE Security & Privacy conference in 2014. The Zerocash paper provides a detailed technical overview of the specification.
 
+Q. Are there real coins and if so where can I get some?
+=======================================================
+
+There are no real coins yet. The only blockchain is a testnet blockchain (see the `testnet block explorer <http://coin.cell.systems/>`_), with valueless play-money coins on it. The testnet blockchain will get reset early and often as we experiment with improvements and upgrades to the software, thus blowing away everyone's play-money coins. Also, the current software is insecure, and has not yet received as much expert security-auditing as it needs.
+
+Q. BUT WHERE CAN I GET SOME COINS?
+==================================
+
+You can get your valueless, insecure, play-money testnet coins at one of the two faucets (`faucet 1 <http://testnetfaucet.z.cash/zcash-faucet/>`_, `faucet 2 <http://zcashfaucet.xyz/>`_) that are being operated by our lovely and helpful community. Use them well to test Zcash, contribute to it, and experiment with building new goods and services with it!
+
 Q. Where can I learn about the protocol?
 ========================================
 
@@ -52,7 +62,7 @@ Q. What's the release schedule?
 
 When it's ready. We're aiming for by the end of 2016 to have the live persistent network running.
 
-Prior to that, we aim to have frequent development releases on a no-value testnet.
+Prior to that, we aim to have frequent development releases on a valueless, play-money testnet.
 
 Q. Is Zcash built on the Bitcoin blockchain?
 ============================================
