@@ -8,6 +8,6 @@
   - Are there any reasons the current ordering doesn't work?
   - Are there missing stepping-stones?
 
-* Who will work on what this week?
-* Are there any exceptional agenda items for this meeting?
+* Who will work on what this week?  (Does anyone need help with anything?)
+* Anything else we need to discuss?
 
