@@ -2,48 +2,12 @@
  Weekly Engineering Meeting Agenda
 ===================================
 
-#. Are there any exceptional agenda items for this meeting?
-#. Look at the [[roadmap]].
+* Update the roadmap:
 
-   - Are there any new changes?
-   - Is there any schedule slippage?
+  - Can we make any date estimates more accurate?  (If the slip, let the right people know.)
+  - Are there any reasons the current ordering doesn't work?
+  - Are there missing stepping-stones?
 
-#. Timebox Agenda:
+* Who will work on what this week?
+* Are there any exceptional agenda items for this meeting?
 
-   * If it's a timebox boundary meeting:
-
-     #. Add a new timebox milestone and agree on a date and feature goal.
-     #. While viewing the current timebox open ticket list:
-
-        - What went well?
-        - What were unexpected challenges, delays, issues?
-        - Should we tweak our process in any way?
-
-     #. Clear out the open tickets from the current milestone by
-        recategorizing every ticket either into a different open
-        milestone, or by dropping it into the "treasure chest", or by
-        closing it as wontfix.
-
-     #. 10m break.
-     #. Open the next timebox open ticket list:
-
-        - Add what's missing from the list, whether or not it's a
-          pre-existing ticket or a newly opened one.
-        - Does it seem possible to finish these by the target date? If
-          not, kick out the least important.
-
-   * If it's in the midst of a timebox:
-
-     #. Check the untriaged feature queue, aka `needs prioritization`_ label.
-     #. 10m break.
-     #. Look at the current timebox: does our ticket progress match
-        timebox schedule? which tickets need more attention?
-
-#. For all meeting types: look at current open tickets, discuss who
-   intends to do what in the coming week.
-#. Are there any big picture issues to discuss now?
-#. Are there any issues to bring up in zdep meeting?
-#. Review any tasks that came out of the meeting and who'll complete them.
-
-
-.. _`needs prioritization`: https://github.com/Electric-Coin-Company/zcash/labels/needs%20prioritization
