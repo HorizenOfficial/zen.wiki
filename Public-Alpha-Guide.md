@@ -38,7 +38,7 @@ This should compile our dependencies and build **zcashd**.
 The tests take a while to run. If you would rather get started right away, you can skip to the next section. If you want to run the tests to make sure Zcash is working, run:
 
 ```bash
-./qa/zerocash/full-test-suite.sh
+./qa/zcash/full-test-suite.sh
 ```
 
 You can also run the RPC tests, which take much longer:
