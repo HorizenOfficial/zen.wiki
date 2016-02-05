@@ -4,7 +4,7 @@
 
 * Update the roadmap:
 
-  - Can we make any date estimates more accurate?  (If the slip, let the right people know.)
+  - Can we make any date estimates more accurate?  (If they slip, let the right people know.)
   - Are there any reasons the current ordering doesn't work?
   - Are there missing stepping-stones?
 
