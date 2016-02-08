@@ -21,6 +21,7 @@ Trafford Spec, Homu-CI, Alpha Bugs/Features
 * Homu, docker build slaves, more betterer CI!
 * Help users with bugs, common install snags, feature requests (eg: RPC improvement)
 * Website Translations
+* Deliver toy miner implementing "Generalized Birthday Problem" PoW
 
 **PR:** Blog about Trafford improvements (Faerie gold fix, chained-Pours,
 etc...)
