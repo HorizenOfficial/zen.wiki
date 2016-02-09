@@ -7,15 +7,15 @@ Here are some conventions we use with the issue tracker:
 Feature Selection
 =================
 
-Note that our [[Home#Design Goals]] weigh features (which aren't in
+Note that our [[Home#Design Goals]] weigh feature changes (which aren't in
 upstream Bitcoin) as very costly.
 
-* `feature in 1.0`_ - These are features we are committed to.
-* `feature maybe in 1.0`_ - These are features which require more analysis
+* `in 1.0`_ - These are changes we are committed to.
+* `maybe in 1.0`_ - These are changes which require more analysis
   before we decide to commit to them or not. *By default* we *will not*
   incorporate these features.
-* `feature not in 1.0`_ - These are features which we certainly will
-  not have in 1.0. There are some features which we *really would like*
+* `not in 1.0`_ - These are changes which we do not plan to include
+  in 1.0. There are some features which we *really would like*
   in this category, which hopefully can be deployed in post-1.0.
 
 Triage Queues
@@ -23,29 +23,13 @@ Triage Queues
 
 Quick links:
 
-`engineering queue`_ - ``label:"needs prioritization" -label:"science needed"``
-  Tickets to prioritize in engineering team.
-
-`science queue`_ - ``label:"needs prioritization" label:"science needed"``
-  Tickets to prioritize in zdep team.
-
 `needs prioritization`_ - ``label:"needs prioritization"``
-  The union of both queues above.
-
-`science needed`_ - ``label:"science needed"``
-  Not a triage queue by itself; all tickets which could use science attention.
+  Tickets that are not yet prioritized.
 
 .. links:
 
-.. _`engineering queue`: https://github.com/Electric-Coin-Company/zcash/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22needs+prioritization%22+-label%3A%22science+needed%22
-
-.. _`science queue`: https://github.com/Electric-Coin-Company/zcash/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22needs+prioritization%22+label%3A%22science+needed%22
-
-
 .. _`needs prioritization`: https://github.com/Electric-Coin-Company/zcash/labels/needs%20prioritization
 
-.. _`science needed`: https://github.com/Electric-Coin-Company/zcash/labels/science%20needed
-
-.. _`feature in 1.0`: https://github.com/Electric-Coin-Company/zcash/labels/feature%20in%201.0
-.. _`feature maybe in 1.0`: https://github.com/Electric-Coin-Company/zcash/labels/feature%20maybe%20in%201.0
-.. _`feature not in 1.0`: https://github.com/Electric-Coin-Company/zcash/labels/feature%20not%20in%201.0
+.. _`in 1.0`: https://github.com/Electric-Coin-Company/zcash/labels/in%201.0
+.. _`maybe in 1.0`: https://github.com/Electric-Coin-Company/zcash/labels/maybe%20in%201.0
+.. _`not in 1.0`: https://github.com/Electric-Coin-Company/zcash/labels/not%20in%201.0
