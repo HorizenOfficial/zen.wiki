@@ -49,4 +49,4 @@ How to implement Daira's features using concepts 1-8 (including the currently-ex
 (**then** requires waiting for distributed consensus on the previous steps.)
 
 
-.. This document renders as reStructuredText or as github-flavored-markdown: <https://gist.github.com/dupuy/1855764> Please edit this wiki page and switch the "Edit mode:" back to "reStructuredText" when you see this line. Thanks!
+.. This document renders as reStructuredText or as github-flavored-markdown: <https://gist.github.com/dupuy/1855764>. To test it locally run `rst2html.py $FILE > $FILE.html` (`rst2html.py` is from https://pypi.python.org/pypi/docutils) and `markdown_py $FILE > $FILE.html` (`markdown_py` is from https://pypi.python.org/pypi/Markdown). If you see this line, please edit this wiki page and switch the "Edit mode:" back to "reStructuredText". Thanks!
