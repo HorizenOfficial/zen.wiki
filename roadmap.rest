@@ -36,16 +36,20 @@ etc...)
 
   * Not done at all.
 
-zcp2.1 Spec, Trafford Implementation
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+zcp2 Spec, Trafford Implementation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Target Date:** 2016-03-14 (3 weeks)
+**Target Date:** 2016-03-21 (4 weeks)
 
+* `zcp2 aka Trafford` spec (including selective transparency) ready for scientist review.
 * Begin implementing `zcp2 aka Trafford` (Don't block on science review!)
 * Update flaws found by science review *or* unanticipated impl constraints
   into `zcp2.1 aka NOT-YET-NAMED`.
+* Website translation into Chinese. (Bonus: Spanish and Russian)
+* Finish C++ stand-alone miner implementing "Generalized Birthday Problem" PoW; either make a decision to use GBP or a decision to consider other candidates.
 
-**PR:** Blog about science review of Trafford and how our implementation
+**PR:** Blog about Trafford improvements (Faerie gold fix, chained-Pours,
+etc...), science review of Trafford, and how our implementation
 is coming along.
 
 Bitcoin Low-Hanging-Fruit Phase
