@@ -41,7 +41,7 @@ zcp2 Spec, Trafford Implementation
 
 **Target Date:** 2016-03-21 (4 weeks)
 
-* `zcp2 aka Trafford` spec (including selective transparency) ready for scientist review.
+* `zcp2 aka Trafford` spec (including decisions about selective transparency) ready for scientist review.
 * Begin implementing `zcp2 aka Trafford` (Don't block on science review!)
 * Update flaws found by science review *or* unanticipated impl constraints
   into `zcp2.1 aka NOT-YET-NAMED`.
