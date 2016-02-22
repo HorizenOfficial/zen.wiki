@@ -18,13 +18,18 @@ Trafford Spec, Homu-CI, Alpha Bugs/Features
 **Target Date:** 2016-02-22 (2 weeks)
 
 * `zcp2 aka Trafford` spec ready for scientist review.
+  * Features other than selective transparency were done but not formally presented for review.
 * Homu, docker build slaves, more betterer CI!
+  * Basically done.
 * Help users with bugs, common install snags, feature requests (eg: RPC improvement)
 * Website Translations
+  * Ready for translation.
 * Deliver toy miner implementing "Generalized Birthday Problem" PoW
+  * Mostly finished.
 
 **PR:** Blog about Trafford improvements (Faerie gold fix, chained-Pours,
 etc...)
+  * Not done at all.
 
 zcp2.1 Spec, Trafford Implementation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
