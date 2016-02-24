@@ -46,58 +46,10 @@ The parts of this schema are as follows:
   tag. This field is the literal tag.
 
 ``<ZC DETAIL>``
-  This contains our specific stuff, and there are two cases:
-
   * ``latest`` is the most recent "development" branch based on the
     given upstream release. As we transition to newer upstream releases,
     older ``zc.<OLD UPSTREAM TAG>.latest`` branches will become dormant
     and contain a subset of our newer development changes.
-  * ``ticket<NNN>.<BRANCH NAME>.<REBASE NUMBER>`` is a ticket-specific
-    branch described in `Ticket Branches`_.
-
-Ticket Branches
-~~~~~~~~~~~~~~~
-
-A ticket branch has the following schema:
-
-::
-
-    zc.<UPSTREAM TAG>.ticket<NNN>.<BRANCH NAME>.<REBASE NUMBER>
-
-The parts are described as follows:
-
-``<UPSTREAM TAG>``
-  Described above.
-
-``<NNN>``
-  The github issue number. There may be multiple branches for the same
-  ticket number, and never multiple tickets for a given ticket branch.
-
-``<BRANCH NAME>``
-  This is a concise descriptive field specific to the branch. Whereas
-  an issue ticket title may describe a problem (eg: *signrawtransaction
-  crashes*), a branch name should describe the commit contents, eg:
-  ``add-null-ptr-check``.
-
-``<REBASE NUMBER>``
-  This is ``0`` until the branch is rebased, then it increments. See
-  `Rebasing Policy`_ below.
-
-Rebasing Policy
-~~~~~~~~~~~~~~~
-
-The Mantra: *Whenever we rebase, we use a new distinct branch name.*
-
-This achieves the invariant that *any pull is always a fast-forward*
-(at least for our own branches). In other words, you can always pass
-``--ff-only`` to ``git pull`` and this should always succeed.
-
-The tradeoff is that you may remain on "an old branch" unless you manually
-checkout a new branch. We feel this trade-off is acceptable.
-
-`This article`_ explains the differences between merge-based workflows and rebase-based workflows.
-
-.. _`This article`: https://www.atlassian.com/git/tutorials/merging-vs-rebasing/summary/
 
 Renaming Conventions
 ++++++++++++++++++++
@@ -108,52 +60,12 @@ and when they are rebased, the new branch has a new name, since the
 may be rebased to a new upstream release and the new branch
 ``zc.v0.11.2.latest``.
 
-Ticket branches have a ``<REBASE NUMBER>`` suffix, and *every time*
-these are rebased, this number increments. Notice that sometimes the
-``<UPSTREAM TAG>`` may also change, and other times it does not. Here
-are some example branch names for two different rebases:
-
-::
-
-  zc.v0.10.0.ticket1234.fix-thingy.3
-  zc.v0.10.0.ticket1234.fix-thingy.4
-  zc.v0.11.4.ticket1234.fix-thingy.5
-
 Workflow
 --------
 
-Our goal for the revision history is that each merge happens on the
-``*.latest`` dev branch, and it merges a single linear set of commits
-which address a single issue. This is accomplished through the following workflow:
-
-1. Create a new ``.0`` feature branch for your changes.
-2. Make your changes on that branch.
-3. Submit a pull request between that branch and the ``.latest`` for review.
-4. If the review fails, go back to step 2 (no rebasing, no new branch, no new pull request).
-5. If the review passes, check if you need to rebase the branch. If you do, then rebase and go back to step 3. If you don't, then merge with the ``--ff-only`` flag into ``.latest``.
-
-If ``.latest`` is extremely active, this workflow is not guaranteed to terminate. If you find yourself having to rebase over and over, let the other engineers know so they can prioritize your pull request.
-
-To merge, you must **never click the GitHub merge button**. The merge button does the wrong thing in case a rebase is necessary.
-
-The ``--ff-only`` is a safeguard to make sure you did the rebase correctly and that the final history will be linear.
-
-Note that we don't normally submit PRs to existing PR branches. If you find a case where this might be useful, first ask the PR owner how they would prefer to handle it.
-
-
-Review Process
---------------
-
-When you believe a ticket is ready for review, add the `review-needed label`_.
-
-A different person from the "implementor" or "ticket fixer" should review
-the ticket and either close it if accepted, or comment any objections.
-
-Often for tickets to be closed they must modify the repository, and in
-that case they must use (at least one) github pull request. PRs have
-distinct issue numbers, so please add a cross-link in a comment on the PR. Comments specific to the code changes should go into the pull request. Anything else should go into the issue ticket.
-
-.. _`review-needed label`: https://github.com/Electric-Coin-Company/zcash/labels/review-needed
+1. Fork our repository
+2. Create a new branch with your changes
+3. Submit a pull request
 
 Releases
 ========
@@ -194,44 +106,3 @@ important nuggets:
 
 * `Notes from the Boulder Hack Fest <https://github.com/Electric-Coin-Company/design-docs/blob/master/20141119-ZECC-meeting-notes.txt>`_
 * `zdep Google group <https://groups.google.com/forum/#!forum/zdep>`_ (requires login)
-
-Git Script to Help with Branch Names
-======================================
-
-Our branch names are so long that you usually have to copy-and-paste them. Usually, you know the ticket number, and the rebase number. That's usually enough to unambiguously select the branch. The following script adds functionality to your git so that you can do things like:
-
-.. code:: bash
-
-    $ git sco ticket227.*2$
-    Switched to branch 'zc.v0.10.0.ticket227.system-test-pour-verification.2'
-    $ git sco latest
-    Switched to branch 'zc.v0.10.0.latest'
-
-Here is the script:
-
-.. code:: bash
-
-    #!/bin/bash
-    
-    BRANCHES=($(git branch -a | tr -d "\*" | grep -v remotes | grep -P $1))
-    
-    if [ "${#BRANCHES[@]}" -lt "1" ]; then
-        echo "No matching branch found."
-        exit 1
-    elif [ "${#BRANCHES[@]}" -gt "1" ]; then
-        echo "Ambiguous query. Matches:"
-        for branch in "${BRANCHES[@]}"; do
-            echo "    $branch"
-        done
-        exit 1
-    else
-        git checkout "${BRANCHES[0]}"
-    fi
-    
-    exit 0
-
-If you put it in ``~/.git-sco.sh``, install it with:
-
-.. code:: bash
-
-    git config --global alias.sco '!~/.git-sco.sh $1'
