@@ -2,8 +2,6 @@
  Frequently Asked Questions
 ============================
 
-Some even have answers!
-
 Note, if you don't find the answer you need here, try our `Forum`_.
 
 .. _`Forum`: https://forum.z.cash
@@ -14,7 +12,7 @@ Note, if you don't find the answer you need here, try our `Forum`_.
 Q. What is Zcash?
 =================
 
-Zcash is an open source, decentralized cryptocurrency, with system-wide privacy. Zcash uses advanced cryptographic techniques to ensure the maximum possible privacy for transactions conducted within the network. Please visit the `z.cash <https://z.cash>`_ website, especially the `technology page <https:/z.cash/tech.html>`_ for more background.
+Zcash is an open source, decentralized cryptocurrency, with system-wide privacy. Zcash uses advanced cryptographic techniques to ensure the maximum possible privacy for transactions conducted within the network. Please visit the `z.cash <https://z.cash>`_ website, especially the `technology page <https://z.cash/tech.html>`_ for more background.
 
 Q. Who is the Zcash team?
 =========================
@@ -24,7 +22,7 @@ Our team includes the scientists who invented the Zerocash protocol, engineers w
 Q. Will the source code for Zcash be open source?
 =================================================
 
-Yes, all of Zcash is open source.
+Yes, all of Zcash is already open source.
 
 This `Zcash repository <https://github.com/Electric-Coin-Company/zcash>`_ has the reference node which serves as a full verifying node, a miner, and minimal wallet functionality.
 
@@ -55,12 +53,12 @@ You can get your valueless, insecure, play-money testnet coins at one of the two
 Q. Where can I learn about the protocol?
 ========================================
 
-We are working on rough, in-progress details on our [[specification]] page.
+We are working on that on our [[specification]] page.
 
 Q. What's the release schedule?
 ===============================
 
-When it's ready. We're aiming for by the end of 2016 to have the live persistent network running.
+We're aiming for July 2016 to have the live persistent network running.
 
 Prior to that, we aim to have frequent development releases on a valueless, play-money testnet.
 
@@ -70,28 +68,35 @@ Q. Is Zcash built on the Bitcoin blockchain?
 No. Zcash is its own separate blockchain.
 
 Q. Have you considered making Zcash a sidechain, Ethereum contract, or embedded Bitcoin protocol?
-===============================================================================================
+=================================================================================================
 
-Yes. And we've decided on the current design taking into consideration those alternatives.
+Yes, we've explored all of those ideas in varying degrees. What we're doing right now is the simplest thing that can make Zcash a real, live, permanent medium of exchange and store of value, and that is to create a separate blockchain.
 
 Q. What are you changing from Bitcoin's Design?
 ===============================================
 
-We're following a general principle of "conservative innovation". Aside from including the privacy innovation of the Zerocash proving system (itself already a massive technological achievement), we wish to avoid making changes from Bitcoin's design without a strong rationale.
+We're following a general principle of "conservative innovation". Aside from the Zerocash privacy protocol (itself already a massive technological achievement), we wish to avoid making changes from Bitcoin's design without a strong rationale.
 
 A few other specific changes are detailed in questions below.
 
-Q. Does Zcash have private multi-signature transfers?
-=====================================================
+Q. Does Zcash have multi-signature transactions?
+================================================
 
-No.
+Yes, but not with privacy. Zcash supports all of the same kinds of transactions that Bitcoin supports, such as multi-signature transactions, but all of those don't have any added privacy — they have the same privacy properties as in Bitcoin, i.e. global transparency. Only the new “Zcash spend” transaction has the new privacy properties.
 
-Note that it's possible to do any Bitcoin transaction semantics transparently (with the same privacy as Bitcoin). By sandwiching any Bitcoin transaction with privacy-preserving transactions, *some* privacy benefits may be preserved. We would caution against assuming this gives blanket privacy in general for any use, though, so this is an area for future study.
+Q. Does Zcash have private multi-signature transactions?
+========================================================
+
+No, the multi-signature transactions in Zcash have the exact same privacy properties (i.e. globally transparent) as in Bitcoin.
+
+Note that it's possible to sandwich any Bitcoin transaction — e.g. a multi-signature transaction — between private Zcash spends. For example, do a private Zcash spend to yourself, then do a globally transparent transaction (which could be a multi-signature transaction), and then the new holder of the funds (possibly you or possibly someone else) does another private Zcash spend to themselves.
+
+*Some* privacy benefits may be preserved from that technique. We would caution against assuming this gives blanket privacy in general for any use, though, so this is an area for future study.
 
 Q. Can you re-use addresses in Zcash?
 =====================================
 
-Yes, depending on what you're doing. Addresses are effectively identities, because transactions do not "leak" the address they send to publicly, even to others that have the address. It's recommended to provide others with different "addresses" if you suspect they will communicate with each other with the intention of compromising your privacy.
+Yes, sort of, but there are two different *kinds* of addresses in Zcash, and it depends on some other stuff, and oh boy this is too confusing to explain in a FAQ. ☹
 
 Q. How does Zcash compare to X financial privacy technology?
 ============================================================
