@@ -3,7 +3,7 @@ About
 
 A wiki for everything related to Zcash design and implementation.
 
-This repository is a fork of `bitcoin core`_ which contains protocol
+This repository is a fork of `Bitcoin Core`_ which contains protocol
 changes to support the `Zerocash protocol`_. This implements the Zcash
 cryptocurrency, which maintains a separate ledger from the Bitcoin
 network, for several reasons, the most immediate of which is that the
@@ -24,8 +24,6 @@ Developer Guidelines
 
 Developer information lives on the [[dev]] page.
 
-Other details are in the [[building]], local [[testing]], and public
-[[testnet]] instructions.
 
-.. _`bitcoin core`: https://github.com/bitcoin/bitcoin
+.. _`Bitcoin Core`: https://github.com/bitcoin/bitcoin
 .. _`Zerocash protocol`: https://zerocash-project.org
