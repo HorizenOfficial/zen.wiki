@@ -85,6 +85,16 @@ Adjust anything that's an "easy knob" based on projections and measurements:
 
 **PR:** Blog about tuning, predictions, measurements.
 
+Feature Freeze
+~~~~~~~~~~~~~~
+
+**Target Date:** ...
+
+This isn't really a set of goals, just a marker for feature freeze.
+
+**PR:** Blog about tuning, predictions, measurements.
+
+
 Long Term
 ---------
 
