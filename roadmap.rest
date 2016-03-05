@@ -52,8 +52,8 @@ zcp2 Spec, Trafford Implementation
 etc...), science review of Trafford, and how our implementation
 is coming along.
 
-Bitcoin Low-Hanging-Fruit Phase
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[Drop?] Bitcoin Low-Hanging-Fruit Phase
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Target Date:** 2016-04-04 (3 weeks)
 
@@ -100,16 +100,16 @@ Long Term
 
 Between short term and long term is a hazy cloud of uncertainty.
 
-Protocol Audit
-~~~~~~~~~~~~~~
+[Drop?] Protocol Audit
+~~~~~~~~~~~~~~~~~~~~~~
 
 **Target Date:** ???
 
 * Review our Protocol doc for security.
 * Auditor awareness of Bitcoin consensus a major plus.
 
-Code Audit
-~~~~~~~~~~
+[Drop?] Code Audit
+~~~~~~~~~~~~~~~~~~
 
 **Target Date:** ???
 
