@@ -133,6 +133,8 @@ Parameter Ceremony
 
 The Official Parameters are dropped on our door step by a magic stork.
 
+The official blockchain release blocks on "Bitcoin block hash at height H", to introduce a delay between official params versus official launch.
+
 Feature Complete Test Release
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -141,8 +143,8 @@ Feature Complete Test Release
 Called a "beta" in the past.
 
 * It has all the features we intend for launch.
-* It *has the official production parameters*.  <-- Is this technically possible?
-* It runs on stable testnet, not official block chain.
+* It *has the official production parameters*.
+* It runs on stable testnet, not official block chain. (It's not official, by Schelling point, because Bitcoin is not yet at height H.)
 * Gather feedback from users.
 * A good time to push forward any wallet implementations since the RPC
   interface should be stabilized.
