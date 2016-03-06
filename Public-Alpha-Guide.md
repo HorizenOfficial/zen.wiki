@@ -7,7 +7,7 @@ In addition, the RPC interface is very "low-level" and a user interface has not 
 Fetch our repository with git and run `fetch-params.sh` like so:
 
 ```bash
-git clone https://github.com/Electric-Coin-Company/zcash.git
+git clone https://github.com/zcash/zcash.git
 cd zcash/
 ./zcutil/fetch-params.sh
 ```
