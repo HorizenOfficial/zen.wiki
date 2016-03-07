@@ -39,7 +39,7 @@ etc...)
 zcp2 Spec, Trafford Implementation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Target Date:** 2016-03-21 (4 weeks)
+**Target Date:** 4 weeks leading up to 2016-03-21
 
 * `zcp2 aka Trafford` spec (including decisions about selective transparency) ready for scientist review.
 * Begin implementing `zcp2 aka Trafford` (Don't block on science review!)
@@ -55,9 +55,22 @@ is coming along.
 [Drop?] Bitcoin Low-Hanging-Fruit Phase
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Target Date:** 2016-04-04 (3 weeks)
+**Target Date:** 3 weeks leading up to 2016-04-11
 
+For 1.0:
 * Incorporate new Proof-of-Work
+* Implement security fixes in spec
+* Secure SNARK parameters
+* Security review of protocol
++
+* Bitcoin-QT-based wallet (not blocker for launch)
+
+
+before June 1: public parameters available
+June 6: signed binaries distributed
+
+July 1:
+
 * Decide if we rebase to upstream v0.12 or keep v0.11.2 for 1.0 launch.
 * Select and incorporate any Bitcoin low-hanging-fruit features (eg: time-warp attack).
 * Consider (*conservatively!*) adopting any farther out consensus features:
