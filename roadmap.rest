@@ -18,6 +18,7 @@ MVP Goals
 Schedule
 --------
 
+* By Friday March 18th: parameter setup dry-run meeting.
 * Friday March 11: feature selection freeze (no additions to planned features after this)
 * Monday April 11: feature implementation deadline (feature implementations landed but may have bugs)
 * Friday May 13: security freeze (nothing but security fixes after this)
