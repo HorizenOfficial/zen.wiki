@@ -63,12 +63,14 @@ Launch Roadmap
 * External security audit of protocol/crypto
 * External security audit of implementation
 
-Friday March 11: feature selection freeze (no additions to planned features after this)
-Monday April 11: feature implementation deadline (feature implementations landed but may have bugs)
-Friday May 13: security freeze (nothing but security fixes after this)
-before Wednesday June 1: public parameters available
-Monday June 6: signed binaries distributed
-Friday July 1: reward starts
+Dates:
+
+* Friday March 11: feature selection freeze (no additions to planned features after this)
+* Monday April 11: feature implementation deadline (feature implementations landed but may have bugs)
+* Friday May 13: security freeze (nothing but security fixes after this)
+* before Wednesday June 1: public parameters available
+* Monday June 6: signed binaries distributed
+* Friday July 1: reward starts
 
 Not blockers for launch but highly desired:
 
