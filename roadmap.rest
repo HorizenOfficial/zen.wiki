@@ -52,29 +52,32 @@ zcp2 Spec, Trafford Implementation
 etc...), science review of Trafford, and how our implementation
 is coming along.
 
-Launch schedule
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Launch Roadmap
+~~~~~~~~~~~~~~
 
-**Target Date:** 3 weeks leading up to 2016-04-11
+**Target Date:** 14.5 weeks leading up to 1.0 blockchain launch on 2016-07-01
 
-For 1.0:
 * Incorporate new Proof-of-Work
-* Implement the spec we have by feature selection freeze
+* Implement spec security fixes
 * Secure SNARK parameters
 * External security audit of protocol/crypto
 * External security audit of implementation
 
 Friday March 11: feature selection freeze (no additions to planned features after this)
-Monday April 11: feature implementation deadline (only refinement of existing features after this)
-May 13: security freeze (nothing but security fixes after this)
-before June 1: public parameters available
-June 6: signed binaries distributed
-July 1: reward starts
+Monday April 11: feature implementation deadline (feature implementations landed but may have bugs)
+Friday May 13: security freeze (nothing but security fixes after this)
+before Wednesday June 1: public parameters available
+Monday June 6: signed binaries distributed
+Friday July 1: reward starts
+
+Not blockers for launch but highly desired:
+
+* Reproducible builds
+* Bitcoin-QT-based wallet
 
 
-* Reproducible builds (not blocker for launch)
-* Bitcoin-QT-based wallet (not blocker for launch)
-
+Anything below this may be out of date
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * Decide if we rebase to upstream v0.12 or keep v0.11.2 for 1.0 launch.
 * Select and incorporate any Bitcoin low-hanging-fruit features (eg: time-warp attack).
@@ -118,16 +121,16 @@ Long Term
 
 Between short term and long term is a hazy cloud of uncertainty.
 
-[Drop?] Protocol Audit
-~~~~~~~~~~~~~~~~~~~~~~
+Protocol Audit
+~~~~~~~~~~~~~~
 
 **Target Date:** ???
 
 * Review our Protocol doc for security.
 * Auditor awareness of Bitcoin consensus a major plus.
 
-[Drop?] Code Audit
-~~~~~~~~~~~~~~~~~~
+Code Audit
+~~~~~~~~~~
 
 **Target Date:** ???
 
