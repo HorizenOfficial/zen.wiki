@@ -4,10 +4,10 @@
 
 This is our roadmap of waypoints, to be refined over time.
 
-**Target Date:** 14.5 weeks leading up to 1.0 blockchain launch on 2016-07-01
+**Target Date:** 16 weeks leading up to 1.0 blockchain launch on 2016-07-01 (or maybe 2016-07-04? ☺)
 
-MVP Goals
-=========
+Goals
+=====
 
 * Incorporate new Proof-of-Work
 * Implement spec security fixes
@@ -25,8 +25,3 @@ Schedule
 * before Wednesday June 1: public parameters available
 * Monday June 6: signed binaries distributed
 * Friday July 1: reward starts
-
-Not blockers for launch but highly desired:
-
-* Reproducible builds
-* Bitcoin-QT-based wallet
