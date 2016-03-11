@@ -188,7 +188,7 @@ This will decrypt your bucket -- it should show the correct value, and return a 
 }
 ```
 
-The `bucket` is like a UTXO that only you and the sender know about, and only you can spend.
+The `bucket` is like a UTXO that only you and the sender know about, and only you can spend. The `exists` field specifies whether this is a valid bucket (ie. it is in the blockchain).
 
 # Sending Zcash
 
@@ -216,4 +216,11 @@ Let's send 10ZEC to this person for a pizza.
 
 As you can see, we sent 39.8 back to *our* zcaddress as change, and sent 0.1 as a fee.
 
-Send the first encrypted bucket to your friend. They should be able to `zcrawreceive` it with their `zcsecretkey` like you did earlier. The second encrypted bucket the "change output" which you should keep so that you can spend it!
+To make the outputs spendable, we need to sign and send the transaction (like we did earlier when protecting the coins):
+
+```bash
+./src/zcash-cli signrawtransaction "$RAWTXN_FROM_ZCRAWPOUR"
+./src/zcash-cli sendrawtransaction "$RAWTXN_FROM_SIGNRAWTRANSACTION"
+```
+
+Send the first encrypted bucket to your friend. They should be able to `zcrawreceive` it with their `zcsecretkey` like you did earlier. The second encrypted bucket is the "change output" which you should keep so that you can spend it!
