@@ -26,4 +26,4 @@ Schedule
 * Monday May 22: payment API code freeze
 * before Wednesday June 1: public parameters available
 * Monday June 6: signed binaries distributed
-* Monday July 25: reward starts
+* Monday July 25: genesis block
