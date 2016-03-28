@@ -23,6 +23,7 @@ Schedule
 * Tuesday March 29: protocol specification freeze
 * Monday April 11: consensus feature implementation deadline (implementation changes that affect consensus landed, but may have bugs)
 * Friday May 13: consensus code security freeze (nothing but security fixes after this)
+* Monday May 22: payment API code freeze
 * before Wednesday June 1: public parameters available
 * Monday June 6: signed binaries distributed
-* Friday August 1: reward starts
+* Monday July 25: reward starts
