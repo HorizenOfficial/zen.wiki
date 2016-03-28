@@ -19,9 +19,10 @@ Schedule
 --------
 
 * By Friday March 18th: parameter setup dry-run meeting.
-* Friday March 11: feature selection freeze (no additions to planned features after this)
-* Monday April 11: feature implementation deadline (feature implementations landed but may have bugs)
-* Friday May 13: security freeze (nothing but security fixes after this)
+* Friday March 11 (actual: Monday March 14): feature selection freeze (no additions to planned features after this)
+* Tuesday March 29: protocol specification freeze
+* Monday April 11: consensus feature implementation deadline (implementation changes that affect consensus landed, but may have bugs)
+* Friday May 13: consensus code security freeze (nothing but security fixes after this)
 * before Wednesday June 1: public parameters available
 * Monday June 6: signed binaries distributed
-* Friday July 1: reward starts
+* Friday August 1: reward starts
