@@ -2,9 +2,9 @@
  Roadmap
 =========
 
-This is our roadmap of waypoints, to be refined over time.
+The One True Roadmap is the `github zcash milestone list`_.
 
-**Target Date:** 16 weeks leading up to 1.0 blockchain launch on 2016-07-01 (or maybe 2016-07-04? ☺)
+.. _`github zcash milestone list`: https://github.com/zcash/zcash/milestones
 
 Goals
 =====
@@ -15,16 +15,3 @@ Goals
 * Secure SNARK parameters
 * External security audit of protocol/crypto
 * External security audit of implementation
-
-Schedule
---------
-
-* By Friday March 18th: parameter setup dry-run meeting.
-* Friday March 11 (actual: Monday March 14): feature selection freeze (no additions to planned features after this)
-* Tuesday March 29: protocol specification freeze
-* Monday April 11: consensus feature implementation deadline (implementation changes that affect consensus landed, but may have bugs)
-* Friday May 13: consensus code security freeze (nothing but security fixes after this)
-* Monday May 22: payment API code freeze
-* before Wednesday June 1: public parameters available
-* Monday June 6: signed binaries distributed
-* Monday July 25: genesis block
