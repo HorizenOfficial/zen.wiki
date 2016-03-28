@@ -11,6 +11,7 @@ Goals
 
 * Incorporate new Proof-of-Work
 * Implement spec security fixes
+* High-level payment API
 * Secure SNARK parameters
 * External security audit of protocol/crypto
 * External security audit of implementation
