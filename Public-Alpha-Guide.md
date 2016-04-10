@@ -44,7 +44,7 @@ The tests take a while to run. If you would rather get started right away, you c
 You can also run the RPC tests, which take much longer:
 
 ```
-./qa/pull-tester/rpc-tests.py
+./qa/pull-tester/rpc-tests.sh
 ```
 
 ## Running
