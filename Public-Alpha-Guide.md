@@ -4,6 +4,14 @@ Zcash currently only works on Linux. It is also recommended that your hardware h
 
 In addition, the RPC interface is very "low-level" and a user interface has not been developed yet.
 
+## Getting Help
+
+If you run into snags, please let us know. There's plenty of work needed to make this usable and your input will help us prioritize the worst sharpest edges earlier. For user help, we recommend using our forum:
+
+https://forum.z.cash/
+
+## Get Started
+
 Fetch our repository with git and run `fetch-params.sh` like so:
 
 ```bash
