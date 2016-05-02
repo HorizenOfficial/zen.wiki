@@ -1,0 +1,12 @@
+===================================
+ Weekly Engineering Meeting Agenda
+===================================
+
+* Update on `the Roadmap`_
+* Current/Next Milestone Planning
+* Clean out the `engineering meeting agenda label`_
+* Anything else?
+
+.. _`the Roadmap`: https://github.com/zcash/zcash/milestones
+
+.. _`engineering meeting agenda label`: https://github.com/zcash/zcash/issues?q=is%3Aissue+is%3Aopen+label%3A"engineering+meeting+agenda"
