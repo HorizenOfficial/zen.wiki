@@ -18,16 +18,16 @@ other distinct features.
 .. _`bitcoin core`: https://github.com/bitcoin/bitcoin
 .. _`Zerocash protocol`: https://zerocash-project.org
 
-Homu bot
---------
+Zkbot
+-----
 
 Here's just a quick overview of how homu works.
 
-If you're on our team, you can do `@zkbot <command>` to tell zkbot to do things. Here are a few examples:
+If you're on our team, you can do ``@zkbot <command>`` to tell zkbot to do things. Here are a few examples:
 
-* `r+` this will test the merge and then actually commit the merge into the repo if the tests succeed.
-* `try` this will test the merge and nothing else.
-* `rollup` this is like `r+` but for insignificant changes. Use this when we want to test a bunch of merges at once to save buildbot time.
+* ``r+ [commithash]`` this will test the merge and then actually commit the merge into the repo if the tests succeed.
+* ``try`` this will test the merge and nothing else.
+* ``rollup`` this is like ``r+`` but for insignificant changes. Use this when we want to test a bunch of merges at once to save buildbot time.
 
 More instructions are found here: http://ci.leastauthority.com:12477/
 
