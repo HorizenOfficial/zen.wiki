@@ -58,9 +58,9 @@ We are working on that on our [[specification]] page.
 Q. What's the release schedule?
 ===============================
 
-We're aiming for July 2016 to have the live persistent network running.
+Our `github milestones <https://github.com/zcash/zcash/milestones>`_ are the most accurate roadmap.
 
-Prior to that, we aim to have frequent development releases on a valueless, play-money testnet.
+Prior to the 1.0 launch, we aim to have frequent development releases on a valueless, play-money testnet.
 
 Q. Is Zcash built on the Bitcoin blockchain?
 ============================================
