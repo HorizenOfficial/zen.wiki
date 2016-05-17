@@ -107,6 +107,11 @@ If your X happens to be Confidential Transactions, then you're in luck because w
 
 .. _`Zcash and Confidential Transactions`: https://leastauthority.com/blog/zerocash_and_confidential_transactions.html
 
+Q: Why doesn't Zcash use Proof-of-Stake?
+========================================
+
+We're watching to see how it goes when Ethereum switches to Proof-of-Stake in 2017. If it turns out to work really well then we'll consider doing likewise.
+
 Unanswered Questions
 ====================
 
