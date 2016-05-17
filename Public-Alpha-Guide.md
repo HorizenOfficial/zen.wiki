@@ -31,7 +31,7 @@ First install the dependencies:
 sudo apt-get install \
     build-essential pkg-config libgtest-dev libc6-dev m4 \
     g++-multilib autoconf libtool ncurses-dev unzip git python \
-    zlib1g-dev wget bsdmainutils
+    zlib1g-dev wget bsdmainutils git
 ```
 
 Now run the build:
@@ -58,7 +58,7 @@ You can also run the RPC tests, which take much longer:
 
 ## Running
 
-Place a configuration file at `~/.zcash/bitcoin.conf` (you may need to mkdir ~/.zcash) with the following contents (you don't need to modify anything):
+Place a configuration file at `~/.zcash/zcash.conf` (you may need to mkdir ~/.zcash) with the following contents (you don't need to modify anything):
 
 ```
 testnet=1
