@@ -2,7 +2,6 @@
  Weekly Engineering Meeting Agenda
 ===================================
 
-* Update on `the Roadmap`_
 * Current/Next Milestone Planning
 * Clean out the `engineering meeting agenda label`_
 * Anything else?
