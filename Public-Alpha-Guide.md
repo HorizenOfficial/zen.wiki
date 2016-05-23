@@ -12,19 +12,6 @@ https://forum.z.cash/
 
 ## Get Started
 
-Fetch our repository with git and run `fetch-params.sh` like so:
-
-```bash
-git clone https://github.com/zcash/zcash.git
-git checkout zc.v0.11.2.z3
-cd zcash/
-./zcutil/fetch-params.sh
-```
-
-This will fetch our public alpha proving and verifying keys and place them into `~/.zcash-params/`. These keys are, together, nearly 1.5GB in size, so it may take some time to download them.
-
-## Compiling
-
 First install the dependencies. On Debian/Ubuntu-based systems:
 
 ```bash
@@ -42,7 +29,20 @@ sudo dnf install \
     gtest-devel gcc gcc-c++ libtool patch
 ```
 
-Now run the build:
+Fetch our repository with git and run `fetch-params.sh` like so:
+
+```bash
+git clone https://github.com/zcash/zcash.git
+git checkout zc.v0.11.2.z3
+cd zcash/
+./zcutil/fetch-params.sh
+```
+
+This will fetch our public alpha proving and verifying keys and place them into `~/.zcash-params/`. These keys are, together, nearly 1.5GB in size, so it may take some time to download them.
+
+## Compiling
+
+Ensure you have successfully installed all system package dependencies as described above. Then run the build:
 
 ```bash
 ./zcutil/build.sh -j4
