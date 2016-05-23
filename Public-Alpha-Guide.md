@@ -25,13 +25,21 @@ This will fetch our public alpha proving and verifying keys and place them into 
 
 ## Compiling
 
-First install the dependencies:
+First install the dependencies. On Debian/Ubuntu-based systems:
 
 ```bash
 sudo apt-get install \
     build-essential pkg-config libgtest-dev libc6-dev m4 \
     g++-multilib autoconf libtool ncurses-dev unzip git python \
-    zlib1g-dev wget bsdmainutils git
+    zlib1g-dev wget bsdmainutils
+```
+
+On Fedora-based systems:
+
+```bash
+sudo dnf install \
+    git pkgconfig automake autoconf ncurses-devel python wget \
+    gtest-devel gcc gcc-c++ libtool patch
 ```
 
 Now run the build:
