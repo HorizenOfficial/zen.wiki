@@ -48,7 +48,12 @@ There are no real coins yet. The only blockchain is a testnet blockchain (see th
 Q. BUT WHERE CAN I GET SOME COINS?
 ==================================
 
-You can get your valueless, insecure, play-money testnet coins at one of the two faucets (`faucet 1 <http://testnetfaucet.z.cash/zcash-faucet/>`_, `faucet 2 <http://zcashfaucet.xyz/>`_) that are being operated by our lovely and helpful community. Use them well to test Zcash, contribute to it, and experiment with building new goods and services with it!
+You can get your valueless, insecure, play-money testnet coins by mining (see next question) or by sipping from one of the two faucets (`faucet 1 <http://testnetfaucet.z.cash/zcash-faucet/>`_, `faucet 2 <http://zcashfaucet.xyz/>`_) that are being operated by our lovely and helpful community. Use them well to test Zcash, contribute to it, and experiment with building new goods and services with it!
+
+Q. How do I mine on testnet?
+============================
+
+[str4d to answer]
 
 Q. Where can I learn about the protocol?
 ========================================
