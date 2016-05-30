@@ -2,8 +2,8 @@
  Weekly Engineering Meeting Agenda
 ===================================
 
-* Current/Next `Milestones`_ Planning
 * Clean out the `engineering meeting agenda label`_
+* Current/Next `Milestones`_ Planning
 * Anything atypical agenda topics?
 
 .. _`Milestones`: https://github.com/zcash/zcash/milestones
