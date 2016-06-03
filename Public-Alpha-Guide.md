@@ -1,6 +1,6 @@
 # Zcash Technology Preview
 
-Zcash currently only works on Linux. It is also recommended that your hardware has around 4GB of memory and a few GB of free storage space. (We plan to improve the space-efficiency of our construction in the following months.)
+Zcash currently only works on Linux. It is also recommended that your hardware has at least 4GB of memory and a few GB of free storage space. (We plan to improve the space-efficiency of our construction in the following months.)
 
 In addition, the RPC interface is very "low-level" and a user interface has not been developed yet.
 
@@ -89,7 +89,7 @@ You should be able to use the RPC after it finishes loading. Here's a quick way 
 
 ## Getting Zcash Testcoins
 
-You need test zcash! You can mine it, but you'd probably be better off just asking us for some, since we've mined a lot ourselves. Zcash on the testnet doesn't have any value. Be prepared for the testnet to be reset which will cause you to lose your zcash.
+You need test zcash! You can mine it, but you'd probably be better off just asking us for some, since we've mined a lot ourselves. Zcash on the testnet doesn't have any value. Be prepared for the testnet to be reset which will cause you to lose your Zcash testcoins.
 
 Generate a new "transparent" (Bitcoin-style) address like so:
 
@@ -102,9 +102,9 @@ Then come visit us on `irc.oftc.net` in channel `#zcash` and we'll gladly give y
 
 (If you want to help us set up a faucet, let us know!)
 
-## Protecting your coins
+## Protecting your testcoins
 
-Your coins are currently "transparent," so let's *protect* them by sending them to a Zcash address.
+Your testcoins are currently "transparent," so let's *protect* them by sending them to a Zcash address.
 
 First, generate an address.
 
@@ -124,9 +124,9 @@ ZCADDRESS=920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d4
 ZCSECRETKEY=c092c80760738eabff003dd92b236d50dbbf1ae736d3c52a2c5a706deea7cbf3
 ```
 
-In order to send your "transparent" coins to your Zcash address, a process we sometimes call "protecting", let's begin by making a raw transaction.
+In order to send your "transparent" testcoins to your Zcash address, a process we sometimes call "protecting", let's begin by making a raw transaction.
 
-Run this command to see your unspent coins:
+Run this command to see your unspent testcoins:
 
 ```bash
 ./src/zcash-cli listunspent
@@ -148,21 +148,21 @@ You should see something like:
 ]
 ```
 
-Notice that this particular "UTXO" has a value of 50 ZEC -- yours may be different. Using one of your unspent outputs, create the raw transaction by copying and pasting the `txid` and `vout` fields you got from `listunspent` like so:
+Notice that this particular "UTXO" has a value of 50 test-ZEC -- yours may be different. Using one of your unspent outputs, create the raw transaction by copying and pasting the `txid` and `vout` fields you got from `listunspent` like so:
 
 ```bash
 RAWTX=$(./src/zcash-cli createrawtransaction '[{"txid":"e3eb7d61e9f98162ac5301c94573d9ce9d50131fe4d108a56fdd7d73418478fb","vout":0}]' '{}')
 ```
 
-This will place the raw transaction in the environment variable `RAWTX`. It sends the entire value (in my case, 50 ZEC) as a fee, but we're going to use another operation to send it to our private zcash address:
+This will place the raw transaction in the environment variable `RAWTX`. It sends the entire value (in my case, 50 test-ZEC) as a fee, but we're going to use another operation to send it to our private zcash address:
 
 ```
 ./src/zcash-cli zcrawpour "$RAWTX" '{}' "{\"$ZCADDRESS\":49.9}" 49.9 0
 ```
 
-In this case, I'm taking 50 coins from my UTXO, sending 49.9 of them to my zcaddress, and producing 0.1 as a fee for the transaction. The balance of your transaction must work out or you will get errors!
+In this case, I'm taking 50 testcoins from my UTXO, sending 49.9 of them to my zcaddress, and producing 0.1 as a fee for the transaction. The balance of your transaction must work out or you will get errors!
 
-This operation (called a **pour**) might take a minute or two depending on your hardware. It is producing a zero-knowledge proof. (This operation's performance will be improved in the coming months.)
+This operation (called a **JoinSplit**) might take a minute or two depending on your hardware. It is producing a zero-knowledge proof. (This operation's performance will be improved in the coming months.)
 
 When it's done, it'll produce an output like this:
 
@@ -194,7 +194,7 @@ If it returns a transaction ID, congrats! It needs to enter a block before it ca
 ./src/zcash-cli zcrawreceive $ZCSECRETKEY $ENCRYPTEDBUCKET1
 ```
 
-This will decrypt your bucket -- it should show the correct value, and return a `bucket` which you need for spending later. This is a sample output:
+This will decrypt `encryptedbucket1` -- it should show the correct value, and return a `bucket` which you need for spending later. (The "bucket" terminology is going to change, probably to "note plaintext", and this layer of the protocol will be less visible to users.) This is a sample output:
 
 ```
 {
@@ -208,7 +208,7 @@ The `bucket` is like a UTXO that only you and the sender know about, and only yo
 
 # Sending Zcash
 
-Once you've "protected" your Zcash -- you have a `bucket` from `zcrawreceive`, and you have `zcsecretkey`/`zcaddress` -- you can send value to others pretty painlessly.
+Once you've "protected" your test-Zcash -- you have a `bucket` from `zcrawreceive`, and you have `zcsecretkey`/`zcaddress` -- you can send value to others pretty painlessly.
 
 Let's create a standard transaction with no inputs and outputs to serve as the base.
 
@@ -224,13 +224,13 @@ This should produce:
 
 Let's say our friend's zcaddress is `926511379d00e6a128e9f254aa2133d360e954c6cd54e7c938f96a4affebea8ccd9cc5998868141f055a4242b884f2e8eb9a0237dedbb9e2f04a378816f8e2e15c`.
 
-Let's send 10ZEC to this person for a pizza.
+Let's send 10 test-ZEC to this person for a pizza.
 
 ``
 ./src/zcash-cli zcrawpour 01000000000000000000 "{\"805b6d290100000020876b2852235d7415e4e9b8b00ed28e953cf715849c0655fad8d04cb60f0a99313030e65eba908d007b92d3fb4e8ccb9d8279698c23cc89a0cc1c4628f0266f6f6d9eab499eff588e44d8db583b23da676a\":\"$ZCSECRETKEY\"}" '{"926511379d00e6a128e9f254aa2133d360e954c6cd54e7c938f96a4affebea8ccd9cc5998868141f055a4242b884f2e8eb9a0237dedbb9e2f04a378816f8e2e15c":10,"920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d43a343642c0752aeefc2ca1621a3d47085ca9294d06cd1d68e7619cccc458":39.8}' 0 0.1
 ``
 
-As you can see, we sent 39.8 back to *our* zcaddress as change, and sent 0.1 as a fee.
+As you can see, we sent 39.8 test-ZEC back to *our* zcaddress as change, and sent 0.1 as a fee.
 
 To make the outputs spendable, we need to sign and send the transaction (like we did earlier when protecting the coins):
 
