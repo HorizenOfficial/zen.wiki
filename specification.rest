@@ -18,14 +18,13 @@ Zcash Protocol (in progress):
 
   The details of how to integrate the Zerocash cryptographic scheme into a
   Bitcoin consensus protocol are crucial to overall usability, security,
-  and performance. This specification is still very much a work in
-  progress.
+  and performance. This specification is a work in progress.
 
 Bitcoin Developer Reference:
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
   https://bitcoin.org/en/developer-reference
 
-  Zcash is based off of Bitcoin, so much of the underlying consensus
+  Zcash is based on Bitcoin, so much of the underlying consensus
   protocol is the same.
 
 
