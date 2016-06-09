@@ -118,6 +118,7 @@ Q: Why doesn't Zcash use Proof-of-Stake?
 We're watching to see how it goes when Ethereum switches to Proof-of-Stake in 2017. If it turns out to work really well then we'll consider doing likewise.
 
 Q: What's this notion of "basecoin" from the Zerocoin and Zerocash papers? Is it a sidechain?
+=============================================================================================
 
 A: Forget about it! It's a word that was used in those early papers but is not used in the current documentation because it is confusing. The important fact is just that you can spend your Zcash in a _globally transparent_ transaction or else in a private (_selectively transparent_) transaction, at your option. This has nothing to do with sidechains.
 
