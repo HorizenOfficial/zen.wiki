@@ -54,5 +54,6 @@ The parts we certainly DO use are the following:
 The parts we certainly DO NOT use are the following:
 
 
+- **TODO: Add more.**
 - `src/gadgetlib2`.
 - `src/gadgetlib1/gadgets/{cpu_checkers, delegated_ra_memory, hashes/knapsack}`.
