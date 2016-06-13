@@ -14,6 +14,10 @@ If you like to take inspiration from previously-discovered security issues, or l
 
 https://github.com/zcash/zcash/labels/SECURITY
 
+Also see libsnark's issue tracker:
+
+https://github.com/scipr-lab/libsnark/issues
+
 ## List of Consensus Changes
 
 Here's a (currently incomplete) list of the changes we've made to upstream Bitcoin's consensus rules:
@@ -34,4 +38,6 @@ Some dependencies of special note to security auditors are:
 
 ### libsnark
 
-TODO: specify which parts of libsnark we touch
+Zcash only touches part of libsnark, as libsnark includes multiple implementations of the same things, and extra circuit gadgets that we don't use. The parts we certainly DO use are the following:
+
+- TODO
