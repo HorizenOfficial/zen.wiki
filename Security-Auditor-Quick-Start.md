@@ -18,6 +18,7 @@ Here's a (currently incomplete) list of the changes we've made to upstream Bitco
 
 - We've switched the Proof of Work to Equihash.
 - We've collapsed all of the blockheight- and time-triggered soft forking rules to apply to all blocks.
+- TODO
 
 ## List of Dependencies
 
