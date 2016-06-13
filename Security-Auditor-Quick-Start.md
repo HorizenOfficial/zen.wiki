@@ -8,6 +8,8 @@ Zcash is a fork of [Bitcoin Core](https://github.com/bitcoin/bitcoin) which desc
 
 The code is C++ (compiled with C++11 support), networking, multi-threaded. Various BOOST library features are used throughout the code.
 
+Our core cryptographic dependency containing the zero-knowledge proving system is [libsnark](https://github.com/scipr-lab/libsnark). We currently do not track the latest upstream branch; we use git revision `69f312f149cc4bd8def8e2fed26a7941ff41251d`.
+
 ## Past and Currently-Open Security Issues
 
 If you like to take inspiration from previously-discovered security issues, or look at our ever-growing list of "there might be a problem here" tickets, look at our SECURITY label:
@@ -22,16 +24,26 @@ https://github.com/scipr-lab/libsnark/issues
 
 Here's a (currently incomplete) list of the changes we've made to upstream Bitcoin's consensus rules:
 
-- Implemented the Zcash protocol (requiring zero-knowledge proofs to enforce balance properties, extending the functionality of CTransaction, etc.).
+- Implemented the Zcash protocol:
+    - CTransactions can now contain zero or more JoinSplit operations (zero-knowledge transactions).
+    - Global balance properties are now enforced by checking zero-knowledge proofs when necessary.
+    - The meaning of what a "valid transaction" is has changed, e.g. it's now possible to have 0-input transactions if they contain a JoinSplit.
+    - JoinSplit operations must be tied to a valid Merkle tree root, so reordering transactions is more difficult, whereas upstream transactions can be reordered easily. We no longer interact with the mapOrphans system.
+    - Full nodes have to track new data structures (the note commitment incremental Merkle tree and the spent serials map).
 - We've switched the Proof of Work to Equihash.
-- We've collapsed all of the blockheight- and time-triggered soft forking rules to apply to all blocks.
 - Changed the difficulty adjustment algorithm to DigiSheild V3.
 - Mining slow start.
 - Founder's reward.
 - Added a reserved field to the block header.
 - Network protocol magic numbers changed to separate it from the bitcoin network.
+- Set relaypriority to false, disabling the transaction priority system by default.
+- All signature hash types (flags) now have their signatures cover the JoinSplits in the transaction.
+- We disabled network bootstrapping; going to have to enable this again.
+- Planned: CoinBase transactions can only be spent with a JoinSplit, providing "privacy by default."
+- Planned: Collapse all of the blockheight- and time-triggered soft forking rules to apply to all blocks.
 - Planned: Increase the block size to 2MB.
 - Planned: Decrease the block interval to 2.5 minutes.
+- Planned: The alert broadcasting system still exists; we're going to need to change the keys.
 
 ## List of Dependencies
 
