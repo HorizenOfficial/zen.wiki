@@ -50,6 +50,7 @@ The parts we certainly DO use are the following:
 - `src/gadgetlib1`.
 - `src/common`.
 - `src/algebra`.
+- `zk_proof_systems/ppzksnark/r1cs_ppzksnark`
 
 The parts we certainly DO NOT use are the following:
 
