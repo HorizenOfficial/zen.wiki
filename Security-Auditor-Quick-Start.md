@@ -6,6 +6,8 @@ Zcash is a fork of [Bitcoin Core](https://github.com/bitcoin/bitcoin) which desc
 
 The code is C++ (compiled with C++11 support), networking, multi-threaded. Various BOOST library features are used throughout the code.
 
+The protocol began with [Zerocoin](http://zerocoin.org/) which evolved into [Zerocash](http://zerocash-project.org/). Zerocash is specified in an [56-page extended paper](http://zerocash-project.org/media/pdf/zerocash-extended-20140518.pdf). The Zcash protocol, which differs from Zerocash in important ways, is specified in the [Zcash Protocol Specification](https://github.com/zcash/zips/blob/master/protocol/protocol.pdf).
+
 ## Past and Currently-Open Security Issues
 
 If you like to take inspiration from previously-discovered security issues, or look at our ever-growing list of "there might be a problem here" tickets, look at our SECURITY label:
