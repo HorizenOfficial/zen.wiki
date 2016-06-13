@@ -63,20 +63,20 @@ Zcash only touches part of libsnark, as libsnark includes multiple implementatio
 
 **(Note that libsnark itself has dependencies).**
 
-**TODO: Get Sean to double-check this list.**
-
 The parts we certainly DO use are the following:
 
-- **TODO: Be more specific.**
 - `src/gadgetlib1`.
 - `src/common`.
 - `src/algebra`.
 - `zk_proof_systems/ppzksnark/r1cs_ppzksnark`
 - `libsnark/gadgetlib1/gadgets/hashes/sha256`
 - `gadgetlib1/gadgets/merkle_tree`
+- `curves/alt_bn128`
+- (possibly in the future) `curves/bn128`
 
 The parts we certainly DO NOT use are the following:
 
-- **TODO: Add more.**
 - `src/gadgetlib2`.
-- `src/gadgetlib1/gadgets/{cpu_checkers, delegated_ra_memory, hashes/knapsack}`.
+- `src/gadgetlib1/gadgets/{cpu_checkers, delegated_ra_memory, hashes/knapsack, verifiers, pairing}`.
+- `src/zk_proof_systems/{pcd, ppzkadsnark, zksnark}`.
+- `src/curves/{edwards, mnt}`.
