@@ -22,9 +22,11 @@ https://github.com/scipr-lab/libsnark/issues
 
 Here's a (currently incomplete) list of the changes we've made to upstream Bitcoin's consensus rules:
 
+- Implemented the Zcash protocol (requiring zero-knowledge proofs to enforce balance properties, extending the functionality of CTransaction, etc.).
 - We've switched the Proof of Work to Equihash.
 - We've collapsed all of the blockheight- and time-triggered soft forking rules to apply to all blocks.
-- TODO
+- Planned: Increase the block size to 2MB.
+- Planned: Decrease the block interval to 2.5 minutes.
 
 ## List of Dependencies
 
