@@ -51,9 +51,10 @@ The parts we certainly DO use are the following:
 - `src/common`.
 - `src/algebra`.
 - `zk_proof_systems/ppzksnark/r1cs_ppzksnark`
+- `libsnark/gadgetlib1/gadgets/hashes/sha256`
+- `gadgetlib1/gadgets/merkle_tree`
 
 The parts we certainly DO NOT use are the following:
-
 
 - **TODO: Add more.**
 - `src/gadgetlib2`.
