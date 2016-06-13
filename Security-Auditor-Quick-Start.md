@@ -44,6 +44,8 @@ Here's a (currently incomplete) list of the changes we've made to upstream Bitco
 - Planned: Increase the block size to 2MB.
 - Planned: Decrease the block interval to 2.5 minutes.
 - Planned: The alert broadcasting system still exists; we're going to need to change the keys.
+- Planned: Some sort of system for distributing the zkSNARK proving and verifying keys (for now: downloaded off of S3).
+- Planned: Changing the default port numbers (so that they aren't the same as upstream Bitcoin's).
 
 ## List of Dependencies
 
