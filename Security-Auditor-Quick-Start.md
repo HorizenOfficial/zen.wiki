@@ -38,6 +38,21 @@ Some dependencies of special note to security auditors are:
 
 ### libsnark
 
-Zcash only touches part of libsnark, as libsnark includes multiple implementations of the same things, and extra circuit gadgets that we don't use. The parts we certainly DO use are the following:
+Zcash only touches part of libsnark, as libsnark includes multiple implementations of the same things, and extra circuit gadgets that we don't use.
 
-- TODO
+**(Note that libsnark itself has dependencies).**
+
+**TODO: Get Sean to double-check this list.**
+
+The parts we certainly DO use are the following:
+
+- **TODO: Be more specific.**
+- `src/gadgetlib1`.
+- `src/common`.
+- `src/algebra`.
+
+The parts we certainly DO NOT use are the following:
+
+
+- `src/gadgetlib2`.
+- `src/gadgetlib1/gadgets/{cpu_checkers, delegated_ra_memory, hashes/knapsack}`.
