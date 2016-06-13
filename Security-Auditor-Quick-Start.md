@@ -1,2 +1,34 @@
 This page provides information for security auditors who want to get started looking for bugs in Zcash but are faced with the task of figuring out which designs and code are most critical to review.
 
+## General Description
+
+Zcash is a fork of [Bitcoin Core](https://github.com/bitcoin/bitcoin) which descends from Satoshi's original implementation of Bitcoin, and is the most popular full node client. We are forked off of a release tag, `v0.11.2`. Our development happens on the `zc.v0.11.2.latest` branch.
+
+The code is C++ (compiled with C++11 support), networking, multi-threaded. Various BOOST library features are used throughout the code.
+
+## Past and Currently-Open Security Issues
+
+If you like to take inspiration from previously-discovered security issues, or look at our ever-growing list of "there might be a problem here" tickets, look at our SECURITY label:
+
+https://github.com/zcash/zcash/labels/SECURITY
+
+## List of Consensus Changes
+
+Here's a (currently incomplete) list of the changes we've made to upstream Bitcoin's consensus rules:
+
+- We've switched the Proof of Work to Equihash.
+- We've collapsed all of the blockheight- and time-triggered soft forking rules to apply to all blocks.
+
+## List of Dependencies
+
+All of our dependencies are specified by files in `depends/packages`. See those files to get a complete and current list of dependencies and their versions.
+
+Some dependencies of special note to security auditors are:
+
+- libsnark, which implements the zkSNARK zero-knowledge proving system.
+- libsodium, which we use for BLAKE2, a random number generator, and elliptic-curve encryption for some parts of the Zcash protocol.
+- openssl
+
+### libsnark
+
+TODO: specify which parts of libsnark we touch
