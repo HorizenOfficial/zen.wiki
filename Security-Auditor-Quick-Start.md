@@ -31,7 +31,7 @@ Here's a (currently incomplete) list of the changes we've made to upstream Bitco
     - JoinSplit operations must be tied to a valid Merkle tree root, so reordering transactions is more difficult, whereas upstream transactions can be reordered easily. We no longer interact with the mapOrphans system.
     - Full nodes have to track new data structures (the note commitment incremental Merkle tree and the spent serials map).
 - We've switched the Proof of Work to Equihash.
-- Changed the difficulty adjustment algorithm to DigiSheild V3.
+- Changed the difficulty adjustment algorithm to one based on DigiShield v3/v4.
 - Mining slow start.
 - Founder's reward.
 - Added a reserved field to the block header.
