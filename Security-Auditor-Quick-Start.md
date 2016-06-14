@@ -79,4 +79,4 @@ The parts we certainly DO NOT use are the following:
 - `src/gadgetlib2`.
 - `src/gadgetlib1/gadgets/{cpu_checkers, delegated_ra_memory, hashes/knapsack, verifiers, pairing}`.
 - `src/zk_proof_systems/{pcd, ppzkadsnark, zksnark}`.
-- `src/curves/{edwards, mnt}`.
+- `src/algebra/curves/{edwards, mnt}`.
