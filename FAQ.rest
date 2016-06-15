@@ -17,7 +17,7 @@ Zcash is an open source, decentralized cryptocurrency, with system-wide privacy.
 Q. Who is the Zcash team?
 =========================
 
-Our team includes the scientists who invented the Zerocash protocol, engineers with a specialized track record in open privacy technology, advisors who are leaders in the Bitcoin open source and academic communities, and well-regarded investors. See our `team page <https://z.cash/team.html>`_ for detail.
+Our team includes the scientists who invented the Zerocash protocol, engineers with a specialized track record in open privacy technology, advisors who are leaders in the Bitcoin, Ethereum, and academic communities, and well-regarded investors. See our `team page <https://z.cash/team.html>`_ for detail.
 
 Q. Will the source code for Zcash be open source?
 =================================================
