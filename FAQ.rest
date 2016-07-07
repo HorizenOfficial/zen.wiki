@@ -28,6 +28,11 @@ This `Zcash repository <https://github.com/Electric-Coin-Company/zcash>`_ has th
 
 Our full list of open source projects is available under the `Zcash company github account <https://github.com/Electric-Coin-Company/>`_.
 
+Q. Is there a version for Windows, Mac, Android, or iOS?
+========================================================
+
+Not yet, only for Linux.
+
 Q. Will Zcash contain a backdoor?
 =================================
 
