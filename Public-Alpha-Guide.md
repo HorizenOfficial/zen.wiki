@@ -40,6 +40,16 @@ git checkout zc.v0.11.2.z6
 
 This will fetch our public alpha proving and verifying keys and place them into `~/.zcash-params/`. These keys are, together, nearly 1.5GB in size, so it may take some time to download them.
 
+### Upgrading?
+
+If you're upgrading from an older alpha release, try these commands instead:
+
+```bash
+git fetch origin
+git checkout zc.v0.11.2.z6
+./zcutil/fetch-param.sh
+```
+
 ## Compiling
 
 Ensure you have successfully installed all system package dependencies as described above. Then run the build:
