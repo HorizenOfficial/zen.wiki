@@ -47,7 +47,7 @@ If you're upgrading from an older alpha release, try these commands instead:
 ```bash
 git fetch origin
 git checkout zc.v0.11.2.z6
-./zcutil/fetch-param.sh
+./zcutil/fetch-params.sh
 ```
 
 ## Compiling
