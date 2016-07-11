@@ -2,6 +2,7 @@
  Weekly Engineering Meeting Agenda
 ===================================
 
+* Organizational Logistics
 * Clean out the `engineering meeting agenda label`_
 * Current/Next `Milestones`_ Planning
 * Anything atypical agenda topics?
