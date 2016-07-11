@@ -74,6 +74,8 @@ You can also run the RPC tests, which take much longer:
 ./qa/pull-tester/rpc-tests.sh
 ```
 
+The tests need at least 8 GB of memory to run successfully. An out-of-memory error will usually cause a FAIL or ERROR outcome with "``std::bad_alloc``" somewhere in the output.
+
 ## Running
 
 Place a configuration file at `~/.zcash/zcash.conf` (you may need to mkdir ~/.zcash) with the following contents (you don't need to modify anything):
