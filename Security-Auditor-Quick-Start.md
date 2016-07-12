@@ -38,6 +38,7 @@ Here's a (currently incomplete) list of the changes we've made to upstream Bitco
 - Network protocol magic numbers changed to separate it from the bitcoin network.
 - Set relaypriority to false, disabling the transaction priority system by default.
 - All signature hash types (flags) now have their signatures cover the JoinSplits in the transaction.
+- Checking of SIGHASH_SINGLE transactions returns proper exceptions, upstream bug not replicated.  
 - We disabled network bootstrapping; going to have to enable this again.
 - Planned: CoinBase transactions can only be spent with a JoinSplit, providing "privacy by default."
 - Planned: Collapse all of the blockheight- and time-triggered soft forking rules to apply to all blocks.
