@@ -7,9 +7,11 @@ Zcash
 =====
 Zcash is an implementation of the Zerocash cryptographic protocol operating over a blockchain provided by a fork of the Bitcoin source code. Sitting between the two is the Zcash protocol itself.
 
+
 Zerocash
 ========
 Zerocash is a peer-reviewed cryptographic protocol providing decentralized anonymous e-cash given on top of a blockchain. The details of this protocol, along with a proof of security, can be found at http://zerocash-project.org/paper.
+
 
 Zcash Protocol (in progress)
 ============================
@@ -20,6 +22,21 @@ Bitcoin consensus protocol are crucial to overall usability, security,
 and performance. Zcash includes important security fixes and functionality
 enhancements relative to Zerocash, as well as a new proof of work.
 This specification is a work in progress.
+
+
+Assigned Numbers
+================
+
+Protocol versions
+-----------------
+
+The current version on the testnet is 70002.
+
+Alert codes
+-----------
+
+No alerts have been sent. The first alert code will be 1000.
+
 
 Bitcoin Developer Reference
 ===========================
