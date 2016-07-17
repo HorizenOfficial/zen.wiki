@@ -21,7 +21,7 @@ other distinct features.
 Zkbot
 -----
 
-Here's just a quick overview of how homu works.
+We use a homu instance called ``zkbot`` to merge *all* PRs. (Direct pushing to the "latest" branch of the repo is not allowed.) Here's just a quick overview of how it works.
 
 If you're on our team, you can do ``@zkbot <command>`` to tell zkbot to do things. Here are a few examples:
 
