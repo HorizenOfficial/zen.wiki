@@ -40,13 +40,13 @@ Here's a (currently incomplete) list of the changes we've made to upstream Bitco
 - All signature hash types (flags) now have their signatures cover the JoinSplits in the transaction.
 - Checking of SIGHASH_SINGLE transactions returns proper exceptions, upstream bug not replicated.  
 - We disabled network bootstrapping; going to have to enable this again.
-- Planned: CoinBase transactions can only be spent with a JoinSplit, providing "privacy by default."
-- Planned: Collapse all of the blockheight- and time-triggered soft forking rules to apply to all blocks.
-- Planned: Increase the block size to 2MB.
-- Planned: Decrease the block interval to 2.5 minutes.
-- Planned: The alert broadcasting system still exists; we're going to need to change the keys.
-- Planned: Some sort of system for distributing the zkSNARK proving and verifying keys (for now: downloaded off of S3).
-- Planned: Changing the default port numbers (so that they aren't the same as upstream Bitcoin's).
+- Coinbase transactions can only be spent with a JoinSplit, providing "privacy by default."
+- Collapsed all of the blockheight- and time-triggered soft forking rules to apply to all blocks.
+- Increased the block size to 2MB.
+- Decreased the target block interval to 2.5 minutes.
+- Changed the keys for the alert broadcasting system.
+- Changed the default port numbers (so that they aren't the same as upstream Bitcoin's).
+- Planned: A better system for distributing the zkSNARK proving and verifying keys (for now: downloaded off of S3).
 
 ## List of Dependencies
 
