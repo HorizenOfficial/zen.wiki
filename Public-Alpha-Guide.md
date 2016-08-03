@@ -254,3 +254,40 @@ To make the outputs spendable, we need to sign and send the transaction (like we
 ```
 
 Send the first encrypted note to your friend. They should be able to `zcrawreceive` it with their `zcsecretkey` like you did earlier. The second encrypted note is the "change output" which you should keep so that you can spend it!
+
+# Uprotecting Zcash
+
+Instead of paying for a pizza, let's say you wanted to send your protected test-Zcash to a friend who is using a "transparent" address (Bitcoin-style).  Whatever amount of test-Zcash being sent to your friend will be unprotected.
+
+Your friends "transparent" address is mrHHYArYuCg86Mfy8GJpHK1dmvZWW7nEg6.  We create a standard transaction with no inputs and use your friend's address as an output.
+
+```bash
+ ./src/zcash-cli createrawtransaction '[]' '{"mrHHYArYuCg86Mfy8GJpHK1dmvZWW7nEg6":10.0}'
+```
+
+This should produce:
+
+```
+01000000000100ca9a3b000000001976a91476139faccf9b7449a8d0db0eb051705dbe83f6dd88ac00000000
+```
+
+Now, let's finish building the transaction.
+
+``
+./src/zcash-cli zcrawjoinsplit 01000000000100ca9a3b000000001976a91476139faccf9b7449a8d0db0eb051705dbe83f6dd88ac00000000 "{\"805b6d290100000020876b2852235d7415e4e9b8b00ed28e953cf715849c0655fad8d04cb60f0a99313030e65eba908d007b92d3fb4e8ccb9d8279698c23cc89a0cc1c4628f0266f6f6d9eab499eff588e44d8db583b23da676a\":\"$ZCSECRETKEY\"}" '{"920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d43a343642c0752aeefc2ca1621a3d47085ca9294d06cd1d68e7619cccc458":39.8}' 0 10.1
+``
+
+As you can see, we are sending 39.8 test-ZEC back to *our* zcaddress, and sending 0.1 as a fee.  The total amount of test-ZEC which will become unprotected as a result of this transaction is 10.1.
+
+To make the outputs spendable, we need to sign and send the transaction, like we did earlier:
+
+```bash
+./src/zcash-cli signrawtransaction "$RAWTXN_FROM_ZCRAWJOINSPLIT"
+./src/zcash-cli sendrawtransaction "$RAWTXN_FROM_SIGNRAWTRANSACTION"
+```
+
+Your friend can verify the transaction manually:
+
+```bash
+./src/zcash-cli getrawtransaction $TXID 1
+```
