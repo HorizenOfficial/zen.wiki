@@ -35,21 +35,24 @@ Here's a (currently incomplete) list of the changes we've made to upstream Bitco
 - Mining slow start.
 - Founder's reward.
 - Added a reserved field to the block header.
-- Network protocol magic numbers changed to separate it from the bitcoin network.
-- Set relaypriority to false, disabling the transaction priority system by default.
 - All signature hash types (flags) now have their signatures cover the JoinSplits in the transaction.
 - Checking of SIGHASH_SINGLE transactions returns proper exceptions, upstream bug not replicated.  
-- We disabled network bootstrapping; going to have to enable this again.
 - Coinbase transactions can only be spent with a JoinSplit, providing "privacy by default."
 - Collapsed all of the blockheight- and time-triggered soft forking rules to apply to all blocks.
 - Increased the block size to 2MB.
 - Decreased the target block interval to 2.5 minutes.
-- Changed the keys for the alert broadcasting system.
-- Changed the default port numbers (so that they aren't the same as upstream Bitcoin's).
-- Planned: A better system for distributing the zkSNARK proving and verifying keys (for now: downloaded off of S3).
 - Txid computation has changed:
   - Tx input sigscripts are skipped over and JoinSplit sigs are zeroed out.
   - Computation for Coinbase transactions has not changed in order to preserve BIP34 behaviour.
+
+## Non-consensus Changes
+
+- Set relaypriority to false, disabling the transaction priority system by default.
+- We disabled network bootstrapping; going to have to enable this again.
+- Changed the keys for the alert broadcasting system.
+- Changed the default port numbers (so that they aren't the same as upstream Bitcoin's).
+- Network protocol magic numbers changed to separate it from the bitcoin network.
+- Planned: A better system for distributing the zkSNARK proving and verifying keys (for now: downloaded off of S3).
 
 ## List of Dependencies
 
