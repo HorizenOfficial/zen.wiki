@@ -99,6 +99,8 @@ You should be able to use the RPC after it finishes loading. Here's a quick way 
 ./src/zcash-cli getinfo
 ```
 
+**NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send Zcash testcoins between "transparent" (Bitcoin-style) addresses, but we do not support and do not recommend you use the 'Accounts' feature which has been deprecated in bitcoind.
+
 ## Getting Zcash Testcoins
 
 You need test zcash! You can mine it, but you'd probably be better off just asking us for some, since we've mined a lot ourselves. Zcash on the testnet doesn't have any value. Be prepared for the testnet to be reset which will cause you to lose your Zcash testcoins.
