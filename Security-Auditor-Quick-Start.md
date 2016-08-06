@@ -47,6 +47,9 @@ Here's a (currently incomplete) list of the changes we've made to upstream Bitco
 - Changed the keys for the alert broadcasting system.
 - Changed the default port numbers (so that they aren't the same as upstream Bitcoin's).
 - Planned: A better system for distributing the zkSNARK proving and verifying keys (for now: downloaded off of S3).
+- Txid computation has changed:
+  - Tx input sigscripts are skipped over and JoinSplit sigs are zeroed out.
+  - Computation for Coinbase transactions has not changed in order to preserve BIP34 behaviour.
 
 ## List of Dependencies
 
