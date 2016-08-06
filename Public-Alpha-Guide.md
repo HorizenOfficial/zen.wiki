@@ -34,7 +34,7 @@ Fetch our repository with git and run `fetch-params.sh` like so:
 ```bash
 git clone https://github.com/zcash/zcash.git
 cd zcash/
-git checkout zc.v0.11.2.z7
+git checkout zc.v0.11.2.z8
 ./zcutil/fetch-params.sh
 ```
 
@@ -46,7 +46,7 @@ If you're upgrading from an older alpha release, try these commands instead:
 
 ```bash
 git fetch origin
-git checkout zc.v0.11.2.z7
+git checkout zc.v0.11.2.z8
 ./zcutil/fetch-params.sh
 ```
 
