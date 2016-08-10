@@ -50,6 +50,8 @@ git checkout zc.v0.11.2.z8
 ./zcutil/fetch-params.sh
 ```
 
+Since z8 resets the testnet block chain, you will also need to recursively delete your testnet3 directory.
+
 ## Compiling
 
 Ensure you have successfully installed all system package dependencies as described above. Then run the build:
