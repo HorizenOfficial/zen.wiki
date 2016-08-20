@@ -57,7 +57,7 @@ Since z8 resets the testnet block chain, you will also need to recursively delet
 Ensure you have successfully installed all system package dependencies as described above. Then run the build:
 
 ```bash
-./zcutil/build.sh -j4
+./zcutil/build.sh -j$(nproc)
 ```
 
 This should compile our dependencies and build **zcashd**.
