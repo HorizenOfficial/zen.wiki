@@ -11,7 +11,7 @@ Concepts in Zcash
     * for all incoming transactions: amount, timestamp, memo
     * for all outgoing transactions: amount, timestamp, memo, recipient payment address
 
-    But nobody who *doesn't* have the viewing key can see any of that information. There's a 1:1 mapping between spending keys and viewing keys. Knowledge of the spending key allows you to derive its viewing key. Giving someone a viewing key does not provide them with the payment address, or vice versa. 
+    If you *don't* have the viewing key, you can't see any of that information. There's a 1:1 mapping between spending keys and viewing keys. Knowledge of the spending key allows you to derive its viewing key. Giving someone a viewing key does not provide them with the payment address, or vice versa. 
 
     [Daira: note that we cannot enforce that this information is a complete record of transactions: coins can be sent out-of-band, and output ciphertexts may not be correctly encrypted to the public key corresponding to the sending address's viewing key.]
 
