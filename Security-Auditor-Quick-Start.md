@@ -44,6 +44,7 @@ Here's a (currently incomplete) list of the changes we've made to upstream Bitco
 - Txid computation has changed:
   - Tx input sigscripts are skipped over and JoinSplit sigs are zeroed out.
   - Computation for Coinbase transactions has not changed in order to preserve BIP34 behaviour.
+- Decreased MAX_HEADERS_RESULTS (the number of block headers that are sent in a single protocol message) to 160.
 
 ## Non-consensus Changes
 
