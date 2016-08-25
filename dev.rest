@@ -31,48 +31,6 @@ If you're on our team, you can do ``@zkbot <command>`` to tell zkbot to do thing
 
 More instructions are found here: http://ci.leastauthority.com:12477/
 
-Tags and Branches
------------------
-
-Our git branches and tags always follow this schema:
-
-::
-
-    zc.<UPSTREAM TAG>.<ZC DETAIL>
-
-Some example branches are:
-
-::
-
-    zc.v0.11.1.latest
-    zc.v0.10.0.ticket197.python3-compat.0
-
-The parts of this schema are as follows:
-
-``zc.``
-  Our git branches and tags always begin with the prefix ``zc.``. The
-  goal is to disambiguate our branches/tags from upstream within the
-  same repository. (This is predicated on upstream not using that prefix.)
-
-``<UPSTREAM TAG>``
-  All of our changes are commits on top of an upstream core release
-  tag. This field is the literal tag.
-
-``<ZC DETAIL>``
-  * ``latest`` is the most recent "development" branch based on the
-    given upstream release. As we transition to newer upstream releases,
-    older ``zc.<OLD UPSTREAM TAG>.latest`` branches will become dormant
-    and contain a subset of our newer development changes.
-
-Renaming Conventions
-++++++++++++++++++++
-
-Our development branches have the form ``zc.<UPSTREAM TAG>.latest``,
-and when they are rebased, the new branch has a new name, since the
-``<UPSTREAM TAG>`` field has changed. For example ``zc.v0.10.0.latest``
-may be rebased to a new upstream release and the new branch
-``zc.v0.11.2.latest``.
-
 Workflow
 --------
 
@@ -80,10 +38,11 @@ Workflow
 2. Create a new branch with your changes
 3. Submit a pull request
 
+
 Releases
 ========
 
-Zcash release tags will take the following form:
+Zcash alpha release tags take the following form:
 
 ::
 
@@ -92,10 +51,12 @@ Zcash release tags will take the following form:
 The parts are:
 
 ``<UPSTREAM TAG>``
-  Described above.
+  The upstream Bitcoin version number, e.g. ``v0.11.2``.
 
 ``<N>``
   The Zcash revision. This number resets to zero every time ``<UPSTREAM TAG>`` changes, and increments with each new Zcash release upon the same ``<UPSTREAM TAG>``.
+
+This scheme is set to change for the beta and post-launch releases.
 
 
 Commit messages
