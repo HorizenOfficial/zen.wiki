@@ -6,7 +6,7 @@ Concepts in Zcash
 
 2.  You have one or more spending keys. There's a 1:1 mapping between spending keys and payment addresses. Knowledge of the spending key is necessary and sufficient to spend the ZECs that are sent to its payment address. Knowledge of the spending key allows you to derive its payment address.
 
-3.  You have one or more viewing keys. If you have the viewing key, you can see the following information.
+3.  You have one or more viewing keys. If you have the viewing key, you can see the following information:
 
     * for all incoming transactions: amount, timestamp, memo
 
@@ -33,11 +33,11 @@ Concepts in Zcash
 Concepts that are excluded from Zcash-Protocol-v2.0
 ---------------------------------------------------
 
-8. A viewing key can optionally (determined by the address type) also give access to:
+8.  A viewing key can optionally (determined by the address type) also give access to:
 
     * for all outgoing transactions: amount, timestamp, memo, recipient payment address
 
-Concept 4. above also applies to this information.
+    Concept 4. above also applies to this information.
 
 9.  You can revoke a payment address so that people cannot afterward send Zcash to it, you can still send Zcash from it. (Implementation difficulty of this is uncertain but it might be feasible. It might be possible to add this in a later-than-zcp2 design spec.) *Revocation* <https://github.com/Electric-Coin-Company/zcash/issues/716>
 
