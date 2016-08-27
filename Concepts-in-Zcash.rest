@@ -48,8 +48,8 @@ Concepts that are excluded from Zcash-Protocol-v2.0
 
 How to implement Daira's features using concepts 1-7 and 9:
 
-1. Revoke the spending key key and send all coins from that address to a new address. Retain the old spending key key in order to still be able to view transactions.
-2. Revoke the spending key key and send all coins from that address to a new address, **then** delete the old spending key key.
+1. Revoke the payment address and send all coins from that address to a new address. Retain the old viewing key in order to still be able to view transactions.
+2. Revoke the payment address and send all coins from that address to a new address, **then** delete the old spending key.
 
 (**then** requires waiting for distributed consensus on the previous steps.)
 
