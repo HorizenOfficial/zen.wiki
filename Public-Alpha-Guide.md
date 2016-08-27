@@ -112,7 +112,7 @@ You need test zcash! You can mine it, but you'd probably be better off just aski
 Generate a new "transparent" (Bitcoin-style) address like so:
 
 ```bash
-./src/zcash-cli z_getnewaddress
+./src/zcash-cli getnewaddress
 mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ
 ```
 
