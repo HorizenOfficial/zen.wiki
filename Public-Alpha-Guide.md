@@ -4,6 +4,8 @@ Zcash currently only works on Linux. It is also recommended that your hardware h
 
 In addition, the RPC interface is very "low-level" and a user interface has not been developed yet.  The zcraw* commands will be replaced and deprecated prior to release.
 
+The latest RPC documentation can be found here: https://github.com/zcash/zcash/blob/zc.v0.11.2.latest/doc/payment-api.md
+
 ## Getting Help
 
 If you run into snags, please let us know. There's plenty of work needed to make this usable and your input will help us prioritize the worst sharpest edges earlier. For user help, we recommend using our forum:
@@ -34,7 +36,7 @@ Fetch our repository with git and run `fetch-params.sh` like so:
 ```bash
 git clone https://github.com/zcash/zcash.git
 cd zcash/
-git checkout zc.v0.11.2.z8
+git checkout zc.v0.11.2.z9
 ./zcutil/fetch-params.sh
 ```
 
@@ -46,11 +48,11 @@ If you're upgrading from an older alpha release, try these commands instead:
 
 ```bash
 git fetch origin
-git checkout zc.v0.11.2.z8
+git checkout zc.v0.11.2.z9
 ./zcutil/fetch-params.sh
 ```
 
-Since z8 resets the testnet block chain, you will also need to recursively delete your testnet3 directory.
+Since z9 resets the testnet block chain, you will also need to recursively delete your testnet3 directory.
 
 ## Compiling
 
@@ -110,7 +112,7 @@ You need test zcash! You can mine it, but you'd probably be better off just aski
 Generate a new "transparent" (Bitcoin-style) address like so:
 
 ```bash
-./src/zcash-cli getnewaddress
+./src/zcash-cli z_getnewaddress
 mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ
 ```
 
@@ -139,6 +141,20 @@ First, generate an address.
 ZCADDRESS=920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d43a343642c0752aeefc2ca1621a3d47085ca9294d06cd1d68e7619cccc458
 ZCSECRETKEY=c092c80760738eabff003dd92b236d50dbbf1ae736d3c52a2c5a706deea7cbf3
 ```
+
+To get a list of all addresses in your wallet for which you have a spending key, run this command:
+
+```bash
+./src/zcash-cli z_listaddresses
+```
+
+You should see something like:
+```
+{ 
+  [“z123…”, “z456...”, “z789...”] 
+}
+```
+
 
 In order to send your "transparent" testcoins to your Zcash address, a process we sometimes call "protecting", let's begin by making a raw transaction.
 
