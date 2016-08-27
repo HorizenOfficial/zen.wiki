@@ -151,10 +151,11 @@ To get a list of all addresses in your wallet for which you have a spending key,
 You should see something like:
 ```
 { 
-  [“z123…”, “z456...”, “z789...”] 
+  [“tn123…”, “tn456...”, “tn789...”] 
 }
 ```
 
+(Testnet z-addresses all begin with "tn".)
 
 In order to send your "transparent" testcoins to your Zcash address, a process we sometimes call "protecting", let's begin by making a raw transaction.
 
@@ -171,7 +172,7 @@ You should see something like:
     {
         "txid" : "e3eb7d61e9f98162ac5301c94573d9ce9d50131fe4d108a56fdd7d73418478fb",
         "vout" : 0,
-        "address" : "mx46njzjTWhZnFXMkCLnMkBWf6yRW2VGxV",
+        "address" : "tn4uAhojfe7JqH2GFbLid399Eq4uvNTULYphCmzx3MoHezHRztyhdhVe2do9jmWhnAd2H6Ml3gJPFVhPrAaQN9XpJV6VAr7",
         "scriptPubKey" : "210301bd1b356f310430c4054dae2ad542b5f3954784d9dfec48a79ab4f42e87a127ac",
         "amount" : 50.00000000,
         "confirmations" : 1520,
