@@ -82,7 +82,7 @@ The tests need at least 8 GB of memory, possibly more, to run successfully. An o
 
 ## Running
 
-Place a configuration file at `~/.zcash/zcash.conf` (you may need to mkdir ~/.zcash) with the following contents (you don't need to modify anything):
+Create the ``~/.zcash`` directory using ``mkdir -p ~/.zcash``. Then place a configuration file at `~/.zcash/zcash.conf` with the following contents (you don't need to modify anything):
 
 ```
 testnet=1
