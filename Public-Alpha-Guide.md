@@ -20,7 +20,7 @@ First install the dependencies. On Debian/Ubuntu-based systems:
 sudo apt-get install \
     build-essential pkg-config libgtest-dev libc6-dev m4 \
     g++-multilib autoconf libtool ncurses-dev unzip git python \
-    zlib1g-dev wget bsdmainutils
+    zlib1g-dev wget bsdmainutils automake
 ```
 
 On Fedora-based systems:
