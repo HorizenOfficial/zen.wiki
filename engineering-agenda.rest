@@ -4,7 +4,7 @@
 
 * Organizational Logistics
 * Roadmap Update
-* Clean out the `engineering meeting agenda label`_
+* `engineering meeting agenda label`_
 * Current/Next `Milestones`_ Planning
 * Anything atypical agenda topics?
 
