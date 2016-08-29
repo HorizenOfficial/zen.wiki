@@ -10,4 +10,5 @@
 
 .. _`Milestones`: https://github.com/zcash/zcash/milestones
 
-.. _`engineering meeting agenda label`: https://github.com/zcash/zcash/issues?q=is%3Aissue+is%3Aopen+label%3A"engineering+meeting+agenda"
+.. _`engineering meeting agenda label`: https://github.com/zcash/zcash/labels/engineering%20meeting%20agenda
+
