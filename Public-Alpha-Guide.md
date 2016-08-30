@@ -36,7 +36,7 @@ Fetch our repository with git and run `fetch-params.sh` like so:
 ```bash
 git clone https://github.com/zcash/zcash.git
 cd zcash/
-git checkout zc.v0.11.2.z9
+git checkout v0.11.2.z9
 ./zcutil/fetch-params.sh
 ```
 
