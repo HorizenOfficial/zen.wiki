@@ -4,7 +4,7 @@ Zcash currently only works on Linux. It is also recommended that your hardware h
 
 In addition, the RPC interface is very "low-level" and a user interface has not been developed yet.  The zcraw* commands will be replaced and deprecated prior to release.
 
-The latest RPC documentation can be found here: https://github.com/zcash/zcash/blob/zc.v0.11.2.latest/doc/payment-api.md
+The latest RPC documentation can be found here: https://github.com/zcash/zcash/blob/master/doc/payment-api.md
 
 ## Getting Help
 
@@ -48,7 +48,7 @@ If you're upgrading from an older alpha release, try these commands instead:
 
 ```bash
 git fetch origin
-git checkout zc.v0.11.2.z9
+git checkout v0.11.2.z9
 ./zcutil/fetch-params.sh
 ```
 
