@@ -106,7 +106,17 @@ Note that it's possible to sandwich any Bitcoin transaction — e.g. a multi-sig
 Q. Can you re-use addresses in Zcash?
 =====================================
 
-Yes, sort of, but there are two different *kinds* of addresses in Zcash, and it depends on some other stuff, and oh boy this is too confusing to explain in a FAQ. ☹
+There are two kinds of addresses in Zcash, and the answer is different for each type:
+
+`z-addrs`
+  A `z-addr` can send and receive ⓩ privately. It is not possible from observing the public blockchain to tell which z-addr any private transfer involves.
+
+  A business could print their z-addr on a billboard or business card, and from observing the public blockchain no one can tell two transfers are to that business's address, not even two different customers. So in this case, re-using a z-addr works just fine ane preserves the privacy of both the business and customers.
+
+  However, it's trivial to see when the same z-addr is used in different contexts outside of the blockchain. For example, suppose Alice provides psychological therapy and also manages donations for a political campaign and uses the same z-addr for both purposes. People can see the same z-addr in her therapy advertisements and political campaign posters and will know the two endeavors are related.
+
+`t-addrs`
+  A `t-addr` is identical to a Bitcoin address. Their re-use has the same implications as for Bitcoin. The amount of any transfer to or from a t-addr is visible, and their balance is public. When value is sent to a t-addr, the association with the recipient is public. When value is sent from a t-addr, the association with the sender is public. These caveats hold even when sending from a t-addr to a z-addr or vice-versa.
 
 Q. How does Zcash compare to X financial privacy technology?
 ============================================================
