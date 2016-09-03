@@ -116,9 +116,8 @@ Generate a new "transparent" (Bitcoin-style) address like so:
 mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ
 ```
 
-Then come visit us on `irc.oftc.net` in channel `#zcash` and we'll gladly give you some! Then come back here for the remaining instructions.
+Then visit http://faucet.zeropond.com to get some test Zcash, then come back here for the remaining instructions.
 
-(If you want to help us set up a faucet, let us know!)
 
 ## Protecting your testcoins
 
