@@ -275,7 +275,7 @@ To make the outputs spendable, we need to sign and send the transaction (like we
 
 Send the first encrypted note to your friend. They should be able to `zcrawreceive` it with their `zcsecretkey` like you did earlier. The second encrypted note is the "change output" which you should keep so that you can spend it!
 
-# Uprotecting Zcash
+# Unprotecting Zcash
 
 Instead of paying for a pizza, let's say you wanted to send your protected test-Zcash to a friend who is using a "transparent" address (Bitcoin-style).  Whatever amount of test-Zcash being sent to your friend will be unprotected.
 
