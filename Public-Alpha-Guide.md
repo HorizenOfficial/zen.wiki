@@ -141,6 +141,13 @@ ZCADDRESS=920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d4
 ZCSECRETKEY=c092c80760738eabff003dd92b236d50dbbf1ae736d3c52a2c5a706deea7cbf3
 ```
 
+Before we can use our newly created Zcash address, we must import the key into our wallet.
+To do this, run this command:
+
+```bash
+./src/zcash-cli z_importkey "$ZCSECRETKEY"
+```
+
 To get a list of all addresses in your wallet for which you have a spending key, run this command:
 
 ```bash
