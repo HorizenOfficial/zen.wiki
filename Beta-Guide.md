@@ -1,6 +1,6 @@
 # Zcash Beta Guide
 
-Welcome! This guide is intended to get you running on the Zcash Beta testnet, including build, test, and RPC instructions for sending/receiving testnet currency, aka `TZC`.
+Welcome! This guide is intended to get you running on the Zcash Beta testnet, including build, test, and RPC instructions for sending/receiving testnet currency, aka `TAZ`.
 
 If you run into snags, please let us know. There's plenty of work needed to make this usable and your input will help us prioritize the worst sharpest edges earlier. For user help, we recommend using our forum:
 
