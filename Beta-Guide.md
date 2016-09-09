@@ -267,13 +267,13 @@ To check the balance of the Zcash address:
 To check the balance of the transparent address, which started out with 100 TAZ.
 ```
 ./zcash-cli z_getbalance myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm
-98.7690000
+98.76990000
 ```
 
-If you are a miner and all your mined testcoins reside at address `myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm` you would have a different balance result for the transparent address.  Currently, in the Beta, when sending testcoins involving coinbase transactions, you can only send to a single Zcash address and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77 to the Zcash address.  So if the transparent address had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.001 TAZ for the transaction fee.
+If you are a miner and all your mined testcoins reside at address `myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm` you would have a different balance result for the transparent address.  Currently, in the Beta, when sending testcoins involving coinbase transactions, you can only send to a single Zcash address and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77 to the Zcash address.  So if the transparent address had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.0001 TAZ for the transaction fee.
 ```
 ./zcash-cli z_getbalance myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm
-89.9990000
+89.99990000
 ```
 
 
