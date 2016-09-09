@@ -247,7 +247,7 @@ Once the network has included the transaction in a block (at least one confirmat
 
 To see the transaction which your Zcash address just received:
 ```
-./zcash-cli z_listreceivedbyaddress tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
+./zcash-cli z_listreceivedbyaddress "$ZADDR"
 [
     {
         "txid" : "af1665b317abe538148114a45322f28151925501c081949cc7a5207ef21cb750",
@@ -259,19 +259,19 @@ To see the transaction which your Zcash address just received:
 
 To check the balance of the Zcash address:
 ```
-./zcash-cli z_getbalance tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
+./zcash-cli z_getbalance "$ZADDR"
 10.00000000
 ```
 
 To check the balance of the transparent address, which started out with 100 TAZ.
 ```
-./zcash-cli z_getbalance myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm
+./zcash-cli z_getbalance "$TADDR"
 98.76990000
 ```
 
-If you are a miner and all your mined testcoins reside at address `myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm` you would have a different balance result for the transparent address.  Currently, in the Beta, when sending testcoins involving coinbase transactions, you can only send to a single Zcash address and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77 to the Zcash address.  So if the transparent address had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.0001 TAZ for the transaction fee.
+If you are a miner and all your mined testcoins reside at address ``$TADDR`` you would have a different balance result for the transparent address.  Currently, in the Beta, when sending TAZ involving coinbase transactions, you can only send to a single z-addr and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77 to the z-addr.  So if the t-addr had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.0001 TAZ for the transaction fee.
 ```
-./zcash-cli z_getbalance myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm
+./zcash-cli z_getbalance "$TADDR"
 89.99990000
 ```
 
