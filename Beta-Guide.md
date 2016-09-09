@@ -13,7 +13,7 @@ Zcash currently only works on Linux. It is also recommended that your hardware h
 
 The interfaces are a commandline client, `zcash-cli` and a Remote Procedure Call (RPC) interface, which is documented here:
 
-https://github.com/zcash/zcash/blob/master/doc/payment-api.md
+https://github.com/zcash/zcash/blob/v1.0.0-beta1/doc/payment-api.md
 
 
 ## Get Started
@@ -93,7 +93,7 @@ Create the ``~/.zcash`` directory using ``mkdir -p ~/.zcash``. Then place a conf
 
 ```
 testnet=1
-addnode=alphatestnet.z.cash
+addnode=betatestnet.z.cash
 rpcuser=username
 rpcpassword=password
 ```
