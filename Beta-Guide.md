@@ -132,25 +132,15 @@ Your testcoins are currently "transparent," so let's *protect* them by sending t
 
 First, generate an address.
 
-xxx unfinished below xxx
-
 ```bash
 ./src/zcash-cli z_getnewaddress
-FIXME
+tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
 ```
 
-`zcaddress` is the public address you can give to others to receive protected Zcash. `zcsecretkey` is the private address used to spend value which is sent to the `zcaddress`. These addresses are pretty large right now, and are not encoded or compressed, so it's easy to make mistakes with them. Let's put them in environment variables to avoid mistakes:
+`zcaddress` is the public address you can give to others to receive protected Zcash. Your wallet stores this address its corresponding `zcsecretkey`, that is the private address used to spend value which is sent to the `zcaddress`.  The address is pretty large right now, and not encoded or compressed, so it's easy to make mistakes with them. Let's put it in an environment variable to avoid mistakes:
 
 ```bash
-ZCADDRESS=920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d43a343642c0752aeefc2ca1621a3d47085ca9294d06cd1d68e7619cccc458
-ZCSECRETKEY=c092c80760738eabff003dd92b236d50dbbf1ae736d3c52a2c5a706deea7cbf3
-```
-
-Before we can use our newly created Zcash test address, we must import the key into our wallet.
-To do this, run this command:
-
-```bash
-./src/zcash-cli z_importkey "$ZCSECRETKEY"
+ZCADDRESS=tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
 ```
 
 To get a list of all addresses in your wallet for which you have a spending key, run this command:
@@ -161,9 +151,10 @@ To get a list of all addresses in your wallet for which you have a spending key,
 
 You should see something like:
 ```
-{ 
-  [“tn123…”, “tn456...”, “tn789...”] 
-}
+[
+    "tnbT7pegqpFDaM7hjgiUepBTEdj2BpDEc9kNrTC1zG49h4FcZAESQJSfBdfkxndv5WTew3J2dps43w3kMdiVc6gsToUURAb",
+    "tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ"
+]
 ```
 
 (Testnet z-addresses all begin with "tn".)
@@ -181,76 +172,100 @@ You should see something like:
 ```
 [
     {
-        "txid" : "e3eb7d61e9f98162ac5301c94573d9ce9d50131fe4d108a56fdd7d73418478fb",
+        "txid" : "2f977b5d7c85e38b280acdfbdd294bf535d581e9847467148bd8320702448efa",
         "vout" : 0,
-        "address" : "tn4uAhojfe7JqH2GFbLid399Eq4uvNTULYphCmzx3MoHezHRztyhdhVe2do9jmWhnAd2H6Ml3gJPFVhPrAaQN9XpJV6VAr7",
-        "scriptPubKey" : "210301bd1b356f310430c4054dae2ad542b5f3954784d9dfec48a79ab4f42e87a127ac",
-        "amount" : 50.00000000,
-        "confirmations" : 1520,
+        "address" : "myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm",
+        "account" : "",
+        "scriptPubKey" : "2102e4d695cb3426d1251f6d0c885c6fd49bf7c6e37204287b954ba8af8622f6b638ac",
+        "amount" : 10.00000000,
+        "confirmations" : 113,
         "spendable" : true
     }
 ]
 ```
 
-Notice that this particular "UTXO" has a value of 50 TAZ -- yours may be different. Using one of your unspent outputs, create the raw transaction by copying and pasting the `txid` and `vout` fields you got from `listunspent` like so:
+Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be different.  You can see the transparent address which you received (or mined) testcoins at.  In this example, it is `myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm`.
 
-```bash
-RAWTX=$(./src/zcash-cli createrawtransaction '[{"txid":"e3eb7d61e9f98162ac5301c94573d9ce9d50131fe4d108a56fdd7d73418478fb","vout":0}]' '{}')
-```
-
-This will place the raw transaction in the environment variable `RAWTX`. It sends the entire value (in my case, 50 TAZ) as a fee, but we're going to use another operation to send it to our private Zcash test address:
+Let's send this testcoin to your Zcash address.
 
 ```
-./src/zcash-cli zcrawjoinsplit "$RAWTX" '{}' "{\"$ZCADDRESS\":49.9}" 49.9 0
+./zcash-cli z_sendmany myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm '[{"address":"tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ", "amount":1.23, "memo":"f6010203"}]'
 ```
 
-(This is still the low-level interface. The higher level and easier-to-use RPC call ``z_sendmany`` introduced in the beta 1 release is not yet documented in this guide.)
+In this case, I'm sending 1.23 TAZ from my UTXO, to my zcaddress.  I'm also sending a memo, which can be any kind of message or raw data you want to include as part of the transaction. Currently in the beta, there is also an extra fee of 0.0001 fee for the transaction.
 
-In this case, I'm taking 50 TAZ from my UTXO, sending 49.9 of them to my zcaddress, and producing 0.1 as a fee for the transaction. The balance of your transaction must work out or you will get errors!
+When creating a transaction involving private Zcash addresses, the operation involves complex calculations (called a **JoinSplit**) which might take a minute or two depending on your hardware. It is producing a zero-knowledge proof.
 
-This operation (called a **JoinSplit**) might take a minute or two depending on your hardware. It is producing a zero-knowledge proof.
-
-When it's done, it'll produce an output like this:
-
+When you submit the command, you'll see an operation id:
 ```
-{
-    "encryptednote1" : "0012fab373559c00d1396dd9f6b1392908ad4b91654bcb674241dedfae6b5bb40b1ab3a0ab1b0dc20495e7a668e70f43be26172df6a480b45544077b533256ee23a4ea9d4976fb4635ed9424a0b63a429486e7c073b24f00cdeb141282ffccfba60c25239d4fabcd2f1dc5db3f1a1406b15a2e0bc302e7b2a9d69b142d2549e930172ec6c3a2ba1806cd2d502bba1c8faa623201489890b95333ab29d7af5998fa3111e02081e55a6d807520270c95529d602b9b80505a68a2066fdf793177e9e30d1efd5573874a2f0e5cb2a3fab5d1ce6c8b99e69e3a307847af31f7dbdb89c3e29d0203f621965308c2b49e797196af95f130084c336bb780de74fcdc962d5b3428ba7f381d4d7078e0cf78a4801a0614205b36e7038f6b9c",
-    "encryptednote2" : "0112fab373559c00d1396dd9f6b1392908ad4b91654bcb674241dedfae6b5bb40b53e0ae1e69896dc62f080c3a621c72e4deffdb814f15636cede36af37706cd0560d639b706b735d251a6cfe4b1c7b9f6e9d2ba1eebcc50289feac93ed28d36c96288f994e14cfb669f258d09602bd408c5b356ce89458edb60ae8d3343e290f1ff19d8f4ca25216279e46367a4a3978f23f8ac70a6b0b12c2cc6e982c0bf064400a7bc8489bbc740b25f2e87c81d64855774fef5878bd095d5cca0b03121c113731ca0341c5e6635d69f5041952fa275d7ef97417ebebbb12809efa4da028acdfb850e2c5a97114fb6b931b169c08d6b952e701680650b3ea1de74fcdc962d5b3428ba7f381d4d7078e0cf78a4801a0614205b36e7038f6b9c",
-    "rawtxn" : "0200000001ffc72812eeb7873498b17410b99ff22ed12ea82a3f72e80aa874d8a097aa17dd0000000000ffffffff00000000000100a3e11100000000000000000000000000000000000000000000000000000000000000000000000000000000000000001327e74dd5b63a968c280e56969d67f46312b4b320616aebff607ae469ebb6699524f014d7f3245b36eb21dc1475c5f65901eaaae910e2d8dccf46ba145ff1388e1a8d5f6c462f1c30d4cff2c12864e761136cc514ba25be53817f4ba595e99cf6bbfe4c555545340ce76587d95caf48d671e985c581d5ec766487b44ca4529e1ab3a0ab1b0dc20495e7a668e70f43be26172df6a480b45544077b533256ee23a4ea9d4976fb4635ed9424a0b63a429486e7c073b24f00cdeb141282ffccfba60c25239d4fabcd2f1dc5db3f1a1406b15a2e0bc302e7b2a9d69b142d2549e930172ec6c3a2ba1806cd2d502bba1c8faa623201489890b95333ab29d7af5998fa3111e02081e55a6d807520270c95529d602b9b80505a68a2066fdf793177e9e30d1efd5573874a2f0e5cb2a3fab5d1ce6c8b99e69e3a307847af31f7dbdb89c3e29d0203f621965308c2b49e797196af95f130084c336bb78053e0ae1e69896dc62f080c3a621c72e4deffdb814f15636cede36af37706cd0560d639b706b735d251a6cfe4b1c7b9f6e9d2ba1eebcc50289feac93ed28d36c96288f994e14cfb669f258d09602bd408c5b356ce89458edb60ae8d3343e290f1ff19d8f4ca25216279e46367a4a3978f23f8ac70a6b0b12c2cc6e982c0bf064400a7bc8489bbc740b25f2e87c81d64855774fef5878bd095d5cca0b03121c113731ca0341c5e6635d69f5041952fa275d7ef97417ebebbb12809efa4da028acdfb850e2c5a97114fb6b931b169c08d6b952e701680650b3ea112fab373559c00d1396dd9f6b1392908ad4b91654bcb674241dedfae6b5bb40bbf76a6fc17d0531941c36ee5ff0ad85f4aac2829357282649f69de61f277afaf9ac9cf8f8d61e9e657fc99bd99dcf4120c0559179db459b6d55a0e735df84d8a9a8ec63a6bbe7c61e65a2745afbcf0f3f00dd95acfd0ab34d5e99e3e4c033696fd840530203137383633313135383038313133303830353433303039313836353638393036383638303330323936383131303130393035363930313232353831303731313334303234343938383336313439203134303138323934313335343130303734323636303837313839313232323236393438313834303030373831373635313730383230383630393232363631323437323635353931303534313839203020313638383731353332363338363934323631383038353231383634373530373238333031393438303631313732343239343234393937323739353030373332313030343834393936353935313520323531323436313635313837313331373836303437393336343439323331343936323835393336363839383834303637353037343435343733313435343632323237333033383738303131360a30203132373931363834363338333733363236303738373435313938383633333935363537313536373838343632383035363237363039373533343635383730393538313537343731343639333335203230313836323238353431343832373330313130323437343439343135303034373533363837323738323232333333363231373033323036333437333532393130303535333339373437333220323932353437333731363433383935303937323637313330323030383334373739323430323132343835393539373533353538343135363733383637303434323132363538313739303538302031373039303231323239323735313435343039383633383431333233383730363636353939353330363032363136303237323135343836363638303235353037353038303736383437393731382030203231323834333934383937313336393539313732383937343633393135313732333339393737313231363931333539383136383035343436383230333835323230323632323436383634363733203234363733343738313336323039373036343134323137383938313938383330373035343230323836353536333732333635333139373734333230363036393338303630353538373631310a3020313039303734323533333832383934393139303337333234333036333432373136373436333836323235333732323439393930363230303937353236393732303232333536373735363837343420353334303539303036343732343034383139363235383138323338323937383237313334313732353732323731323032333534363231353932333932343430383938343130343031333738362030203739353735353232333835393637333234383834373439333937343936323533363033303237363432353333393437383536303935363638313338313333373539353631353031383834363220383333303333333139363132353234303730333536393038343039363831323135303833333636383033393333303534313433303436303835363631333034393232353234383936333336300a302031353534323737343439373030383332313234303736363738363932373932383634383231333138383331323437383636323130383030323238313430343939373130363134353935313030332031313538353830313133353633323433383036303631343739343931383239303530333830363239323132333330333635323034323731393739333731363333373239313734313932303833350a302032303434393934343638313332363431373833353135303132353433303132363132323735333337333039333933383537393134303037323531333733383831363537363739373330393930362031323333353537343636343434393832343936363833343932373230363635353037363332343735313630363731343235333532323336333831323830353735333135373234323534333931330a"
-}
+opid-ee858277-870b-4168-bcca-1efe2ceab248
 ```
 
-`encryptednote1` is an encrypted "note" which you must send to your recipient. In this case, that's you! `encryptednote2` is another encrypted note, but in our transaction we only have one output, so this note is of zero value; don't worry about it. `rawtxn` is the raw transaction with the joinsplit added.
-
-Now, sign the raw transaction, by copying and pasting the `rawtxn` field from the output you got from `zcrawjoinsplit`:
-
-```bash
-./src/zcash-cli signrawtransaction "$RAWTXN_FROM_ZCRAWJOINSPLIT"
+To check if the operation has finished, enter this:
+```
+./zcash-cli z_getoperationstatus
+[
+    {
+        "id" : "opid-ee858277-870b-4168-bcca-1efe2ceab248",
+        "status" : "executing",
+        "creation_time" : 1473438276
+    }
+]
 ```
 
-You should be able to now send the result of that operation (the `hex` field) over the network as a complete transaction.
-
-```bash
-./src/zcash-cli sendrawtransaction "$RAWTXN_FROM_SIGNRAWTRANSACTION"
-```
-
-If it returns a transaction ID, congrats! It needs to enter a block before it can be spent -- this helps make it indistinguishable and simplifies consensus rules. Let's use the `zcrawreceive` RPC now.
-
-```bash
-./src/zcash-cli zcrawreceive $ZCSECRETKEY $ENCRYPTEDNOTE1
-```
-
-This will decrypt `encryptednote1` -- it should show the correct value, and return a `note` which you need for spending later. This is a sample output:
+When the operation has finished, you'll see something like this:
 
 ```
-{
-    "amount" : 49.90000000,
-    "note" : "805b6d290100000020876b2852235d7415e4e9b8b00ed28e953cf715849c0655fad8d04cb60f0a99313030e65eba908d007b92d3fb4e8ccb9d8279698c23cc89a0cc1c4628f0266f6f6d9eab499eff588e44d8db583b23da676a",
-    "exists" : true
-}
+./zcash-cli z_getoperationstatus
+[
+    {
+        "id" : "opid-ee858277-870b-4168-bcca-1efe2ceab248",
+        "status" : "success",
+        "creation_time" : 1473438276,
+        "result" : {
+            "txid" : "d91a6e9c0b7a7aebd22dd07f09a5f3009bd654169a7d771115933d1b06799ad4"
+        },
+        "execution_secs" : 51.94780444
+    }
+]
+```
+You can also use the command `z_getoperationresult` which will return the status just like above, but remove it from the result of future calls, handy if you are creating many operations.
+
+Congratulations!  The `txid` is the identifier for the transaction you just created and which has been signed and sent to the network.
+
+Once the network has included the transaction in a block (at least one confirmation) you can check your balances and address to check that the value has been transferred.
+
+To see the transaction which your Zcash address just received:
+```
+./zcash-cli z_listreceivedbyaddress tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
+[
+    {
+        "txid" : "af1665b317abe538148114a45322f28151925501c081949cc7a5207ef21cb750",
+        "amount" : 1.23,
+        "memo" : "f601020300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+]
 ```
 
-The `note` is like a UTXO that only you and the sender know about, and only you can spend. The `exists` field specifies whether this is a valid note (i.e. it is in the blockchain).
+To check the balance of the Zcash address:
+```
+./zcash-cli z_getbalance tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
+10.00000000
+```
+
+To check the balance of the transparent address, which started out with 100 TAZ.
+```
+./zcash-cli z_getbalance myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm
+98.7690000
+```
+
+If you are a miner and all your mined testcoins reside at address `myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm` you would have a different balance result for the transparent address.  Currently, in the Beta, when sending testcoins involving coinbase transactions, you can only send to a single Zcash address and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77w to the Zcash address.  So if the transparent address had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.001 TAZ for the transaction fee.
+```
+./zcash-cli z_getbalance myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm
+89.9990000
+```
+
+
 
 # Sending Protected Value
 
