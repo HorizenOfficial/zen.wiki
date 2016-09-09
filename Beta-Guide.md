@@ -1,6 +1,6 @@
 # Zcash Beta Guide
 
-Welcome! This guide is intended to get you running on the Zcash Beta testnet, including build, test, and RPC instructions for sending/receiving testnet currency, aka `TAZ`.
+Welcome! This guide is intended to get you running on the Zcash Beta testnet, including build, test, and RPC instructions for sending/receiving testnet currency, aka "TAZ".
 
 If you run into snags, please let us know. There's plenty of work needed to make this usable and your input will help us prioritize the worst sharpest edges earlier. For user help, we recommend using our forum:
 
@@ -40,31 +40,34 @@ Fetch our repository with git and run `fetch-params.sh` like so:
 ```bash
 git clone https://github.com/zcash/zcash.git
 cd zcash/
-git checkout v0.11.2.z9
+git checkout v1.0.0-beta1
 ./zcutil/fetch-params.sh
 ```
 
-This will fetch our public alpha proving and verifying keys and place them into `~/.zcash-params/`. These keys are, together, nearly 1.5GB in size, so it may take some time to download them.
+This will fetch our public alpha proving and verifying keys and place them into `~/.zcash-params/`. These keys are just over 910MB in size, so it may take some time to download them.
 
 ### Upgrading?
 
 If you're upgrading from an older alpha release, try these commands instead:
 
 ```bash
+make clean
 git fetch origin
-git checkout v0.11.2.z9
+git checkout v1.0.0-beta1
 ./zcutil/fetch-params.sh
 ```
 
-Since z9 resets the testnet block chain, you will also need to recursively delete your testnet3 directory.
+Since beta 1 resets the testnet block chain, you will also need to recursively delete your testnet3 directory.
 
 ## Compiling
 
-Ensure you have successfully installed all system package dependencies as described above. Then run the build:
+Ensure you have successfully installed all system package dependencies as described above. Then run the build, e.g.:
 
 ```bash
-./zcutil/build.sh -j$(nproc)
+./zcutil/build.sh -j4
 ```
+
+Replace '4' with the number of threads you want to use for compilation.
 
 This should compile our dependencies and build **zcashd**.
 
@@ -109,9 +112,9 @@ You should be able to use the RPC after it finishes loading. Here's a quick way 
 
 **NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send Zcash testcoins between "transparent" (Bitcoin-style) addresses, but we do not support and do not recommend you use the 'Accounts' feature which has been deprecated in bitcoind.
 
-## Getting Zcash Testcoins
+## Getting Testcoins
 
-You need test zcash! You can mine it, but you'd probably be better off just asking us for some, since we've mined a lot ourselves. Zcash on the testnet doesn't have any value. Be prepared for the testnet to be reset which will cause you to lose your Zcash testcoins.
+You need some test currency! You can mine it, but you'd probably be better off just asking us for some or getting it from the faucet (see below). Testcoins don't have any value. Be prepared for the testnet to be reset which will cause you to lose your testcoins (informal currency symbol "TAZ").
 
 Generate a new "transparent" (Bitcoin-style) address like so:
 
@@ -120,10 +123,10 @@ Generate a new "transparent" (Bitcoin-style) address like so:
 mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ
 ```
 
-Then visit http://faucet.zeropond.com to get some test Zcash, then come back here for the remaining instructions.
+Then visit http://faucet.zeropond.com to get some testcoins, then come back here for the remaining instructions.
 
 
-## Protecting your testcoins
+## Protecting your Testcoins
 
 Your testcoins are currently "transparent," so let's *protect* them by sending them to a Zcash address.
 
@@ -189,21 +192,21 @@ You should see something like:
 ]
 ```
 
-Notice that this particular "UTXO" has a value of 50 test-ZEC -- yours may be different. Using one of your unspent outputs, create the raw transaction by copying and pasting the `txid` and `vout` fields you got from `listunspent` like so:
+Notice that this particular "UTXO" has a value of 50 TAZ -- yours may be different. Using one of your unspent outputs, create the raw transaction by copying and pasting the `txid` and `vout` fields you got from `listunspent` like so:
 
 ```bash
 RAWTX=$(./src/zcash-cli createrawtransaction '[{"txid":"e3eb7d61e9f98162ac5301c94573d9ce9d50131fe4d108a56fdd7d73418478fb","vout":0}]' '{}')
 ```
 
-This will place the raw transaction in the environment variable `RAWTX`. It sends the entire value (in my case, 50 test-ZEC) as a fee, but we're going to use another operation to send it to our private zcash address:
+This will place the raw transaction in the environment variable `RAWTX`. It sends the entire value (in my case, 50 TAZ) as a fee, but we're going to use another operation to send it to our private zcash address:
 
 ```
 ./src/zcash-cli zcrawjoinsplit "$RAWTX" '{}' "{\"$ZCADDRESS\":49.9}" 49.9 0
 ```
 
-(The name of this RPC call changed from ``zcrawpour`` to ``zcrawjoinsplit`` in the z7 release, and some other calls and field names have also changed.)
+(This is still the low-level interface. The higher level and easier-to-use RPC call ``z_sendmany`` introduced in the beta 1 release is not yet documented in this guide.)
 
-In this case, I'm taking 50 testcoins from my UTXO, sending 49.9 of them to my zcaddress, and producing 0.1 as a fee for the transaction. The balance of your transaction must work out or you will get errors!
+In this case, I'm taking 50 TAZ from my UTXO, sending 49.9 of them to my zcaddress, and producing 0.1 as a fee for the transaction. The balance of your transaction must work out or you will get errors!
 
 This operation (called a **JoinSplit**) might take a minute or two depending on your hardware. It is producing a zero-knowledge proof. (This operation's performance will be improved in the coming months.)
 
@@ -249,9 +252,9 @@ This will decrypt `encryptednote1` -- it should show the correct value, and retu
 
 The `note` is like a UTXO that only you and the sender know about, and only you can spend. The `exists` field specifies whether this is a valid note (i.e. it is in the blockchain).
 
-# Sending Zcash
+# Sending Protected Value
 
-Once you've "protected" your test-Zcash -- you have a `note` from `zcrawreceive`, and you have `zcsecretkey`/`zcaddress` -- you can send value to others pretty painlessly.
+Once you've "protected" your testcoins -- you have a `note` from `zcrawreceive`, and you have `zcsecretkey`/`zcaddress` -- you can send value to others pretty painlessly.
 
 Let's create a standard transaction with no inputs and outputs to serve as the base.
 
@@ -267,15 +270,15 @@ This should produce:
 
 Let's say our friend's zcaddress is `926511379d00e6a128e9f254aa2133d360e954c6cd54e7c938f96a4affebea8ccd9cc5998868141f055a4242b884f2e8eb9a0237dedbb9e2f04a378816f8e2e15c`.
 
-Let's send 10 test-ZEC to this person for a pizza.
+Let's send 10 TAZ to this person for a pizza.
 
 ``
 ./src/zcash-cli zcrawjoinsplit 01000000000000000000 "{\"805b6d290100000020876b2852235d7415e4e9b8b00ed28e953cf715849c0655fad8d04cb60f0a99313030e65eba908d007b92d3fb4e8ccb9d8279698c23cc89a0cc1c4628f0266f6f6d9eab499eff588e44d8db583b23da676a\":\"$ZCSECRETKEY\"}" '{"926511379d00e6a128e9f254aa2133d360e954c6cd54e7c938f96a4affebea8ccd9cc5998868141f055a4242b884f2e8eb9a0237dedbb9e2f04a378816f8e2e15c":10,"920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d43a343642c0752aeefc2ca1621a3d47085ca9294d06cd1d68e7619cccc458":39.8}' 0 0.1
 ``
 
-As you can see, we sent 39.8 test-ZEC back to *our* zcaddress as change, and sent 0.1 as a fee.
+As you can see, we sent 39.8 TAZ back to *our* zcaddress as change, and sent 0.1 TAZ as a fee.
 
-To make the outputs spendable, we need to sign and send the transaction (like we did earlier when protecting the coins):
+To make the outputs spendable, we need to sign and send the transaction (like we did earlier when protecting the testcoins):
 
 ```bash
 ./src/zcash-cli signrawtransaction "$RAWTXN_FROM_ZCRAWJOINSPLIT"
@@ -284,9 +287,9 @@ To make the outputs spendable, we need to sign and send the transaction (like we
 
 Send the first encrypted note to your friend. They should be able to `zcrawreceive` it with their `zcsecretkey` like you did earlier. The second encrypted note is the "change output" which you should keep so that you can spend it!
 
-# Unprotecting Zcash
+# Unprotecting Value
 
-Instead of paying for a pizza, let's say you wanted to send your protected test-Zcash to a friend who is using a "transparent" address (Bitcoin-style).  Whatever amount of test-Zcash being sent to your friend will be unprotected.
+Instead of paying for a pizza, let's say you wanted to send your protected testcoins to a friend who is using a "transparent" address (Bitcoin-style).  Whatever amount of testcoins is sent to your friend will be unprotected.
 
 Your friends "transparent" address is mrHHYArYuCg86Mfy8GJpHK1dmvZWW7nEg6.  We create a standard transaction with no inputs and use your friend's address as an output.
 
@@ -306,7 +309,7 @@ Now, let's finish building the transaction.
 ./src/zcash-cli zcrawjoinsplit 01000000000100ca9a3b000000001976a91476139faccf9b7449a8d0db0eb051705dbe83f6dd88ac00000000 "{\"805b6d290100000020876b2852235d7415e4e9b8b00ed28e953cf715849c0655fad8d04cb60f0a99313030e65eba908d007b92d3fb4e8ccb9d8279698c23cc89a0cc1c4628f0266f6f6d9eab499eff588e44d8db583b23da676a\":\"$ZCSECRETKEY\"}" '{"920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d43a343642c0752aeefc2ca1621a3d47085ca9294d06cd1d68e7619cccc458":39.8}' 0 10.1
 ``
 
-As you can see, we are sending 39.8 test-ZEC back to *our* zcaddress, and sending 0.1 as a fee.  The total amount of test-ZEC which will become unprotected as a result of this transaction is 10.1.
+As you can see, we are sending 39.8 TAZ back to *our* z-address, and sending 0.1 TAZ as a fee.  The total amount that will become unprotected as a result of this transaction is 10.1 TAZ.
 
 To make the outputs spendable, we need to sign and send the transaction, like we did earlier:
 
