@@ -201,7 +201,7 @@ Let's send this testcoin to your Zcash address.
 ./zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\" : \"Hello Beta!\", \"amount\" : 1.23}]"
 ```
 
-In this case, I'm sending 1.23 TAZ from my UTXO, to my z-addr.  I'm also sending a memo, which can be any kind of message or raw data you want to include as part of the transaction. Currently in the beta, there is also an extra fee of 0.0001 TAZ for the transaction.
+In this case, I'm sending 1.23 TAZ from my UTXO, to my z-addr.  I'm also sending a memo, ``Hello Beta!``, which can be any kind of message or raw data you want to include as part of the transaction. Currently in the beta, there is also an extra fee of 0.0001 TAZ for the transaction.
 
 When creating a transaction involving private Zcash addresses, the operation involves complex calculations (called a **JoinSplit**) which might take a minute or two depending on your hardware. It is producing a zero-knowledge proof.
 
