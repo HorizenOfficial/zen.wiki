@@ -6,6 +6,11 @@ If you run into snags, please let us know. There's plenty of work needed to make
 
 https://forum.z.cash/
 
+## A quick note on terminology
+
+**Currency:** Zcash testnet currency is called `TAZ`. It has no value. The testnet is frequently reset, so you'll lose any TAZ each time.
+
+**Addresses:** Zcash has two kinds of address: a `z-addr` is a fully private address that uses the zeroknowledge proving system to protect transaction and balance privacy. A `t-addr` (aka "transparent address") is equivalent to a Bitcoin address.
 
 ## Requirements
 
