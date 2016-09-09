@@ -183,7 +183,7 @@ You should see something like:
     {
         "txid" : "2f977b5d7c85e38b280acdfbdd294bf535d581e9847467148bd8320702448efa",
         "vout" : 0,
-        "address" : "myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm",
+        "address" : "mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ",
         "account" : "",
         "scriptPubKey" : "2102e4d695cb3426d1251f6d0c885c6fd49bf7c6e37204287b954ba8af8622f6b638ac",
         "amount" : 10.00000000,
@@ -193,7 +193,7 @@ You should see something like:
 ]
 ```
 
-Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be different.  You can see the transparent address which you received (or mined) TAZ at.  In this example, it is `myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm`.
+Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be different.  You can see the transparent address which you received (or mined) TAZ at.  In this example, it is ``mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ`` which we created and saved in ``$TADDR``.
 
 Let's send this testcoin to your Zcash address.
 
