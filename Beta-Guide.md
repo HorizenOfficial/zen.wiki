@@ -159,9 +159,9 @@ You should see something like:
 
 (Testnet z-addresses all begin with "tn".)
 
-In order to send your "transparent" testcoins to your Zcash test address, a process we sometimes call "protecting", let's begin by making a raw transaction.
+In order to send your "transparent" testcoins to your Zcash test address, a process we sometimes call "protecting", we'll use the ``z_sendmany`` command.
 
-Run this command to see your unspent testcoins:
+First run this command to see your unspent testcoins:
 
 ```bash
 ./src/zcash-cli listunspent
