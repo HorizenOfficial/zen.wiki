@@ -197,7 +197,7 @@ Let's send this testcoin to your Zcash address.
 ]
 ```
 
-In this case, I'm sending 1.23 TAZ from my UTXO, to my zcaddress.  I'm also sending a memo, which can be any kind of message or raw data you want to include as part of the transaction. Currently in the beta, there is also an extra fee of 0.0001 fee for the transaction.
+In this case, I'm sending 1.23 TAZ from my UTXO, to my zcaddress.  I'm also sending a memo, which can be any kind of message or raw data you want to include as part of the transaction. Currently in the beta, there is also an extra fee of 0.0001 TAZ for the transaction.
 
 When creating a transaction involving private Zcash addresses, the operation involves complex calculations (called a **JoinSplit**) which might take a minute or two depending on your hardware. It is producing a zero-knowledge proof.
 
