@@ -110,7 +110,7 @@ You should be able to use the RPC after it finishes loading. Here's a quick way 
 ./src/zcash-cli getinfo
 ```
 
-**NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send Zcash testcoins between "transparent" (Bitcoin-style) addresses, but we do not support and do not recommend you use the 'Accounts' feature which has been deprecated in bitcoind.
+**NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send testcoins between "transparent" (Bitcoin-style) addresses, but we do not support and do not recommend you use the 'Accounts' feature which has been deprecated in bitcoind.
 
 ## Getting Testcoins
 
@@ -128,7 +128,7 @@ Then visit http://faucet.zeropond.com to get some testcoins, then come back here
 
 ## Protecting your Testcoins
 
-Your testcoins are currently "transparent," so let's *protect* them by sending them to a Zcash address.
+Your testcoins are currently "transparent," so let's *protect* them by sending them to a Zcash test address.
 
 First, generate an address.
 
@@ -146,7 +146,7 @@ ZCADDRESS=920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d4
 ZCSECRETKEY=c092c80760738eabff003dd92b236d50dbbf1ae736d3c52a2c5a706deea7cbf3
 ```
 
-Before we can use our newly created Zcash address, we must import the key into our wallet.
+Before we can use our newly created Zcash test address, we must import the key into our wallet.
 To do this, run this command:
 
 ```bash
@@ -168,7 +168,7 @@ You should see something like:
 
 (Testnet z-addresses all begin with "tn".)
 
-In order to send your "transparent" testcoins to your Zcash address, a process we sometimes call "protecting", let's begin by making a raw transaction.
+In order to send your "transparent" testcoins to your Zcash test address, a process we sometimes call "protecting", let's begin by making a raw transaction.
 
 Run this command to see your unspent testcoins:
 
@@ -198,7 +198,7 @@ Notice that this particular "UTXO" has a value of 50 TAZ -- yours may be differe
 RAWTX=$(./src/zcash-cli createrawtransaction '[{"txid":"e3eb7d61e9f98162ac5301c94573d9ce9d50131fe4d108a56fdd7d73418478fb","vout":0}]' '{}')
 ```
 
-This will place the raw transaction in the environment variable `RAWTX`. It sends the entire value (in my case, 50 TAZ) as a fee, but we're going to use another operation to send it to our private zcash address:
+This will place the raw transaction in the environment variable `RAWTX`. It sends the entire value (in my case, 50 TAZ) as a fee, but we're going to use another operation to send it to our private Zcash test address:
 
 ```
 ./src/zcash-cli zcrawjoinsplit "$RAWTX" '{}' "{\"$ZCADDRESS\":49.9}" 49.9 0
