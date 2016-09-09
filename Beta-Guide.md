@@ -9,7 +9,7 @@ https://forum.z.cash/
 
 ## Requirements
 
-Zcash currently only works on Linux. It is also recommended that your hardware has at least 4GB of memory and a few GB of free storage space.
+Zcash currently only works on Linux. It is also recommended that your hardware has at least 4GB of memory (or up to 8GB for the test suite) and a few GB of free storage space.
 
 The interfaces are a commandline client, `zcash-cli` and a Remote Procedure Call (RPC) interface, which is documented here:
 
@@ -44,7 +44,7 @@ git checkout v1.0.0-beta1
 ./zcutil/fetch-params.sh
 ```
 
-This will fetch our beta proving and verifying keys and place them into `~/.zcash-params/`. These keys are just over 910MB in size, so it may take some time to download them. The keys still use "z9" filenames since they have not changed for the beta release.
+This will fetch our Beta 1 proving and verifying keys and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them. The keys still use "z9" filenames since they have not changed for the Beta 1 release.
 
 ### Upgrading?
 
@@ -57,23 +57,21 @@ git checkout v1.0.0-beta1
 ./zcutil/fetch-params.sh
 ```
 
-Since beta 1 resets the testnet block chain, you will also need to recursively delete your testnet3 directory.
+Since Beta 1 resets the testnet block chain, you will also need to recursively delete your testnet3 directory.
 
 ## Compiling
 
 Ensure you have successfully installed all system package dependencies as described above. Then run the build, e.g.:
 
 ```bash
-./zcutil/build.sh -j4
+./zcutil/build.sh -j$(nproc)
 ```
 
-Replace '4' with the number of threads you want to use for compilation.
-
-This should compile our dependencies and build **zcashd**.
+This should compile our dependencies and build ``zcashd``. (Note: if you don't have ``nproc``, then substitute the number of your processors.)
 
 ## Testing
 
-The tests take a while to run. If you would rather get started right away, you can skip to the next section. If you want to run the tests to make sure Zcash is working, run:
+The tests take a while to run and may require up to 8GB of RAM. If you would rather get started right away, you can skip to the next section. If you want to run the tests to make sure Zcash is working, run:
 
 ```bash
 ./qa/zcash/full-test-suite.sh
@@ -85,7 +83,7 @@ You can also run the RPC tests, which take much longer:
 ./qa/pull-tester/rpc-tests.sh
 ```
 
-The tests need at least 8 GB of memory, possibly more, to run successfully. An out-of-memory error will usually cause a FAIL or ERROR outcome with "``std::bad_alloc``" somewhere in the output.
+The tests need a lot of memory to run successfully. An out-of-memory error will usually cause a FAIL or ERROR outcome with "``std::bad_alloc``" somewhere in the output.
 
 ## Running
 
