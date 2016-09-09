@@ -44,11 +44,11 @@ git checkout v1.0.0-beta1
 ./zcutil/fetch-params.sh
 ```
 
-This will fetch our public alpha proving and verifying keys and place them into `~/.zcash-params/`. These keys are just over 910MB in size, so it may take some time to download them.
+This will fetch our beta proving and verifying keys and place them into `~/.zcash-params/`. These keys are just over 910MB in size, so it may take some time to download them. The keys still use "z9" filenames since they have not changed for the beta release.
 
 ### Upgrading?
 
-If you're upgrading from an older alpha release, try these commands instead:
+If you're upgrading from a previous release, try these commands instead:
 
 ```bash
 make clean
