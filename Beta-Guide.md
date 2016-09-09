@@ -189,7 +189,14 @@ Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be differe
 Let's send this testcoin to your Zcash address.
 
 ```
-./zcash-cli z_sendmany myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm '[{"address":"tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ", "amount":1.23, "memo":"f6010203"}]'
+./zcash-cli z_sendmany myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm
+[
+   {
+      "address" : "tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ",
+      "memo" : "f6010203",
+      "amount" : 1.23
+   }
+]
 ```
 
 In this case, I'm sending 1.23 TAZ from my UTXO, to my zcaddress.  I'm also sending a memo, which can be any kind of message or raw data you want to include as part of the transaction. Currently in the beta, there is also an extra fee of 0.0001 fee for the transaction.
@@ -229,7 +236,8 @@ When the operation has finished, you'll see something like this:
     }
 ]
 ```
-You can also use the command `z_getoperationresult` which will return the status just like above, but remove it from the result of future calls, handy if you are creating many operations.
+
+If you run many operations, you can use the command `z_listoperationids` to get a list of ids, and you can run `z_getoperationresult` which will return the status of completed operations just like above, and remove them from the result of future calls.
 
 Congratulations!  The `txid` is the identifier for the transaction you just created and which has been signed and sent to the network.
 
@@ -283,7 +291,13 @@ To send 1 TAZ:
 Let's send 10 TAZ to this person for a pizza.
 
 ```
-./zcash-cli z_sendmany tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ '[{"address":"tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg", "amount":1.00}]'
+./zcash-cli z_sendmany tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
+[
+   {
+      "amount" : 1,
+      "address" : "tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg"
+   }
+]
 opid-4eafcaf3-b028-40e0-9c29-137da5612f63
 ```
 
@@ -328,5 +342,20 @@ mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi
 
 You would run this command:
 ```
-./zcash-cli z_sendmany tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ '[{"address":"tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg", "amount":1.00}, {"address":"tnsxrNSa1kU67Rq4ay5uCkUpJasXnauLUpWpxjpnfYCHi1gg5rKB7bCG1rwE1T7VR8JDRq9KaySaQVQs7GiFRe8KSBoghFz", "amount":0.5, "memo":"f60a0b0c0d"}, {"address":"mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi", "amount":0.02}]'
+./zcash-cli z_sendmany
+[
+   {
+      "amount" : 1,
+      "address" : "tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg"
+   },
+   {
+      "amount" : 0.5,
+      "memo" : "f60a0b0c0d",
+      "address" : "tnsxrNSa1kU67Rq4ay5uCkUpJasXnauLUpWpxjpnfYCHi1gg5rKB7bCG1rwE1T7VR8JDRq9KaySaQVQs7GiFRe8KSBoghFz"
+   },
+   {
+      "amount" : 0.02,
+      "address" : "mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi"
+   }
+]
 ```
