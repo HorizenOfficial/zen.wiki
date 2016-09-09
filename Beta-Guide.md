@@ -1,6 +1,6 @@
 # Zcash Beta Guide
 
-Welcome! This guide is intended to get you running on the Zcash Beta testnet, including build, test, and RPC instructions for sending/receiving testnet currency, aka "TAZ".
+Welcome! This guide is intended to get you running on the Zcash Beta testnet, including build, test, and RPC instructions for sending/receiving testnet currency, a.k.a. "TAZ".
 
 If you run into snags, please let us know. There's plenty of work needed to make this usable and your input will help us prioritize the worst sharpest edges earlier. For user help, we recommend using our forum:
 
@@ -8,9 +8,9 @@ https://forum.z.cash/
 
 ## A quick note on terminology
 
-**Currency:** Zcash testnet currency is called `TAZ`. It has no value. The testnet is frequently reset, so you'll lose any TAZ each time.
+**Currency:** Zcash testnet currency is called _TAZ_. It has no value. The testnet is frequently reset, so you'll lose any TAZ each time.
 
-**Addresses:** Zcash has two kinds of address: a `z-addr` is a fully private address that uses the zeroknowledge proving system to protect transaction and balance privacy. A `t-addr` (aka "transparent address") is equivalent to a Bitcoin address.
+**Addresses:** Zcash has two kinds of address: a _z-addr_ is a fully private address that uses the zero-knowledge proving system to protect transaction and balance privacy. A _t-addr_ (aka "transparent address") is similar to a Bitcoin address.
 
 ## Requirements
 
