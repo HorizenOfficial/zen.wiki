@@ -208,7 +208,7 @@ This will place the raw transaction in the environment variable `RAWTX`. It send
 
 In this case, I'm taking 50 TAZ from my UTXO, sending 49.9 of them to my zcaddress, and producing 0.1 as a fee for the transaction. The balance of your transaction must work out or you will get errors!
 
-This operation (called a **JoinSplit**) might take a minute or two depending on your hardware. It is producing a zero-knowledge proof. (This operation's performance will be improved in the coming months.)
+This operation (called a **JoinSplit**) might take a minute or two depending on your hardware. It is producing a zero-knowledge proof.
 
 When it's done, it'll produce an output like this:
 
