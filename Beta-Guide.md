@@ -113,11 +113,11 @@ You should be able to use the RPC after it finishes loading. Here's a quick way 
 ./src/zcash-cli getinfo
 ```
 
-**NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send testcoins between "transparent" (Bitcoin-style) addresses, but we do not support and do not recommend you use the 'Accounts' feature which has been deprecated in bitcoind.
+**NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send TAZ testcoins between `t-addr` addresses, but we do not support and do not recommend you use the 'Accounts' feature which has been deprecated in ``bitcoind``.
 
 ## Getting Testcoins
 
-You need some test currency! You can mine it, but you'd probably be better off just asking us for some or getting it from the faucet (see below). Testcoins don't have any value. Be prepared for the testnet to be reset which will cause you to lose your testcoins (informal currency symbol "TAZ").
+You need some TAZ! You can mine it, but you'd probably be better off just asking us for some or getting it from the faucet (see below). TAZ testcoins don't have any value. Be prepared for the testnet to be reset which will cause you to lose your TAZ.
 
 Generate a new "transparent" (Bitcoin-style) address like so:
 
