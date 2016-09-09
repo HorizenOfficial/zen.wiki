@@ -259,7 +259,7 @@ To check the balance of the transparent address, which started out with 100 TAZ.
 98.7690000
 ```
 
-If you are a miner and all your mined testcoins reside at address `myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm` you would have a different balance result for the transparent address.  Currently, in the Beta, when sending testcoins involving coinbase transactions, you can only send to a single Zcash address and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77w to the Zcash address.  So if the transparent address had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.001 TAZ for the transaction fee.
+If you are a miner and all your mined testcoins reside at address `myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm` you would have a different balance result for the transparent address.  Currently, in the Beta, when sending testcoins involving coinbase transactions, you can only send to a single Zcash address and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77 to the Zcash address.  So if the transparent address had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.001 TAZ for the transaction fee.
 ```
 ./zcash-cli z_getbalance myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm
 89.9990000
@@ -269,72 +269,64 @@ If you are a miner and all your mined testcoins reside at address `myQxo2AbjYvhL
 
 # Sending Protected Value
 
-Once you've "protected" your testcoins -- you have a `note` from `zcrawreceive`, and you have `zcsecretkey`/`zcaddress` -- you can send value to others pretty painlessly.
+Once you've "protected" your testcoins -- you have a `note` representing value stored at your `zcaddress`.
 
-Let's create a standard transaction with no inputs and outputs to serve as the base.
+Let's say you want to spend these notes and it just so happens you owe your friend 1 TAZ for pizza.
 
-```bash
-./src/zcash-cli createrawtransaction '[]' '{}'
+Your friend's Zcash  address is: `tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg`.
+
+To send 1 TAZ:
 ```
 
-This should produce:
-
 ```
-01000000000000000000
-```
-
-Let's say our friend's zcaddress is `926511379d00e6a128e9f254aa2133d360e954c6cd54e7c938f96a4affebea8ccd9cc5998868141f055a4242b884f2e8eb9a0237dedbb9e2f04a378816f8e2e15c`.
 
 Let's send 10 TAZ to this person for a pizza.
 
-``
-./src/zcash-cli zcrawjoinsplit 01000000000000000000 "{\"805b6d290100000020876b2852235d7415e4e9b8b00ed28e953cf715849c0655fad8d04cb60f0a99313030e65eba908d007b92d3fb4e8ccb9d8279698c23cc89a0cc1c4628f0266f6f6d9eab499eff588e44d8db583b23da676a\":\"$ZCSECRETKEY\"}" '{"926511379d00e6a128e9f254aa2133d360e954c6cd54e7c938f96a4affebea8ccd9cc5998868141f055a4242b884f2e8eb9a0237dedbb9e2f04a378816f8e2e15c":10,"920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d43a343642c0752aeefc2ca1621a3d47085ca9294d06cd1d68e7619cccc458":39.8}' 0 0.1
-``
+```
+./zcash-cli z_sendmany tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ '[{"address":"tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg", "amount":1.00}]'
+opid-4eafcaf3-b028-40e0-9c29-137da5612f63
+```
 
-As you can see, we sent 39.8 TAZ back to *our* zcaddress as change, and sent 0.1 TAZ as a fee.
+Tip: To enable logging of the z_sendmany command so you can better understand what it's doing, launch zcash with this command `./zcashd -debug="asyncrpc"` and check `~/.zcash/testnet3/debug.log` for output beginning with the operation id
 
-To make the outputs spendable, we need to sign and send the transaction (like we did earlier when protecting the testcoins):
+After waiting about a minute, you can check to see if the operation has finished and produced a result:
+```
+./zcash-cli z_getoperationresult
+[
+    {
+        "id" : "opid-4eafcaf3-b028-40e0-9c29-137da5612f63",
+        "status" : "success",
+        "creation_time" : 1473439760,
+        "result" : {
+            "txid" : "3b85cab48629713cc0caae99a49557d7b906c52a4ade97b944f57b81d9b0852d"
+        },
+        "execution_secs" : 51.64785629
+    }
+]
+```
 
-```bash
-./src/zcash-cli signrawtransaction "$RAWTXN_FROM_ZCRAWJOINSPLIT"
-./src/zcash-cli sendrawtransaction "$RAWTXN_FROM_SIGNRAWTRANSACTION"
+Congratulations, you've sent your friend 1 TAZ.  If your friend checks their balance, they should see the testcoins:
+```
+./zcash-cli z_getbalance tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg
+1.00000000
 ```
 
 Send the first encrypted note to your friend. They should be able to `zcrawreceive` it with their `zcsecretkey` like you did earlier. The second encrypted note is the "change output" which you should keep so that you can spend it!
 
-# Unprotecting Value
+# Sending to multiple recipients
 
-Instead of paying for a pizza, let's say you wanted to send your protected testcoins to a friend who is using a "transparent" address (Bitcoin-style).  Whatever amount of testcoins is sent to your friend will be unprotected.
+What if you want to send protected funds to several people at the same?  You can use `z_sendmany` to do this, and if the recipient has a transparent address, they will receive their funds unprotected.
 
-Your friends "transparent" address is mrHHYArYuCg86Mfy8GJpHK1dmvZWW7nEg6.  We create a standard transaction with no inputs and use your friend's address as an output.
+For example, let's say you want to send 1 TAZ to your friend at this address:
+`tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg`
 
-```bash
- ./src/zcash-cli createrawtransaction '[]' '{"mrHHYArYuCg86Mfy8GJpHK1dmvZWW7nEg6":10.0}'
+You have another friend who is owed 0.5 TAZ at this address:
+`tnsxrNSa1kU67Rq4ay5uCkUpJasXnauLUpWpxjpnfYCHi1gg5rKB7bCG1rwE1T7VR8JDRq9KaySaQVQs7GiFRe8KSBoghFz`
+
+Finally, you want to tip 0.02 TAZ to the baristas at your local coffee shop, whom use this transparent address:
+mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi
+
+You would run this command:
 ```
-
-This should produce:
-
-```
-01000000000100ca9a3b000000001976a91476139faccf9b7449a8d0db0eb051705dbe83f6dd88ac00000000
-```
-
-Now, let's finish building the transaction.
-
-``
-./src/zcash-cli zcrawjoinsplit 01000000000100ca9a3b000000001976a91476139faccf9b7449a8d0db0eb051705dbe83f6dd88ac00000000 "{\"805b6d290100000020876b2852235d7415e4e9b8b00ed28e953cf715849c0655fad8d04cb60f0a99313030e65eba908d007b92d3fb4e8ccb9d8279698c23cc89a0cc1c4628f0266f6f6d9eab499eff588e44d8db583b23da676a\":\"$ZCSECRETKEY\"}" '{"920205e7e7a83c117929b0f39ff36e60a6d06773c6cc17f7e19caa36e85676503530d43a343642c0752aeefc2ca1621a3d47085ca9294d06cd1d68e7619cccc458":39.8}' 0 10.1
-``
-
-As you can see, we are sending 39.8 TAZ back to *our* z-address, and sending 0.1 TAZ as a fee.  The total amount that will become unprotected as a result of this transaction is 10.1 TAZ.
-
-To make the outputs spendable, we need to sign and send the transaction, like we did earlier:
-
-```bash
-./src/zcash-cli signrawtransaction "$RAWTXN_FROM_ZCRAWJOINSPLIT"
-./src/zcash-cli sendrawtransaction "$RAWTXN_FROM_SIGNRAWTRANSACTION"
-```
-
-Your friend can verify the transaction manually:
-
-```bash
-./src/zcash-cli getrawtransaction $TXID 1
+./zcash-cli z_sendmany tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ '[{"address":"tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg", "amount":1.00}, {"address":"tnsxrNSa1kU67Rq4ay5uCkUpJasXnauLUpWpxjpnfYCHi1gg5rKB7bCG1rwE1T7VR8JDRq9KaySaQVQs7GiFRe8KSBoghFz", "amount":0.5, "memo":"f60a0b0c0d"}, {"address":"mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi", "amount":0.02}]'
 ```
