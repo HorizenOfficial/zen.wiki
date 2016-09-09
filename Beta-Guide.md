@@ -279,16 +279,11 @@ If you are a miner and all your mined testcoins reside at address `myQxo2AbjYvhL
 
 Once you've "protected" your testcoins -- you have a `note` representing value stored at your `zcaddress`.
 
-Let's say you want to spend these notes and it just so happens you owe your friend 1 TAZ for pizza.
+Let's say you want to spend these notes and it just so happens you owe your friend for pizza.
 
-Your friend's Zcash  address is: `tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg`.
+Your friend's Zcash address is: `tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg`.
 
-To send 1 TAZ:
-```
-
-```
-
-Let's send 10 TAZ to this person for a pizza.
+Let's send 1 TAZ to your friend:
 
 ```
 ./zcash-cli z_sendmany tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
