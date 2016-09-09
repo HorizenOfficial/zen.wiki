@@ -119,31 +119,33 @@ You should be able to use the RPC after it finishes loading. Here's a quick way 
 
 You need some TAZ! You can mine it, but you'd probably be better off just asking us for some or getting it from the faucet (see below). TAZ testcoins don't have any value. Be prepared for the testnet to be reset which will cause you to lose your TAZ.
 
-Generate a new "transparent" (Bitcoin-style) address like so:
+Generate a new t-addr like so:
 
 ```bash
 ./src/zcash-cli getnewaddress
 mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ
 ```
 
-Then visit http://faucet.zeropond.com to get some testcoins, then come back here for the remaining instructions.
+Then visit http://faucet.zeropond.com to get some TAZ, then come back here for the remaining instructions.
 
 
 ## Protecting your Testcoins
 
-Your testcoins are currently "transparent," so let's *protect* them by sending them to a Zcash test address.
+Your TAZ are currently stored in a t-addr, so let's make them private by sending them to a z-addr!
 
-First, generate an address.
+First, generate a z-addr:
 
 ```bash
 ./src/zcash-cli z_getnewaddress
 tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
 ```
 
-`zcaddress` is the public address you can give to others to receive protected Zcash. Your wallet stores this address its corresponding `zcsecretkey`, that is the private address used to spend value which is sent to the `zcaddress`.  The address is pretty large right now, and not encoded or compressed, so it's easy to make mistakes with them. Let's put it in an environment variable to avoid mistakes:
+This is a z-addr that you can give to others in order to receive TAZ privately. Note that testnet z-addrs all begin with "tn".
+
+Your `zcashd` wallet stores this address its corresponding secret `zkey`, that is used spend value which is sent to the z-addr. It's also used to detect new incoming amounts on the blockchain.  The z-addr is pretty large right now, and not encoded or compressed, so it's easy to make mistakes with them. Let's put it in an environment variable to avoid mistakes:
 
 ```bash
-ZCADDRESS=tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
+ZADDR=tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
 ```
 
 To get a list of all addresses in your wallet for which you have a spending key, run this command:
@@ -160,9 +162,7 @@ You should see something like:
 ]
 ```
 
-(Testnet z-addresses all begin with "tn".)
-
-In order to send your "transparent" testcoins to your Zcash test address, a process we sometimes call "protecting", we'll use the ``z_sendmany`` command.
+In order to send your TAZ from your t-addr to your z-addr, a process we sometimes call "protecting", we'll use the ``z_sendmany`` command.
 
 First run this command to see your unspent testcoins:
 
@@ -187,7 +187,7 @@ You should see something like:
 ]
 ```
 
-Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be different.  You can see the transparent address which you received (or mined) testcoins at.  In this example, it is `myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm`.
+Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be different.  You can see the transparent address which you received (or mined) TAZ at.  In this example, it is `myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm`.
 
 Let's send this testcoin to your Zcash address.
 
