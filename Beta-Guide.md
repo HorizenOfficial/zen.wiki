@@ -126,6 +126,12 @@ Generate a new t-addr like so:
 mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ
 ```
 
+Let's save that address to a shell variable for readability later:
+
+```bash
+TADDR='mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ'
+```
+
 Then visit http://faucet.zeropond.com to get some TAZ, then come back here for the remaining instructions.
 
 
@@ -145,7 +151,7 @@ This is a z-addr that you can give to others in order to receive TAZ privately. 
 Your `zcashd` wallet stores this address its corresponding secret `zkey`, that is used spend value which is sent to the z-addr. It's also used to detect new incoming amounts on the blockchain.  The z-addr is pretty large right now, and not encoded or compressed, so it's easy to make mistakes with them. Let's put it in an environment variable to avoid mistakes:
 
 ```bash
-ZADDR=tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
+ZADDR='tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ'
 ```
 
 To get a list of all addresses in your wallet for which you have a spending key, run this command:
@@ -192,14 +198,7 @@ Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be differe
 Let's send this testcoin to your Zcash address.
 
 ```
-./zcash-cli z_sendmany myQxo2AbjYvhLE6LhRcCwJMRVzxAKdUoGm
-[
-   {
-      "address" : "tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ",
-      "memo" : "f6010203",
-      "amount" : 1.23
-   }
-]
+./zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\" : \"Hello Beta!\", \"amount\" : 1.23}]"
 ```
 
 In this case, I'm sending 1.23 TAZ from my UTXO, to my z-addr.  I'm also sending a memo, which can be any kind of message or raw data you want to include as part of the transaction. Currently in the beta, there is also an extra fee of 0.0001 TAZ for the transaction.
