@@ -58,13 +58,19 @@ The message printed by ``git checkout`` about a "detached head" is normal and do
 If you're upgrading from a previous release, try these commands instead:
 
 ```bash
+cd zcash/
 make clean
 git fetch origin
 git checkout v1.0.0-beta1
 ./zcutil/fetch-params.sh
 ```
 
-Since Beta 1 resets the testnet block chain, you will also need to recursively delete your testnet3 directory.
+Since Beta 1 resets the testnet block chain, you will also need to recursively delete your testnet3 directory, like this:
+```bash
+rm -rf ~/.zcash/testnet3
+```
+
+It is not necessary to delete the ``~/.zcash-params`` directory.
 
 ## Compiling
 
