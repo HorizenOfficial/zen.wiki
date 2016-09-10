@@ -322,8 +322,6 @@ Congratulations, you've sent your friend 1 TAZ.  If your friend checks their bal
 1.00000000
 ```
 
-Send the first encrypted note to your friend. They should be able to `zcrawreceive` it with their `zcsecretkey` like you did earlier. The second encrypted note is the "change output" which you should keep so that you can spend it!
-
 # Sending to multiple recipients
 
 What if you want to send protected funds to several people at the same?  You can use `z_sendmany` to do this, and if the recipient has a transparent address, they will receive their funds unprotected.
