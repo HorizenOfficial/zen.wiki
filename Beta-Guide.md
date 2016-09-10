@@ -206,10 +206,10 @@ Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be differe
 Let's send this testcoin to your Zcash address.
 
 ```bash
-$ ./zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\": \"Hello Beta!\", \"amount\": 1.23}]"
+$ ./zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\": \"48656c6c6f20ceb221\", \"amount\": 1.23}]"
 ```
 
-In this case, I'm sending 1.23 TAZ from my UTXO, to my z-addr.  I'm also sending a memo, ``Hello Beta!``, which can be any kind of message or raw data you want to include as part of the transaction. Currently in the beta, there is also an extra fee of 0.0001 TAZ for the transaction.
+In this case, I'm sending 1.23 TAZ from my UTXO, to my z-addr.  I'm also sending a memo, which currently has to be specified as a hex string -- in this case it represents the string "Hello β!" in UTF-8, but can be any kind of message or raw data you want to include as part of the transaction (see our protocol spec). In the beta, there is also an extra fee of 0.0001 TAZ for the transaction.
 
 When creating a transaction involving private Zcash addresses, the operation involves complex calculations (called a **JoinSplit**) which might take a minute or two depending on your hardware. It is producing a zero-knowledge proof.
 
