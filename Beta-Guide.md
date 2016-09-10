@@ -206,7 +206,7 @@ Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be differe
 Let's send this testcoin to your Zcash address.
 
 ```bash
-$ ./zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\" : \"Hello Beta!\", \"amount\" : 1.23}]"
+$ ./zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\": \"Hello Beta!\", \"amount\": 1.23}]"
 ```
 
 In this case, I'm sending 1.23 TAZ from my UTXO, to my z-addr.  I'm also sending a memo, ``Hello Beta!``, which can be any kind of message or raw data you want to include as part of the transaction. Currently in the beta, there is also an extra fee of 0.0001 TAZ for the transaction.
@@ -299,20 +299,16 @@ Once you've "protected" your testcoins -- you have a `note` representing value s
 
 Let's say you want to spend these notes and it just so happens you owe your friend for pizza.
 
-Your friend's Zcash address is: `tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg`.
+Your friend's Zcash address is: `tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg`. Let's save that address to a shell variable for readability:
+
+```bash
+$ FRIEND='tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg'
+```
 
 Let's send 1 TAZ to your friend:
 
 ```bash
-$ ./zcash-cli z_sendmany tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
-[
-   {
-      "amount" : 1,
-      "address" : "tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg"
-   }
-]
-```
-```
+$ ./zcash-cli z_sendmany "$ZADDR" "[{\"amount\": 1, \"address\": \"$FRIEND\"}]"
 opid-4eafcaf3-b028-40e0-9c29-137da5612f63
 ```
 
@@ -338,7 +334,7 @@ $ ./zcash-cli z_getoperationresult
 
 Congratulations, you've sent your friend 1 TAZ.  If your friend checks their balance, they should see the testcoins:
 ```bash
-$ ./zcash-cli z_getbalance tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg
+$ ./zcash-cli z_getbalance $FRIEND
 1.00000000
 ```
 
@@ -347,30 +343,21 @@ $ ./zcash-cli z_getbalance tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGG
 What if you want to send protected funds to several people at the same?  You can use `z_sendmany` to do this, and if the recipient has a transparent address, they will receive their funds unprotected.
 
 For example, let's say you want to send 1 TAZ to your friend at this address:
-`tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg`
+```bash
+$ FRIEND1='tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg'
+```
 
 You have another friend who is owed 0.5 TAZ at this address:
-`tnsxrNSa1kU67Rq4ay5uCkUpJasXnauLUpWpxjpnfYCHi1gg5rKB7bCG1rwE1T7VR8JDRq9KaySaQVQs7GiFRe8KSBoghFz`
+```bash
+$ FRIEND2='tnsxrNSa1kU67Rq4ay5uCkUpJasXnauLUpWpxjpnfYCHi1gg5rKB7bCG1rwE1T7VR8JDRq9KaySaQVQs7GiFRe8KSBoghFz'
+```
 
 Finally, you want to tip 0.02 TAZ to the baristas at your local coffee shop, who use this transparent address:
-mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi
+```bash
+$ COFFEE='mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi'
+```
 
 You would run this command:
 ```bash
-$ ./zcash-cli z_sendmany
-[
-   {
-      "amount" : 1,
-      "address" : "tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg"
-   },
-   {
-      "amount" : 0.5,
-      "memo" : "f60a0b0c0d",
-      "address" : "tnsxrNSa1kU67Rq4ay5uCkUpJasXnauLUpWpxjpnfYCHi1gg5rKB7bCG1rwE1T7VR8JDRq9KaySaQVQs7GiFRe8KSBoghFz"
-   },
-   {
-      "amount" : 0.02,
-      "address" : "mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi"
-   }
-]
+$ ./zcash-cli z_sendmany "$ZADDR" "[{\"amount\": 1, \"address\": \"$FRIEND1\"}, {\"amount\": 0.5, \"memo\": \"f60a0b0c0d\", \"address\": \"$FRIEND2\"}, {\"amount\": 0.02, \"address\": \"$COFFEE\"}]"
 ```
