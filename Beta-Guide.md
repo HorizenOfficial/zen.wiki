@@ -26,27 +26,27 @@ https://github.com/zcash/zcash/blob/v1.0.0-beta1/doc/payment-api.md
 First install the dependencies. On Debian/Ubuntu-based systems:
 
 ```bash
-sudo apt-get install \
-    build-essential pkg-config libc6-dev m4 g++-multilib \
-    autoconf libtool ncurses-dev unzip git python \
-    zlib1g-dev wget bsdmainutils automake
+$ sudo apt-get install \
+      build-essential pkg-config libc6-dev m4 g++-multilib \
+      autoconf libtool ncurses-dev unzip git python \
+      zlib1g-dev wget bsdmainutils automake
 ```
 
 On Fedora-based systems:
 
 ```bash
-sudo dnf install \
-    git pkgconfig automake autoconf ncurses-devel python wget \
-    gtest-devel gcc gcc-c++ libtool patch
+$ sudo dnf install \
+      git pkgconfig automake autoconf ncurses-devel python wget \
+      gtest-devel gcc gcc-c++ libtool patch
 ```
 
 Fetch our repository with git and run `fetch-params.sh` like so:
 
 ```bash
-git clone https://github.com/zcash/zcash.git
-cd zcash/
-git checkout v1.0.0-beta1
-./zcutil/fetch-params.sh
+$ git clone https://github.com/zcash/zcash.git
+$ cd zcash/
+$ git checkout v1.0.0-beta1
+$ ./zcutil/fetch-params.sh
 ```
 
 This will fetch our Beta 1 proving and verifying keys and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them. The keys still use "z9" filenames since they have not changed for the Beta 1 release.
@@ -58,16 +58,16 @@ The message printed by ``git checkout`` about a "detached head" is normal and do
 If you're upgrading from a previous release, try these commands instead:
 
 ```bash
-cd zcash/
-make clean
-git fetch origin
-git checkout v1.0.0-beta1
-./zcutil/fetch-params.sh
+$ cd zcash/
+$ make clean
+$ git fetch origin
+$ git checkout v1.0.0-beta1
+$ ./zcutil/fetch-params.sh
 ```
 
 Since Beta 1 resets the testnet block chain, you will also need to recursively delete your testnet3 directory, like this:
 ```bash
-rm -rf ~/.zcash/testnet3
+$ rm -rf ~/.zcash/testnet3
 ```
 
 It is not necessary to delete the ``~/.zcash-params`` directory.
@@ -77,7 +77,7 @@ It is not necessary to delete the ``~/.zcash-params`` directory.
 Ensure you have successfully installed all system package dependencies as described above. Then run the build, e.g.:
 
 ```bash
-./zcutil/build.sh -j$(nproc)
+$ ./zcutil/build.sh -j$(nproc)
 ```
 
 This should compile our dependencies and build ``zcashd``. (Note: if you don't have ``nproc``, then substitute the number of your processors.)
@@ -87,13 +87,13 @@ This should compile our dependencies and build ``zcashd``. (Note: if you don't h
 The tests take a while to run and may require up to 8GB of RAM. If you would rather get started right away, you can skip to the next section. If you want to run the tests to make sure Zcash is working, run:
 
 ```bash
-./qa/zcash/full-test-suite.sh
+$ ./qa/zcash/full-test-suite.sh
 ```
 
 You can also run the RPC tests, which take much longer:
 
-```
-./qa/pull-tester/rpc-tests.sh
+```bash
+$ ./qa/pull-tester/rpc-tests.sh
 ```
 
 The tests need a lot of memory to run successfully. An out-of-memory error will usually cause a FAIL or ERROR outcome with "``std::bad_alloc``" somewhere in the output.
@@ -102,7 +102,7 @@ The tests need a lot of memory to run successfully. An out-of-memory error will 
 
 Create the ``~/.zcash`` directory using ``mkdir -p ~/.zcash``. Then place a configuration file at `~/.zcash/zcash.conf` with the following contents (you don't need to modify anything):
 
-```
+```ini
 testnet=1
 addnode=betatestnet.z.cash
 rpcuser=username
@@ -112,13 +112,13 @@ rpcpassword=password
 Now, run the daemon!
 
 ```bash
-./src/zcashd -daemon
+$ ./src/zcashd -daemon
 ```
 
 You should be able to use the RPC after it finishes loading. Here's a quick way to test:
 
 ```bash
-./src/zcash-cli getinfo
+$ ./src/zcash-cli getinfo
 ```
 
 **NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send TAZ testcoins between `t-addr` addresses, but we do not support and do not recommend you use the 'Accounts' feature which has been deprecated in ``bitcoind``.
@@ -130,14 +130,14 @@ You need some TAZ! You can mine it, but you'd probably be better off just asking
 Generate a new t-addr like so:
 
 ```bash
-./src/zcash-cli getnewaddress
+$ ./src/zcash-cli getnewaddress
 mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ
 ```
 
 Let's save that address to a shell variable for readability later:
 
 ```bash
-TADDR='mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ'
+$ TADDR='mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ'
 ```
 
 Then visit http://faucet.zeropond.com to get some TAZ, then come back here for the remaining instructions.
@@ -150,7 +150,7 @@ Your TAZ are currently stored in a t-addr, so let's make them private by sending
 First, generate a z-addr:
 
 ```bash
-./src/zcash-cli z_getnewaddress
+$ ./src/zcash-cli z_getnewaddress
 tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
 ```
 
@@ -159,17 +159,17 @@ This is a z-addr that you can give to others in order to receive TAZ privately. 
 Your `zcashd` wallet stores this address its corresponding secret `zkey`, that is used spend value which is sent to the z-addr. It's also used to detect new incoming amounts on the blockchain.  The z-addr is pretty large right now, and not encoded or compressed, so it's easy to make mistakes with them. Let's put it in an environment variable to avoid mistakes:
 
 ```bash
-ZADDR='tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ'
+$ ZADDR='tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ'
 ```
 
 To get a list of all addresses in your wallet for which you have a spending key, run this command:
 
 ```bash
-./src/zcash-cli z_listaddresses
+$ ./src/zcash-cli z_listaddresses
 ```
 
 You should see something like:
-```
+```json
 [
     "tnbT7pegqpFDaM7hjgiUepBTEdj2BpDEc9kNrTC1zG49h4FcZAESQJSfBdfkxndv5WTew3J2dps43w3kMdiVc6gsToUURAb",
     "tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ"
@@ -181,12 +181,12 @@ In order to send your TAZ from your t-addr to your z-addr, a process we sometime
 First run this command to see your unspent testcoins:
 
 ```bash
-./src/zcash-cli listunspent
+$ ./src/zcash-cli listunspent
 ```
 
 You should see something like:
 
-```
+```json
 [
     {
         "txid" : "2f977b5d7c85e38b280acdfbdd294bf535d581e9847467148bd8320702448efa",
@@ -205,8 +205,8 @@ Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be differe
 
 Let's send this testcoin to your Zcash address.
 
-```
-./zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\" : \"Hello Beta!\", \"amount\" : 1.23}]"
+```bash
+$ ./zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\" : \"Hello Beta!\", \"amount\" : 1.23}]"
 ```
 
 In this case, I'm sending 1.23 TAZ from my UTXO, to my z-addr.  I'm also sending a memo, ``Hello Beta!``, which can be any kind of message or raw data you want to include as part of the transaction. Currently in the beta, there is also an extra fee of 0.0001 TAZ for the transaction.
@@ -219,8 +219,10 @@ opid-ee858277-870b-4168-bcca-1efe2ceab248
 ```
 
 To check if the operation has finished, enter this:
+```bash
+$ ./zcash-cli z_getoperationstatus
 ```
-./zcash-cli z_getoperationstatus
+```json
 [
     {
         "id" : "opid-ee858277-870b-4168-bcca-1efe2ceab248",
@@ -232,8 +234,10 @@ To check if the operation has finished, enter this:
 
 When the operation has finished, you'll see something like this:
 
+```bash
+$ ./zcash-cli z_getoperationstatus
 ```
-./zcash-cli z_getoperationstatus
+```json
 [
     {
         "id" : "opid-ee858277-870b-4168-bcca-1efe2ceab248",
@@ -254,8 +258,10 @@ Congratulations!  The `txid` is the identifier for the transaction you just crea
 Once the network has included the transaction in a block (at least one confirmation) you can check your balances and address to check that the value has been transferred.
 
 To see the transaction which your Zcash address just received:
+```bash
+$ ./zcash-cli z_listreceivedbyaddress "$ZADDR"
 ```
-./zcash-cli z_listreceivedbyaddress "$ZADDR"
+```json
 [
     {
         "txid" : "af1665b317abe538148114a45322f28151925501c081949cc7a5207ef21cb750",
@@ -266,22 +272,22 @@ To see the transaction which your Zcash address just received:
 ```
 
 To check the balance of the Zcash address:
-```
-./zcash-cli z_getbalance "$ZADDR"
+```bash
+$ ./zcash-cli z_getbalance "$ZADDR"
 1.23000000
 ```
 
 To check the balance of the transparent address, which started out with 100 TAZ.
-```
-./zcash-cli z_getbalance "$TADDR"
+```bash
+$ ./zcash-cli z_getbalance "$TADDR"
 98.76990000
 ```
 
 If you are a miner and all your mined testcoins reside at address ``$TADDR`` you would have a different balance result for the transparent address.  Currently, in the Beta, when sending TAZ involving coinbase transactions, you can only send to a single z-addr and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77 to the z-addr.  So if the t-addr had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.0001 TAZ for the transaction fee.
-```
-./zcash-cli z_getbalance "$ZADDR"
+```bash
+$ ./zcash-cli z_getbalance "$ZADDR"
 10.00000000
-./zcash-cli z_getbalance "$TADDR"
+$ ./zcash-cli z_getbalance "$TADDR"
 89.99990000
 ```
 
@@ -297,22 +303,26 @@ Your friend's Zcash address is: `tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6
 
 Let's send 1 TAZ to your friend:
 
-```
-./zcash-cli z_sendmany tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
+```bash
+$ ./zcash-cli z_sendmany tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
 [
    {
       "amount" : 1,
       "address" : "tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg"
    }
 ]
+```
+```
 opid-4eafcaf3-b028-40e0-9c29-137da5612f63
 ```
 
 Tip: To enable logging of the z_sendmany command so you can better understand what it's doing, launch zcash with this command `./zcashd -debug="asyncrpc"` and check `~/.zcash/testnet3/debug.log` for output beginning with the operation id
 
 After waiting about a minute, you can check to see if the operation has finished and produced a result:
+```bash
+$ ./zcash-cli z_getoperationresult
 ```
-./zcash-cli z_getoperationresult
+```json
 [
     {
         "id" : "opid-4eafcaf3-b028-40e0-9c29-137da5612f63",
@@ -327,8 +337,8 @@ After waiting about a minute, you can check to see if the operation has finished
 ```
 
 Congratulations, you've sent your friend 1 TAZ.  If your friend checks their balance, they should see the testcoins:
-```
-./zcash-cli z_getbalance tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg
+```bash
+$ ./zcash-cli z_getbalance tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg
 1.00000000
 ```
 
@@ -346,8 +356,8 @@ Finally, you want to tip 0.02 TAZ to the baristas at your local coffee shop, who
 mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi
 
 You would run this command:
-```
-./zcash-cli z_sendmany
+```bash
+$ ./zcash-cli z_sendmany
 [
    {
       "amount" : 1,
