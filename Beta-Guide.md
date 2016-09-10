@@ -51,6 +51,8 @@ git checkout v1.0.0-beta1
 
 This will fetch our Beta 1 proving and verifying keys and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them. The keys still use "z9" filenames since they have not changed for the Beta 1 release.
 
+The message printed by ``git checkout`` about a "detached head" is normal and does not indicate a problem.
+
 ### Upgrading?
 
 If you're upgrading from a previous release, try these commands instead:
