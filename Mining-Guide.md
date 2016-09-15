@@ -22,6 +22,8 @@ rpcpassword=password
 gen=1
 ```
 
+## Mining
+
 Now, run the daemon!
 
 ```bash
