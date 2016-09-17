@@ -12,7 +12,7 @@ First, you need to set up your local Zcash node. Follow the [Beta Guide](Beta-Gu
 
 ## Configuration
 
-Create the ``~/.zcash`` directory using ``mkdir -p ~/.zcash``. Then place a configuration file at `~/.zcash/zcash.conf` with the following contents (you don't need to modify anything):
+Create the ``~/.zcash`` directory using ``mkdir -p ~/.zcash``. Then place a configuration file at `~/.zcash/zcash.conf` with the following contents:
 
 ```ini
 testnet=1
@@ -20,6 +20,18 @@ addnode=betatestnet.z.cash
 rpcuser=username
 rpcpassword=password
 gen=1
+```
+
+By default, `zcashd` uses one thread for mining. To use a defined number of threads (e.g. 2), add the following to your `zcash.conf`:
+
+```ini
+genproclimit=2
+```
+
+If instead you want as many mining threads as you have CPU cores, use:
+
+```ini
+genproclimit=-1
 ```
 
 ## Mining
