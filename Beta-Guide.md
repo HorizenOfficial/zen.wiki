@@ -156,7 +156,7 @@ tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X
 
 This is a z-addr that you can give to others in order to receive TAZ privately. Note that testnet z-addrs all begin with "tn".
 
-Your `zcashd` wallet stores this address its corresponding secret `zkey`, that is used spend value which is sent to the z-addr. It's also used to detect new incoming amounts on the blockchain. A z-addr is pretty large, so it's easy to make mistakes with them. Let's put it in an environment variable to avoid mistakes:
+Your `zcashd` wallet stores this address its corresponding secret `zkey`, that is used to spend value sent to the z-addr. It's also used to detect new incoming amounts on the blockchain. A z-addr is pretty large, so it's easy to make mistakes with them. Let's put it in an environment variable to avoid mistakes:
 
 ```bash
 $ ZADDR='tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ'
