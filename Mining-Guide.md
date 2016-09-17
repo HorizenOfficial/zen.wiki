@@ -37,3 +37,31 @@ Zcash Miner started
 ```
 
 Congratulations! You are now mining on the testnet.
+
+## Modifications
+
+### Mine to a single address
+
+The internal `zcashd` miner uses a new transparent address for each mined block. If you want to instead use the same address for every mined block, find the following line in both `src/miner.cpp` (in the function `ProcessBlockFound()`) and `src/wallet/wallet.cpp` (in the function `CommitTransaction()`):
+
+```cpp
+reservekey.KeepKey();
+```
+
+Remove or comment out that line in both places.
+
+### Use P2PKH transactions
+
+The internal `zcashd` miner inherited from Bitcoin uses P2PK for coinbase transactions. The trend in the Bitcoin blockchain has been to use P2PKH instead; we are considering [changing the internal miner to use P2PKH](https://github.com/zcash/zcash/issues/945), but not for the 1.0 release.
+
+If you want to use P2PKH for your coinbase transactions, find the following line in `src/miner.cpp` (in the function `CreateNewBlockWithKey()`):
+
+```cpp
+CScript scriptPubKey = CScript() << ToByteVector(pubkey) << OP_CHECKSIG;
+```
+
+Change it to:
+
+```cpp
+CScript scriptPubKey = CScript() << OP_DUP << OP_HASH160 << ToByteVector(pubkey.GetID()) << OP_EQUALVERIFY << OP_CHECKSIG;
+```
