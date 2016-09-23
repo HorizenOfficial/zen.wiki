@@ -312,7 +312,7 @@ $ ./src/zcash-cli z_sendmany "$ZADDR" "[{\"amount\": 1, \"address\": \"$FRIEND\"
 opid-4eafcaf3-b028-40e0-9c29-137da5612f63
 ```
 
-Tip: To enable logging of the z_sendmany command so you can better understand what it's doing, launch zcash with this command `./zcashd -debug="asyncrpc"` and check `~/.zcash/testnet3/debug.log` for output beginning with the operation id
+Tip: To enable logging of the z_sendmany command so you can better understand what it's doing, launch zcash with this command `./src/zcashd -debug="asyncrpc"` and check `~/.zcash/testnet3/debug.log` for output beginning with the operation id
 
 After waiting about a minute, you can check to see if the operation has finished and produced a result:
 ```bash
