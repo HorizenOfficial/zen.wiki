@@ -206,7 +206,7 @@ Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be differe
 Let's send this testcoin to your Zcash address.
 
 ```bash
-$ ./zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\": \"48656c6c6f20ceb221\", \"amount\": 1.23}]"
+$ ./src/zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\": \"48656c6c6f20ceb221\", \"amount\": 1.23}]"
 ```
 
 In this case, I'm sending 1.23 TAZ from my UTXO, to my z-addr.  I'm also sending a memo, which currently has to be specified as a hex string -- in this case it represents the string "Hello β!" in UTF-8, but can be any kind of message or raw data you want to include as part of the transaction (see our protocol spec). In the beta, there is also an extra fee of 0.0001 TAZ for the transaction.
@@ -220,7 +220,7 @@ opid-ee858277-870b-4168-bcca-1efe2ceab248
 
 To check if the operation has finished, enter this:
 ```bash
-$ ./zcash-cli z_getoperationstatus
+$ ./src/zcash-cli z_getoperationstatus
 ```
 ```json
 [
@@ -235,7 +235,7 @@ $ ./zcash-cli z_getoperationstatus
 When the operation has finished, you'll see something like this:
 
 ```bash
-$ ./zcash-cli z_getoperationstatus
+$ ./src/zcash-cli z_getoperationstatus
 ```
 ```json
 [
@@ -259,7 +259,7 @@ Once the network has included the transaction in a block (at least one confirmat
 
 To see the transaction which your Zcash address just received:
 ```bash
-$ ./zcash-cli z_listreceivedbyaddress "$ZADDR"
+$ ./src/zcash-cli z_listreceivedbyaddress "$ZADDR"
 ```
 ```json
 [
@@ -273,21 +273,21 @@ $ ./zcash-cli z_listreceivedbyaddress "$ZADDR"
 
 To check the balance of the Zcash address:
 ```bash
-$ ./zcash-cli z_getbalance "$ZADDR"
+$ ./src/zcash-cli z_getbalance "$ZADDR"
 1.23000000
 ```
 
 To check the balance of the transparent address, which started out with 100 TAZ.
 ```bash
-$ ./zcash-cli z_getbalance "$TADDR"
+$ ./src/zcash-cli z_getbalance "$TADDR"
 98.76990000
 ```
 
 If you are a miner and all your mined testcoins reside at address ``$TADDR`` you would have a different balance result for the transparent address.  Currently, in the Beta, when sending TAZ involving coinbase transactions, you can only send to a single z-addr and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77 to the z-addr.  So if the t-addr had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.0001 TAZ for the transaction fee.
 ```bash
-$ ./zcash-cli z_getbalance "$ZADDR"
+$ ./src/zcash-cli z_getbalance "$ZADDR"
 10.00000000
-$ ./zcash-cli z_getbalance "$TADDR"
+$ ./src/zcash-cli z_getbalance "$TADDR"
 89.99990000
 ```
 
@@ -308,7 +308,7 @@ $ FRIEND='tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS
 Let's send 1 TAZ to your friend:
 
 ```bash
-$ ./zcash-cli z_sendmany "$ZADDR" "[{\"amount\": 1, \"address\": \"$FRIEND\"}]"
+$ ./src/zcash-cli z_sendmany "$ZADDR" "[{\"amount\": 1, \"address\": \"$FRIEND\"}]"
 opid-4eafcaf3-b028-40e0-9c29-137da5612f63
 ```
 
@@ -316,7 +316,7 @@ Tip: To enable logging of the z_sendmany command so you can better understand wh
 
 After waiting about a minute, you can check to see if the operation has finished and produced a result:
 ```bash
-$ ./zcash-cli z_getoperationresult
+$ ./src/zcash-cli z_getoperationresult
 ```
 ```json
 [
@@ -334,7 +334,7 @@ $ ./zcash-cli z_getoperationresult
 
 Congratulations, you've sent your friend 1 TAZ.  If your friend checks their balance, they should see the testcoins:
 ```bash
-$ ./zcash-cli z_getbalance $FRIEND
+$ ./src/zcash-cli z_getbalance $FRIEND
 1.00000000
 ```
 
@@ -359,5 +359,5 @@ $ COFFEE='mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi'
 
 You would run this command:
 ```bash
-$ ./zcash-cli z_sendmany "$ZADDR" "[{\"amount\": 1, \"address\": \"$FRIEND1\"}, {\"amount\": 0.5, \"memo\": \"48656c6c6f20ceb221\", \"address\": \"$FRIEND2\"}, {\"amount\": 0.02, \"address\": \"$COFFEE\"}]"
+$ ./src/zcash-cli z_sendmany "$ZADDR" "[{\"amount\": 1, \"address\": \"$FRIEND1\"}, {\"amount\": 0.5, \"memo\": \"48656c6c6f20ceb221\", \"address\": \"$FRIEND2\"}, {\"amount\": 0.02, \"address\": \"$COFFEE\"}]"
 ```
