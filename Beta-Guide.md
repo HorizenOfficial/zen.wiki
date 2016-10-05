@@ -1,6 +1,6 @@
-# Zcash Beta Guide
+# Zcash Beta Guide (for beta 2)
 
-Welcome! This guide is intended to get you running on the Zcash Beta testnet, including build, test, and RPC instructions for sending/receiving testnet currency, a.k.a. "TAZ".
+Welcome! This guide is intended to get you running on the Zcash Beta 2 testnet, including build, test, and RPC instructions for sending/receiving testnet currency, a.k.a. "TAZ".
 
 If you run into snags, please let us know. There's plenty of work needed to make this usable and your input will help us prioritize the worst sharpest edges earlier. For user help, we recommend using our forum:
 
@@ -49,7 +49,7 @@ $ git checkout v1.0.0-beta2
 $ ./zcutil/fetch-params.sh
 ```
 
-This will fetch our Beta 2 proving and verifying keys and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them. 
+This will fetch our Beta 2 proving and verifying keys and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them.
 
 The message printed by ``git checkout`` about a "detached head" is normal and does not indicate a problem.
 
@@ -65,7 +65,7 @@ $ git checkout v1.0.0-beta2
 $ ./zcutil/fetch-params.sh
 ```
 
-Since Beta 1 resets the testnet block chain, you will also need to recursively delete your testnet3 directory, like this:
+Since Beta 2 resets the testnet block chain, you will also need to recursively delete your testnet3 directory, like this:
 ```bash
 $ rm -rf ~/.zcash/testnet3
 ```
@@ -133,13 +133,13 @@ Generate a new t-addr like so:
 
 ```bash
 $ ./src/zcash-cli getnewaddress
-mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ
+tmHvgB85KTpQ9xBkG85PuM7WoNFYgAA9s42
 ```
 
-Let's save that address to a shell variable for readability later:
+The printable form of a t-addr always begins with "t". Let's save that address to a shell variable for readability later:
 
 ```bash
-$ TADDR='mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ'
+$ TADDR='tmHvgB85KTpQ9xBkG85PuM7WoNFYgAA9s42'
 ```
 
 Then visit http://faucet.zeropond.com to get some TAZ, then come back here for the remaining instructions.
