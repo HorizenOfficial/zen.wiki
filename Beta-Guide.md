@@ -153,7 +153,7 @@ First, generate a z-addr:
 
 ```bash
 $ ./src/zcash-cli z_getnewaddress
-tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
+ztbqWB8VDjVER7uLKb4oHp2v54v2a1jKd9o4FY7mdgQ3gDfG8MiZLvdQga8JK3t58yjXGjQHzMzkGUxSguSs6ZzqpgTNiZG
 ```
 
 This is a z-addr that you can give to others in order to receive TAZ privately. The printable form of a z-addr always begins with "z" ("zt" for the testnet).
@@ -161,7 +161,7 @@ This is a z-addr that you can give to others in order to receive TAZ privately. 
 Your `zcashd` wallet stores this address its corresponding secret `z-key`, that is used to spend value sent to the z-addr. It's also used to detect new incoming amounts on the blockchain. A z-addr is pretty large, so it's easy to make mistakes with them. Let's put it in an environment variable to avoid mistakes:
 
 ```bash
-$ ZADDR='tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ'
+$ ZADDR='ztbqWB8VDjVER7uLKb4oHp2v54v2a1jKd9o4FY7mdgQ3gDfG8MiZLvdQga8JK3t58yjXGjQHzMzkGUxSguSs6ZzqpgTNiZG'
 ```
 
 To get a list of all addresses in your wallet for which you have a spending key, run this command:
