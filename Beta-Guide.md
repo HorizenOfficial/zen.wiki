@@ -61,7 +61,7 @@ If you're upgrading from a previous release, try these commands instead:
 $ cd zcash/
 $ make clean
 $ git fetch origin
-$ git checkout master
+$ git checkout v1.0.0-beta2
 $ ./zcutil/fetch-params.sh
 ```
 
