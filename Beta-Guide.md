@@ -18,7 +18,7 @@ Zcash currently only works on Linux. It is also recommended that your hardware h
 
 The interfaces are a commandline client, `zcash-cli` and a Remote Procedure Call (RPC) interface, which is documented here:
 
-https://github.com/zcash/zcash/blob/v1.0.0-beta1/doc/payment-api.md
+https://github.com/zcash/zcash/blob/v1.0.0-beta2/doc/payment-api.md
 
 
 ## Get Started
@@ -45,11 +45,11 @@ Fetch our repository with git and run `fetch-params.sh` like so:
 ```bash
 $ git clone https://github.com/zcash/zcash.git
 $ cd zcash/
-$ git checkout v1.0.0-beta1
+$ git checkout master
 $ ./zcutil/fetch-params.sh
 ```
 
-This will fetch our Beta 1 proving and verifying keys and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them. The keys still use "z9" filenames since they have not changed for the Beta 1 release.
+This will fetch our Beta 2 proving and verifying keys and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them. 
 
 The message printed by ``git checkout`` about a "detached head" is normal and does not indicate a problem.
 
@@ -61,7 +61,7 @@ If you're upgrading from a previous release, try these commands instead:
 $ cd zcash/
 $ make clean
 $ git fetch origin
-$ git checkout v1.0.0-beta1
+$ git checkout master
 $ ./zcutil/fetch-params.sh
 ```
 
@@ -123,6 +123,8 @@ $ ./src/zcash-cli getinfo
 
 **NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send TAZ testcoins between `t-addr` addresses, but we do not support and do not recommend you use the 'Accounts' feature which has been deprecated in ``bitcoind``.
 
+**NOTE**: The main test network node at betatestnet.z.cash is also accessible via Tor hidden service at zctestseie6wxgio.onion.
+
 ## Getting Testcoins
 
 You need some TAZ! You can mine it, but you'd probably be better off just asking us for some or getting it from the faucet (see below). TAZ testcoins don't have any value. Be prepared for the testnet to be reset which will cause you to lose your TAZ.
@@ -154,9 +156,9 @@ $ ./src/zcash-cli z_getnewaddress
 tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ
 ```
 
-This is a z-addr that you can give to others in order to receive TAZ privately. Note that testnet z-addrs all begin with "tn".
+This is a z-addr that you can give to others in order to receive TAZ privately. The printable form of a z-addr always begins with "z" ("zt" for the testnet).
 
-Your `zcashd` wallet stores this address its corresponding secret `zkey`, that is used to spend value sent to the z-addr. It's also used to detect new incoming amounts on the blockchain. A z-addr is pretty large, so it's easy to make mistakes with them. Let's put it in an environment variable to avoid mistakes:
+Your `zcashd` wallet stores this address its corresponding secret `z-key`, that is used to spend value sent to the z-addr. It's also used to detect new incoming amounts on the blockchain. A z-addr is pretty large, so it's easy to make mistakes with them. Let's put it in an environment variable to avoid mistakes:
 
 ```bash
 $ ZADDR='tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ'
@@ -171,8 +173,8 @@ $ ./src/zcash-cli z_listaddresses
 You should see something like:
 ```json
 [
-    "tnbT7pegqpFDaM7hjgiUepBTEdj2BpDEc9kNrTC1zG49h4FcZAESQJSfBdfkxndv5WTew3J2dps43w3kMdiVc6gsToUURAb",
-    "tndBnD6TeWGLhWUEEJKmC412NATRdnjUsrS8WqcxwUTp2vLtnXXPrbggrkp9DQbZYCYNdvPpBbz4HC2X71uDVQJMnCsSGXZ"
+    "zta6qngiR3U7HxYopyTWkaDLwYBd83D5MT7Jb9gpgTzPLMZytzRbtdPP1Syv4RvRgHeoZrJWSask3DyfwXG9DGPMWMvX7aC",
+    "ztbqWB8VDjVER7uLKb4oHp2v54v2a1jKd9o4FY7mdgQ3gDfG8MiZLvdQga8JK3t58yjXGjQHzMzkGUxSguSs6ZzqpgTNiZG"
 ]
 ```
 
@@ -191,7 +193,7 @@ You should see something like:
     {
         "txid" : "2f977b5d7c85e38b280acdfbdd294bf535d581e9847467148bd8320702448efa",
         "vout" : 0,
-        "address" : "mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ",
+        "address" : "tmHvgB85KTpQ9xBkG85PuM7WoNFYgAA9s42",
         "account" : "",
         "scriptPubKey" : "2102e4d695cb3426d1251f6d0c885c6fd49bf7c6e37204287b954ba8af8622f6b638ac",
         "amount" : 10.00000000,
@@ -201,7 +203,7 @@ You should see something like:
 ]
 ```
 
-Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be different.  You can see the transparent address which you received (or mined) TAZ at.  In this example, it is ``mojH91FkurYJzQyYEVFRBYxTNbsUpPkJEQ`` which we created and saved in ``$TADDR``.
+Notice that this particular "UTXO" has a value of 10 TAZ -- yours may be different.  You can see the transparent address which you received (or mined) TAZ at.  In this example, it is ``tmHvgB85KTpQ9xBkG85PuM7WoNFYgAA9s42`` which we created and saved in ``$TADDR``.
 
 Let's send this testcoin to your Zcash address.
 
@@ -299,10 +301,10 @@ Once you've "protected" your testcoins -- you have a `note` representing value s
 
 Let's say you want to spend these notes and it just so happens you owe your friend for pizza.
 
-Your friend's Zcash address is: `tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg`. Let's save that address to a shell variable for readability:
+Your friend's Zcash address is: `ztcDe8krwEt1ozWmGZhBDWrcUfmK3Ue5D5z1f6u2EZLLCjQq7mBRkaAPb45FUH4Tca91rF4R1vf983ukR71kHyXeED4quGV`. Let's save that address to a shell variable for readability:
 
 ```bash
-$ FRIEND='tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg'
+$ FRIEND='ztcDe8krwEt1ozWmGZhBDWrcUfmK3Ue5D5z1f6u2EZLLCjQq7mBRkaAPb45FUH4Tca91rF4R1vf983ukR71kHyXeED4quGV'
 ```
 
 Let's send 1 TAZ to your friend:
@@ -344,17 +346,17 @@ What if you want to send protected funds to several people at the same?  You can
 
 For example, let's say you want to send 1 TAZ to your friend at this address:
 ```bash
-$ FRIEND1='tndZvAiqN1f86P5fBGx97kpimmJi7FeETnd5vQQDYMQ6ZS6TmvzGGFDfmEm6Ndmx1nwsDS3wDAeT8kypqDU6goqABbfy8dg'
+$ FRIEND1='ztcDe8krwEt1ozWmGZhBDWrcUfmK3Ue5D5z1f6u2EZLLCjQq7mBRkaAPb45FUH4Tca91rF4R1vf983ukR71kHyXeED4quGV'
 ```
 
 You have another friend who is owed 0.5 TAZ at this address:
 ```bash
-$ FRIEND2='tnsxrNSa1kU67Rq4ay5uCkUpJasXnauLUpWpxjpnfYCHi1gg5rKB7bCG1rwE1T7VR8JDRq9KaySaQVQs7GiFRe8KSBoghFz'
+$ FRIEND2='ztrcaLUbaygyq3GAgFpwJWWi1VL8iouBE7skhSKbMk8XMK13RgWLbv8yqgFP76Q11uVN4e9oPjTGPnLnhAFu2opoUk8WtZZ'
 ```
 
 Finally, you want to tip 0.02 TAZ to the baristas at your local coffee shop, who use this transparent address:
 ```bash
-$ COFFEE='mpFU23ZrUUAbwtPgQfKKmmuTcju9thcJKi'
+$ COFFEE='tmJSs4APR2S2SufAQJFTowLTocPaMDA3eu4'
 ```
 
 You would run this command:
