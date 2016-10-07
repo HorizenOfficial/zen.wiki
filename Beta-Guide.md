@@ -178,7 +178,7 @@ You should see something like:
 ]
 ```
 
-*There is currently a known issue with the wallet in which value from newly imported keys may not display.* If you are encountering problems with the wallet, try stopping and restarting your node with the ``-reindex`` flag, as in the following command:
+**NOTE:** *There is currently a known issue with the wallet in which value from newly imported keys may not display.* If you are encountering problems with the wallet, try stopping and restarting your node with the ``-reindex`` flag, as in the following command:
 ```bash
 $ ./src/zcashd -reindex
 ```
