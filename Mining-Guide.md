@@ -52,7 +52,7 @@ Congratulations! You are now mining on the testnet.
 
 ### Spending Mining Rewards
 
-Coins are initially mined into a transparent address (t_addr), but can only be spent in a private transaction to a z-addr. Refer to our [Beta Guide](https://github.com/zcash/zcash/wiki/Beta-Guide) for instructions on how to use the `z_sendmany` command to send coins from a t-addr to a z-addr. You will need at least 4GB of RAM for this operation.
+Coins are mined into a t_addr (transparent address), but can only be spent in a private transaction to a z-addr. Refer to our [Beta Guide](https://github.com/zcash/zcash/wiki/Beta-Guide) for instructions on how to use the `z_sendmany` command to send coins from a t-addr to a z-addr. You will need at least 4GB of RAM for this operation.
 
 ## Modifications
 
