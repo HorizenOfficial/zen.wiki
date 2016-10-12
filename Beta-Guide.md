@@ -10,7 +10,7 @@ https://forum.z.cash/
 
 **Currency:** Zcash testnet currency is called _TAZ_. It has no value. The testnet is frequently reset, so you'll lose any TAZ each time.
 
-**Addresses:** Zcash has two kinds of address: a _z-addr_ is a fully private address that uses the zero-knowledge proving system to protect transaction and balance privacy. A _t-addr_ (aka "transparent address") is similar to a Bitcoin address.
+**Addresses:** Zcash has two kinds of address: a _z-addr_ is a fully private address that uses the zero-knowledge proving system to shield a transaction and balance privacy. A _t-addr_ (aka "transparent address") is similar to a Bitcoin address.
 
 ## Requirements
 
@@ -145,7 +145,7 @@ $ TADDR='tmHvgB85KTpQ9xBkG85PuM7WoNFYgAA9s42'
 Then visit http://faucet.zeropond.com to get some TAZ, then come back here for the remaining instructions.
 
 
-## Protecting your Testcoins
+## Shielding your Testcoins
 
 Your TAZ are currently stored in a t-addr, so let's make them private by sending them to a z-addr!
 
@@ -183,7 +183,7 @@ You should see something like:
 $ ./src/zcashd -reindex
 ```
 
-In order to send your TAZ from your t-addr to your z-addr, a process we sometimes call "protecting", we'll use the ``z_sendmany`` command.
+In order to send your TAZ from your t-addr to your z-addr, a process we sometimes call "shielding", we'll use the ``z_sendmany`` command.
 
 First run this command to see your unspent testcoins:
 
@@ -300,9 +300,9 @@ $ ./src/zcash-cli z_getbalance "$TADDR"
 
 
 
-# Sending Protected Value
+# Sending Shielded Value
 
-Once you've "protected" your testcoins -- you have a `note` representing value stored at your z-addr.
+Once you've "shielded" your testcoins -- you have a `note` representing value stored at your z-addr.
 
 Let's say you want to spend these notes and it just so happens you owe your friend for pizza.
 
@@ -347,7 +347,7 @@ $ ./src/zcash-cli z_getbalance $FRIEND
 
 # Sending to multiple recipients
 
-What if you want to send protected funds to several people at the same?  You can use `z_sendmany` to do this, and if the recipient has a transparent address, they will receive their funds unprotected.
+What if you want to send shielded funds to several people at the same?  You can use `z_sendmany` to do this, and if the recipient has a transparent address, they will receive their funds unshielded.
 
 For example, let's say you want to send 1 TAZ to your friend at this address:
 ```bash
