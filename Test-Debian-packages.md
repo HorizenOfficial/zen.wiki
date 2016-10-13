@@ -18,7 +18,7 @@ Add the repository to your sources:
 
     sudo echo "deb https://apt-test.z.cash/ jessie main" > /etc/apt/sources.list.d/zcash-test.list
 
-Finally, update your sources and install Zcash:
+Finally, update the cache of sources and install Zcash:
 
     apt-get update && apt-get install zcash
 
