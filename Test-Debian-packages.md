@@ -1,0 +1,23 @@
+# Zcash Debian packages (testing)
+
+Zcash Company operates a package repository which we use for testing. If you'd like to help us test out the binary packages, you can try setting it up and installing Zcash from there. These should not be regarded as trustworthy packages and are not using the secure build, distribution and signing key protection mechanisms which will be used for the 1.0.0 release. They should work reliably on Debian jessie and Ubuntu xenial.
+
+First install the following package so you can talk to our repository using HTTPS:
+
+    sudo apt-get install apt-transport-https
+
+Next add the Zcash test signing key to apt's trusted keyring:
+
+    wget -qO - https://apt-test.z.cash/zcash-testing.asc | sudo apt-key add -
+
+Note: Please don't upload this key to keyservers. It is not our official master signing key.
+
+Add the repository to your sources:
+
+    sudo echo "deb https://apt-test.z.cash/ jessie main" > /etc/apt/sources.list.d/zcash-test.list
+
+Finally, update your sources and install Zcash:
+
+    apt-get update && apt-get install zcash
+
+Finally you can run `zcash-fetch-params` to fetch the zero-knowledge parameters, and set up `~/.zcash/zcash.conf` before running Zcash as your user.
