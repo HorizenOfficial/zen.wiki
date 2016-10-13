@@ -1,6 +1,6 @@
 # Zcash Debian packages (testing)
 
-Zcash Company operates a package repository which we are using for testing. If you'd like to try out the binary packages, you can set it up and install Zcash from there.
+Zcash Company operates a package repository which we use for testing. If you'd like to try out the binary packages, you can set it up on your system and install Zcash from there.
 
 These should _not_ be regarded as trustworthy packages and are not using the secure build, distribution and signing key protection mechanisms which will be used for the 1.0.0 release. However, they should work reliably on Debian jessie and Ubuntu xenial.
 
