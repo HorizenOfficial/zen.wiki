@@ -7,7 +7,7 @@ Here are some conventions we use with the issue tracker:
 Feature Selection
 =================
 
-Note that our [[Home#Design Goals]] weigh feature changes (which aren't in
+Note that our design goals weigh feature changes (which aren't in
 upstream Bitcoin) as very costly.
 
 * `in 1.0`_ - These are changes we are committed to.
