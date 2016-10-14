@@ -1,6 +1,6 @@
 # Caution
 
-These benchmarks are out-of-date. Please see https://speed.z.cash instead.
+These benchmarks are (very) out-of-date. Please see https://speed.z.cash instead.
 
 # Verification time
 
