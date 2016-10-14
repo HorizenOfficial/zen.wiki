@@ -1,3 +1,7 @@
+# Caution
+
+These benchmarks are out-of-date. Please see https://speed.z.cash instead.
+
 # Verification time
 
 Verifying a Pour on my system:
