@@ -40,21 +40,16 @@ Workflow
 Releases
 ========
 
-Zcash alpha release tags take the following form:
+Starting from Zcash v1.0.0-beta1, Zcash version numbers and release tags take one of the following forms:
 
 ::
 
-    zc.<UPSTREAM TAG>.z<N>
+    v<X>.<Y>.<Z>-beta<N>
+    v<X>.<Y>.<Z>-rc<N>
+    v<X>.<Y>.<Z>
+    v<X>.<Y>.<Z>-<N>
 
-The parts are:
-
-``<UPSTREAM TAG>``
-  The upstream Bitcoin version number, e.g. ``v0.11.2``.
-
-``<N>``
-  The Zcash revision. This number resets to zero every time ``<UPSTREAM TAG>`` changes, and increments with each new Zcash release upon the same ``<UPSTREAM TAG>``.
-
-This scheme is set to change for the beta and post-launch releases.
+Alpha releases used a different convention: v0.11.2.z<N> (because Zcash was forked from Bitcoin v0.11.2).
 
 
 Commit messages
