@@ -10,13 +10,13 @@ Code Management
 ===============
 
 We achieve our design goals primarily through this codebase as a
-reference implementation. This repository is a fork of `bitcoin core`_
+reference implementation. This repository is a fork of `Bitcoin Core`_
 and our implementation is a set of git commits on top of upstream
-Bitcoin releases. This implements the `Zerocash protocol`_ and a few
+Bitcoin releases. This implements the `Zcash protocol`_ and a few
 other distinct features.
 
-.. _`bitcoin core`: https://github.com/bitcoin/bitcoin
-.. _`Zerocash protocol`: https://zerocash-project.org
+.. _`Bitcoin Core`: https://github.com/bitcoin/bitcoin
+.. _`Zcash protocol`: https://github.com/zcash/zips/blob/master/protocol/protocol.pdf
 
 Zkbot
 -----
