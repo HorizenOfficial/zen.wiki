@@ -2,8 +2,6 @@
  Development
 =============
 
-Make sure to read our [[Home#Background]] and [[Home#Design Goals]].
-
 .. contents::
 
 Code Management
