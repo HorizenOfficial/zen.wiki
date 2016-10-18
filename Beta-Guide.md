@@ -127,7 +127,7 @@ You should be able to use the RPC after it finishes loading. Here's a quick way 
 $ ./src/zcash-cli getinfo
 ```
 
-**NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send TAZ testcoins between `t-addr` addresses, but we do not support and do not recommend you use the 'Accounts' feature which has been deprecated in ``bitcoind``.
+**NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send TAZ testcoins between `t-addr` addresses. We do not support the 'Accounts' feature (which has also been deprecated in ``bitcoind``) — only the empty string ``""`` can be used as an account name.
 
 **NOTE**: The main test network node at betatestnet.z.cash is also accessible via Tor hidden service at zctestseie6wxgio.onion.
 
