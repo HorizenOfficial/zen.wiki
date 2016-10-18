@@ -6,9 +6,11 @@ First install the following dependency so you can talk to our repository using H
 
     sudo apt-get install apt-transport-https
 
-Next add the Zcash test signing key to apt's trusted keyring:
+Next add the Zcash master signing key to apt's trusted keyring:
 
     wget -qO - https://apt.z.cash/zcash.asc | sudo apt-key add -
+
+Fingerprint: F1E2 1403 7E94 E950 BA85 77B2 63C4 A216 9C1B 2FA2
 
 Add the repository to your sources:
 
