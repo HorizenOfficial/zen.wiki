@@ -1,6 +1,6 @@
-# Zcash Beta Guide (for beta 2)
+# Zcash Beta Guide (for rc1)
 
-Welcome! This guide is intended to get you running on the Zcash Beta 2 testnet, including build, test, and RPC instructions for sending/receiving testnet currency, a.k.a. "TAZ".
+Welcome! This guide is intended to get you running on the Zcash rc1 testnet, including build, test, and RPC instructions for sending/receiving testnet currency, a.k.a. "TAZ".
 
 If you run into snags, please let us know. There's plenty of work needed to make this usable and your input will help us prioritize the worst sharpest edges earlier. For user help, we recommend using our forum:
 
@@ -18,7 +18,7 @@ Zcash currently only works on Linux. It is also recommended that your hardware h
 
 The interfaces are a commandline client, `zcash-cli` and a Remote Procedure Call (RPC) interface, which is documented here:
 
-https://github.com/zcash/zcash/blob/v1.0.0-beta2/doc/payment-api.md
+https://github.com/zcash/zcash/blob/v1.0.0-rc1/doc/payment-api.md
 
 
 ## Get Started
@@ -45,11 +45,11 @@ Fetch our repository with git and run `fetch-params.sh` like so:
 ```bash
 $ git clone https://github.com/zcash/zcash.git
 $ cd zcash/
-$ git checkout v1.0.0-beta2
+$ git checkout v1.0.0-rc1
 $ ./zcutil/fetch-params.sh
 ```
 
-This will fetch our Beta 2 proving and verifying keys and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them.
+This will fetch our Beta 2 proving and verifying keys (these keys have not changed for rc1), and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them.
 
 The message printed by ``git checkout`` about a "detached head" is normal and does not indicate a problem.
 
@@ -61,11 +61,11 @@ If you're upgrading from a previous release, try these commands instead:
 $ cd zcash/
 $ make clean
 $ git fetch origin
-$ git checkout v1.0.0-beta2
+$ git checkout v1.0.0-rc1
 $ ./zcutil/fetch-params.sh
 ```
 
-Since Beta 2 resets the testnet block chain, you will also need to recursively delete your testnet3 directory, like this:
+The rc1 release does not reset the testnet block chain, but the beta 2 release did. If you are upgrading from a release before beta 2, you will also need to recursively delete your testnet3 directory, like this:
 ```bash
 $ rm -rf ~/.zcash/testnet3
 ```
@@ -113,6 +113,12 @@ Now, run the daemon!
 
 ```bash
 $ ./src/zcashd -daemon
+```
+
+If you are upgrading from a previous release, you'll need to use the ``-reindex`` option on the first run:
+
+```bash
+$ ./src/zcashd -daemon -reindex
 ```
 
 You should be able to use the RPC after it finishes loading. Here's a quick way to test:
@@ -216,7 +222,7 @@ Let's send this testcoin to your Zcash address.
 $ ./src/zcash-cli z_sendmany "$TADDR" "[{\"address\": \"$ZADDR\", \"memo\": \"48656c6c6f20ceb221\", \"amount\": 1.23}]"
 ```
 
-In this case, I'm sending 1.23 TAZ from my UTXO, to my z-addr.  I'm also sending a memo, which currently has to be specified as a hex string -- in this case it represents the string "Hello β!" in UTF-8, but can be any kind of message or raw data you want to include as part of the transaction (see our protocol spec). In the beta, there is also an extra fee of 0.0001 TAZ for the transaction.
+In this case, I'm sending 1.23 TAZ from my UTXO, to my z-addr.  I'm also sending a memo, which currently has to be specified as a hex string -- in this case it represents the string "Hello β!" in UTF-8, but can be any kind of message or raw data you want to include as part of the transaction (see our protocol spec). There is also an extra fee of 0.0001 TAZ for the transaction.
 
 When creating a transaction involving private Zcash addresses, the operation involves complex calculations (called a **JoinSplit**) which might take a minute or two depending on your hardware. It is producing a zero-knowledge proof.
 
@@ -290,7 +296,7 @@ $ ./src/zcash-cli z_getbalance "$TADDR"
 98.76990000
 ```
 
-If you are a miner and all your mined testcoins reside at address ``$TADDR`` you would have a different balance result for the transparent address.  Currently, in the Beta, when sending TAZ involving coinbase transactions, you can only send to a single z-addr and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77 to the z-addr.  So if the t-addr had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.0001 TAZ for the transaction fee.
+If you are a miner and all your mined testcoins reside at address ``$TADDR`` you would have a different balance result for the transparent address.  Currently, when sending TAZ involving coinbase transactions, you can only send to a single z-addr and any change is also sent to that address.  If the `z_sendmany` command  picked the UTXO shown above with 10 TAZ, it would consume the entire UTXO sending both the amount 1.23 and change of 8.77 to the z-addr.  So if the t-addr had started with a balance of 100 TAZ, it would be reduced by 10 TAZ and then a further 0.0001 TAZ for the transaction fee.
 ```bash
 $ ./src/zcash-cli z_getbalance "$ZADDR"
 10.00000000
