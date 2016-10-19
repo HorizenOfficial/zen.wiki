@@ -72,6 +72,8 @@ $ rm -rf ~/.zcash/testnet3
 
 It is not necessary to delete the ``~/.zcash-params`` directory.
 
+**NOTE:** This release also makes a change to the local block index format that will cause all upgraded nodes to fail to start (because they can’t parse the old block index format). As the error message will say, please start up your node once with the reindex flag after upgrading (ie. `./src/zcashd -reindex` ) to resolve this issue.
+
 ## Compiling
 
 Ensure you have successfully installed all system package dependencies as described above. Then run the build, e.g.:
