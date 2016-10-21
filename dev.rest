@@ -27,7 +27,7 @@ If you're on our team, you can do ``@zkbot <command>`` to tell zkbot to do thing
 * ``try`` this will test the merge and nothing else.
 * ``rollup`` this is like ``r+`` but for insignificant changes. Use this when we want to test a bunch of merges at once to save buildbot time.
 
-More instructions are found here: http://ci.leastauthority.com:12477/
+More instructions are found here: http://ci.z.cash:12477/
 
 Workflow
 --------
