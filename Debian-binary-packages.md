@@ -1,5 +1,3 @@
-# Zcash Debian packages
-
 Zcash Company operates a package repository for Debian-based distributions. If you'd like to try out the binary packages, you can set it up on your system and install Zcash from there.
 
 First install the following dependency so you can talk to our repository using HTTPS:
