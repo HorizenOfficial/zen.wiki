@@ -18,6 +18,6 @@ Add the repository to your sources:
 
 Finally, update the cache of sources and install Zcash:
 
-    apt-get update && apt-get install zcash
+    sudo apt-get update && sudo apt-get install zcash
 
-Finally you can run `zcash-fetch-params` to fetch the zero-knowledge parameters, and set up `~/.zcash/zcash.conf` before running Zcash as your user, as documented in the [Beta Guide](https://github.com/zcash/zcash/wiki/Beta-Guide).
+Lastly you can run `zcash-fetch-params` to fetch the zero-knowledge parameters, and set up `~/.zcash/zcash.conf` before running Zcash as your local user, as documented in the [Beta Guide](https://github.com/zcash/zcash/wiki/Beta-Guide).
