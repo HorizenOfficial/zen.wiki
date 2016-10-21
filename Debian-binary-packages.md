@@ -14,7 +14,7 @@ Fingerprint: F1E2 1403 7E94 E950 BA85 77B2 63C4 A216 9C1B 2FA2
 
 Add the repository to your sources:
 
-    sudo echo "deb https://apt.z.cash/ jessie main" > /etc/apt/sources.list.d/zcash.list
+    echo "deb https://apt.z.cash/ jessie main" | sudo tee /etc/apt/sources.list.d/zcash.list
 
 Finally, update the cache of sources and install Zcash:
 
