@@ -63,7 +63,7 @@ Continuous Integration
 
 Watch the `Buildbot`_. Because the Buildbot is watching you.
 
-.. _`Buildbot`: http://ci.leastauthority.com:8010/
+.. _`Buildbot`: https://ci.z.cash/
 
 Misc Notes
 ==========
