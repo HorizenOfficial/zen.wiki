@@ -108,7 +108,7 @@ Create the ``~/.zcash`` directory using ``mkdir -p ~/.zcash``. Then place a conf
 
 ```ini
 testnet=1
-addnode=betatestnet.z.cash
+addnode=testnet.z.cash
 rpcuser=username
 rpcpassword=password
 ```
