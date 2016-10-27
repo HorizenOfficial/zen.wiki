@@ -1,6 +1,6 @@
-# Zcash Beta Guide (for rc2)
+# Zcash Beta Guide (for rc4)
 
-Welcome! This guide is intended to get you running on the Zcash rc2 testnet, including build, test, and RPC instructions for sending/receiving testnet currency, a.k.a. "TAZ".
+Welcome! This guide is intended to get you running on the Zcash rc4 testnet, including build, test, and RPC instructions for sending/receiving testnet currency, a.k.a. "TAZ".
 
 If you run into snags, please let us know. There's plenty of work needed to make this usable and your input will help us prioritize the worst sharpest edges earlier. For user help, we recommend using our forum:
 
@@ -18,7 +18,7 @@ Zcash currently only works on Linux. It is also recommended that your hardware h
 
 The interfaces are a commandline client, `zcash-cli` and a Remote Procedure Call (RPC) interface, which is documented here:
 
-https://github.com/zcash/zcash/blob/v1.0.0-rc2/doc/payment-api.md
+https://github.com/zcash/zcash/blob/v1.0.0-rc4/doc/payment-api.md
 
 
 ## Security
@@ -51,11 +51,11 @@ Fetch our repository with git and run `fetch-params.sh` like so:
 ```bash
 $ git clone https://github.com/zcash/zcash.git
 $ cd zcash/
-$ git checkout v1.0.0-rc2
+$ git checkout v1.0.0-rc4
 $ ./zcutil/fetch-params.sh
 ```
 
-This will fetch our Beta 2 proving and verifying keys (these keys have not changed for rc2), and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them.
+This will fetch our Sprout proving and verifying keys (the final ones created in the [Parameter Generation Ceremony](https://github.com/zcash/mpc)), and place them into `~/.zcash-params/`. These keys are just under 911MB in size, so it may take some time to download them.
 
 The message printed by ``git checkout`` about a "detached head" is normal and does not indicate a problem.
 
@@ -67,16 +67,14 @@ If you're upgrading from a previous release, try these commands instead:
 $ cd zcash/
 $ make clean
 $ git fetch origin
-$ git checkout v1.0.0-rc2
+$ git checkout v1.0.0-rc4
 $ ./zcutil/fetch-params.sh
 ```
 
-The rc2 release resets the testnet block chain, so you will also need to recursively delete your testnet3 directory, like this:
+The rc4 release resets the testnet block chain, so you will also need to recursively delete your testnet3 directory, like this:
 ```bash
 $ rm -rf ~/.zcash/testnet3
 ```
-
-It is not necessary to delete the ``~/.zcash-params`` directory.
 
 ## Compiling
 
@@ -115,17 +113,13 @@ rpcuser=username
 rpcpassword=password
 ```
 
-Now, run the daemon!
+Now, run zcashd!
 
 ```bash
-$ ./src/zcashd -daemon
+$ ./src/zcashd
 ```
 
-If you are upgrading from a previous release, you'll need to use the ``-reindex`` option on the first run:
-
-```bash
-$ ./src/zcashd -daemon -reindex
-```
+To run it in the background (without the node metrics screen that is normally displayed) use ``./src/zcashd --daemon``.
 
 You should be able to use the RPC after it finishes loading. Here's a quick way to test:
 
