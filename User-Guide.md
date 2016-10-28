@@ -16,7 +16,7 @@ git checkout v1.0.0
 ./zcutil/build.sh -j$(nproc)
 ```
 
-Also make sure that your ``~/.zcash`` directory contains only ``zcash.conf``.
+Also make sure that your ``~/.zcash`` directory contains only ``zcash.conf`` to start with.
 
 ## A quick note about terminology
 
