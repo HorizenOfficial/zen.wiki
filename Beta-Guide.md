@@ -26,7 +26,9 @@ https://github.com/zcash/zcash/blob/v1.0.0-rc4/doc/payment-api.md
 ## Security
 
 Before installing, upgrading, or running zcash, ensure you have checked
-for any security issues. Please See *Security Resources* below.
+for any security issues. Please See our Security page:
+
+https://z.cash/support/security.html
 
 
 ## Get Started
@@ -378,12 +380,7 @@ $ ./src/zcash-cli z_sendmany "$ZADDR" "[{\"amount\": 1, \"address\": \"$FRIEND1\
 ```
 
 
-# Security Resources
-
-The Zcash Company will announce any breaking security issues on their
-website: https://z.cash
-
-## Known Security Issues
+# Security Issues
 
 Each release contains a `./doc/security-warnings.md` document describing
 security issues known to affect that release. You can find the most
@@ -391,25 +388,8 @@ recent version of this document here:
 
 https://github.com/zcash/zcash/blob/master/doc/security-warnings.md
 
-Note that this link points to the "in development" version of the file,
-so it may have more recent findings than the version released with
-your software. (It *might* also have issues that are *only* relevant
-for the upcoming release which don't affect the current release or
-older software.)
+Please also see our security page for recent notifications and other
+resources:
 
-## What if Zcash Company gets hacked?
+https://z.cash/support/security.html
 
-In the event the Zcash Company website is down or hacked, please also
-check these twitter handles: [@ZcashCo](https://twitter.com/ZcashCo),
-[@zooko](https://twitter.com/zooko), and
-[@least_nathan](https://twitter.com/least_nathan).
-
-The Zcash protocol has an _alert system_ and currently a small set
-of people working for the Zcash Company control the keys to issue
-alerts. These will be sent to all nodes.
-
-## What if Zcash Company turns evil?
-
-Is we are sufficiently hacked, or we collectively turn evil, the above
-resources will not be sufficient to protect you. Please also check other
-community resources unrelated to the Zcash Company.
