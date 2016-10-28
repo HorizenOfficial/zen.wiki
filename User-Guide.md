@@ -110,7 +110,7 @@ $ ./src/zcash-cli getinfo
 
 **NOTE**: If you are familiar with bitcoind's RPC interface, you can use many of those calls to send TAZ testcoins between `t-addr` addresses. We do not support the 'Accounts' feature (which has also been deprecated in ``bitcoind``) — only the empty string ``""`` can be used as an account name.
 
-**NOTE**: The main test network node at betatestnet.z.cash is also accessible via Tor hidden service at zctestseie6wxgio.onion.
+**NOTE**: The main network node at mainnet.z.cash is also accessible via Tor hidden service at zcmaintvsivr7pcn.onion.
 
 ## Using Zcash
 
