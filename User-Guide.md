@@ -6,6 +6,16 @@ Welcome! This guide is intended to get you running on the official Zcash network
 
 Please let us know if you run into snags. We plan to make it less memory/CPU intensive and support more architectures and operating systems in the future.
 
+## Upgrading?
+
+If you were playing with our alpha/beta/rc testnets, ensure that your `~/.zcash/zcash.conf` does not contain `testnet=1`. If you're on a Debian-based distribution, you can follow the [Debian instructions](https://github.com/zcash/zcash/wiki/Debian-binary-packages) to install zcash on your system. Otherwise, you can update your local snapshot of our code:
+
+```
+git checkout v1.0.0
+./zcutil/fetch-params.sh
+./zcutil/build.sh -j$(nproc)
+```
+
 ## A quick note about terminology
 
 Zcash supports two different kinds of addresses, a _z-addr_ (which begins with a **z**) is an address that uses zero-knowledge proofs and other cryptography to protect user privacy. There are also _t-addrs_ (which begin with a **t**) that are similar to Bitcoin's addresses.
@@ -21,7 +31,6 @@ Currently, you will need:
 The interfaces are a commandline client (`zcash-cli`) and a Remote Procedure Call (RPC) interface, which is documented here:
 
 https://github.com/zcash/zcash/blob/v1.0.0-rc4/doc/payment-api.md
-
 
 ## Security
 
