@@ -21,6 +21,7 @@ rpcuser=username
 rpcpassword=password
 gen=1
 ```
+We strongly recommend that you use a random password to avoid potential security issues with access to the RPC interface.
 
 By default, `zcashd` uses one thread for mining. To use a defined number of threads (e.g. 2), add the following to your `zcash.conf`:
 
