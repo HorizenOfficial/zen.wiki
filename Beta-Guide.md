@@ -1,3 +1,5 @@
+**NOTE:** Since our launch, for the 1.0.0 release and later, please see our [[1.0-user-guide]].
+
 # Zcash Beta Guide (for rc4)
 
 Welcome! This guide is intended to get you running on the Zcash rc4 testnet, including build, test, and RPC instructions for sending/receiving testnet currency, a.k.a. "TAZ".
