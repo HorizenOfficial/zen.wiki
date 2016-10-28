@@ -1,6 +1,6 @@
 # Zcash Mining Guide
 
-Welcome! This guide is intended to get you mining testnet currency, a.k.a. "TAZ", on the Zcash Beta testnet. The unit for mining is Sol/s (Solutions per second).
+Welcome! This guide is intended to get you mining Zcash, a.k.a. "ZEC", on the Zcash mainnet. The unit for mining is Sol/s (Solutions per second).
 
 If you run into snags, please let us know. There's plenty of work needed to make this usable and your input will help us prioritize the worst sharpest edges earlier. For user help, we recommend using our forum:
 
@@ -8,15 +8,15 @@ https://forum.z.cash/
 
 ## Setup
 
-First, you need to set up your local Zcash node. Follow the [Beta Guide](Beta-Guide) up to the end of the section "Compiling", then come back here. (You can also do the "Testing" section if you want!)
+First, you need to set up your local Zcash node. Follow the [1.0 User Guide](1.0 User Guide) up to the end of the section "Compiling", then come back here. (You can also do the "Testing" section if you want!)
 
 ## Configuration
 
 Create the ``~/.zcash`` directory using ``mkdir -p ~/.zcash``. Then place a configuration file at `~/.zcash/zcash.conf` with the following contents:
 
 ```ini
-testnet=1
-addnode=betatestnet.z.cash
+mainnet=1
+addnode=mainnet.z.cash
 rpcuser=username
 rpcpassword=password
 gen=1
@@ -42,17 +42,17 @@ Now, run the daemon!
 $ ./src/zcashd -daemon
 ```
 
-You should see the following output in the debug log (`~/.zcash/testnet3/debug.log`):
+You should see the following output in the debug log (`~/.zcash/mainnet/debug.log`):
 
 ```bash
 Zcash Miner started
 ```
 
-Congratulations! You are now mining on the testnet.
+Congratulations! You are now mining on the mainnet.
 
 ### Spending Mining Rewards
 
-Coins are mined into a t-addr (transparent address), but can only be spent to a z-addr (shielded address). Refer to our [Beta Guide](https://github.com/zcash/zcash/wiki/Beta-Guide) for instructions on how to use the `z_sendmany` command to send coins from a t-addr to a z-addr. You will need at least 4GB of RAM for this operation.
+Coins are mined into a t-addr (transparent address), but can only be spent to a z-addr (shielded address). Refer to our [1.0 User Guide](https://github.com/zcash/zcash/wiki/1.0-User-Guide) for instructions on how to use the `z_sendmany` command to send coins from a t-addr to a z-addr. You will need at least 4GB of RAM for this operation.
 
 ## Modifications
 
