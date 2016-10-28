@@ -12,7 +12,7 @@ First, you need to set up your local Zcash node. Follow the [1.0 User Guide](1.0
 
 ## Configuration
 
-Configure your node as per [[1.0-User-Guide#configuration]].
+Configure your node as per [[1.0-User-Guide#configuration]], including the section [Enabling CPU Mining](https://github.com/zcash/zcash/wiki/1.0-User-Guide#enabling-cpu-mining).
 
 ## Mining
 
