@@ -12,7 +12,7 @@ First, you need to set up your local Zcash node. Follow the [1.0 User Guide](1.0
 
 ## Configuration
 
-Configure your node as per [[1.0-User-Guide#Configuration]].
+Configure your node as per [[1.0-User-Guide#configuration]].
 
 ## Mining
 
