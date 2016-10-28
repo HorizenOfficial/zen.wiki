@@ -37,13 +37,18 @@ genproclimit=-1
 
 ## Mining
 
-Now, run the daemon!
+Now, start Mining!
+```bash
+$ ./src/zcashd 
+```
+
+To run it in the background (without the node metrics screen that is normally displayed):
 
 ```bash
 $ ./src/zcashd -daemon
 ```
 
-You should see the following output in the debug log (`~/.zcash/mainnet/debug.log`):
+You should see the following output in the debug log (`~/.zcash/debug.log`):
 
 ```bash
 Zcash Miner started
