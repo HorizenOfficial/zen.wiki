@@ -16,6 +16,8 @@ git checkout v1.0.0
 ./zcutil/build.sh -j$(nproc)
 ```
 
+Also make sure that your ``~/.zcash`` directory contains only ``zcash.conf``.
+
 ## A quick note about terminology
 
 Zcash supports two different kinds of addresses, a _z-addr_ (which begins with a **z**) is an address that uses zero-knowledge proofs and other cryptography to protect user privacy. There are also _t-addrs_ (which begin with a **t**) that are similar to Bitcoin's addresses.
@@ -30,7 +32,7 @@ Currently, you will need:
 
 The interfaces are a commandline client (`zcash-cli`) and a Remote Procedure Call (RPC) interface, which is documented here:
 
-https://github.com/zcash/zcash/blob/v1.0.0-rc4/doc/payment-api.md
+https://github.com/zcash/zcash/blob/v1.0.0/doc/payment-api.md
 
 ## Security
 
@@ -67,7 +69,7 @@ Fetch our repository with git and run `fetch-params.sh` like so:
 ```bash
 $ git clone https://github.com/zcash/zcash.git
 $ cd zcash/
-$ git checkout v1.0.0-rc4
+$ git checkout v1.0.0
 $ ./zcutil/fetch-params.sh
 ```
 
