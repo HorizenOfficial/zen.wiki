@@ -12,3 +12,55 @@
 
 .. _`engineering meeting agenda label`: https://github.com/zcash/zcash/labels/engineering%20meeting%20agenda
 
+
+2016-11-07
+==========
+
+refining release process
+------------------------
+
+a. Release-Candidate-oriented releases:
+
+   i. Before `1.0.X` is released, we do a `1.0.X-rcN` release, with `N=0`.
+   ii. When `1.0.X-rcN` is released, we start a timer.
+   iii. If any 'Release Candidate blocker bugs' appear, we schedule a new release by incrementing `N`, then go to step ii.
+   iv. If the timer expires, we release `1.0.X`.
+   v. Need to define: blockers and the timer length.
+   vi. Technical Snag: debian version numbers.
+
+       Proposal: use `1.0.X.K` version, where `K = N + 100` in order
+       to keep ordering with "hotfix" releases below. Cannot have >
+       100 hotfix releases.
+
+b. Hotfix releases:
+
+   i. If `1.0.X` has a 'production blocker bug`, we schedule a hotfix `1.0.X.N`, starting with `N=0`.
+   ii. Hotfix releases do not go through the RC process, and are released directly.
+
+c. "Staged Rollout" / "early release":
+
+   i. For *every release*, we first release it as an "early release": we tag on some day and announce to the #zcash-dev channel that there is a release tag. (What about binaries/debian packages?)
+   ii. We suggest that large operations should deploy this to ~10-50% of their nodes, and small timers choose if they want to be adventurous.
+   iii. After > K hours, an "early release" becomes a "production release" and we blog about it, announce it on more channels, etc…
+
+New Year Goals
+--------------
+
+In addition to our normal process of shipping incremental releases 1.0.X,
+here are several goals for January:
+
+1. include more community contribution
+
+   a. Open up our weekly meetings, or add a new "community meeting"?
+   b. Select and merge community PRs, and ensure we acknowledge authors in releases.
+   c. Start writing ZIPs and getting community involvement.
+
+2. brainstorm future features, start specifying (as ZIPs!), triage last.
+3. I want three "tracks" of development:
+
+   a. incremental, ie: 1.0.X
+   b. ~6 month, ie: 1.Y
+   c. 1-2 year: 2.0.0
+
+
+
