@@ -12,6 +12,10 @@
 
 .. _`engineering meeting agenda label`: https://github.com/zcash/zcash/labels/engineering%20meeting%20agenda
 
+2016-11-14
+==========
+
+Let's Plan a launch + 1.0.[012] retrospective meeting.
 
 2016-11-07
 ==========
