@@ -12,17 +12,13 @@
 
 .. _`engineering meeting agenda label`: https://github.com/zcash/zcash/labels/engineering%20meeting%20agenda
 
-2016-11-14
-==========
-
-Let's Plan a launch + 1.0.[012] retrospective meeting.
-
-2016-11-07
-==========
+Specialized Agenda
+==================
 
 refining release process
 ------------------------
 
+"Comment period" - 
 a. Release-Candidate-oriented releases:
 
    i. Before `1.0.X` is released, we do a `1.0.X-rcN` release, with `N=0`.
@@ -47,8 +43,8 @@ c. "Staged Rollout" / "early release":
    ii. We suggest that large operations should deploy this to ~10-50% of their nodes, and small timers choose if they want to be adventurous.
    iii. After > K hours, an "early release" becomes a "production release" and we blog about it, announce it on more channels, etc…
 
-New Year Goals
---------------
+Next Year Goals
+---------------
 
 In addition to our normal process of shipping incremental releases 1.0.X,
 here are several goals for January:
@@ -63,7 +59,7 @@ here are several goals for January:
 3. I want three "tracks" of development:
 
    a. incremental, ie: 1.0.X
-   b. ~6 month, ie: 1.Y
+   b. ~6 month, ie: 1.Y.*
    c. 1-2 year: 2.0.0
 
 
