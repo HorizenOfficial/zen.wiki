@@ -35,7 +35,7 @@ Zcash Miner started
 
 Congratulations! You are now mining on the mainnet.
 
-Stop the Zcash daemon by entering the command:
+To stop the Zcash daemon, enter the command:
 
 ```bash
 $ ./src/zcash-cli stop 
