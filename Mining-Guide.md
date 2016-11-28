@@ -35,6 +35,12 @@ Zcash Miner started
 
 Congratulations! You are now mining on the mainnet.
 
+Stop the Zcash daemon by entering the command:
+
+```bash
+$ ./src/zcash-cli stop 
+```
+
 ### Spending Mining Rewards
 
 Coins are mined into a t-addr (transparent address), but can only be spent to a z-addr (shielded address). Refer to our [1.0 User Guide](https://github.com/zcash/zcash/wiki/1.0-User-Guide) for instructions on how to use the `z_sendmany` command to send coins from a t-addr to a z-addr. You will need at least 4GB of RAM for this operation.
