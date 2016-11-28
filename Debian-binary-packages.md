@@ -19,3 +19,6 @@ Finally, update the cache of sources and install Zcash:
     sudo apt-get update && sudo apt-get install zcash
 
 Lastly you can run `zcash-fetch-params` to fetch the zero-knowledge parameters, and set up `~/.zcash/zcash.conf` before running Zcash as your local user, as documented in the [Beta Guide](https://github.com/zcash/zcash/wiki/Beta-Guide).
+
+### Troubleshooting
+If you're starting from a new virtual machine, sudo may not come installed. See this issue for instructions to get up and running: https://github.com/zcash/zcash/issues/1844
