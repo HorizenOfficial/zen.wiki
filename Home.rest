@@ -12,7 +12,7 @@ consensus protocol is different.
 Getting Started
 ---------------
 
-A good place to start is the [[1.0 User Guide]] or our [[FAQ]].
+A good place to start is the [[1.0 User Guide]] or our [FAQ|https://z.cash/support/faq.html].
 
 Understanding the Design
 ~~~~~~~~~~~~~~~~~~~~~~~~
