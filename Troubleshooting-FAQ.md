@@ -14,7 +14,7 @@ If you did not build by running `build.sh`, you will encounter errors. Be sure t
 ```
 $ ./zcutil/build.sh -j$(nproc)
 ```
-(Note: if you don't have nproc, then substitute the number of your processors.)
+(Note: If you don't have nproc, then substitute the number of your processors.)
 
 #### Error message: `g++: internal compiler error: Killed (program cc1plus)`
 
