@@ -25,9 +25,11 @@ These messages indicate that your computer has run out of memory for running zca
 
 ## RPC Interface
 
+For help with the RPC interface, try `zcash-cli help` or `zcash-cli help $COMMAND`. There is also additional documentation under `doc/payment-api.md` in the Zcash codebase.
+
 #### `zcash-cli` stops responding after I use the command `z_importkey`
 
-The command has added the key, but your node is currently scanning the blockchain for any transactions related to that key, causing there to be a delay before it returns. This immediate rescan is the default setting, which you can override by adding `false` to the command if you simply want to import the key, i.e. `zcash-cli z_importkey $KEY false`
+The command has added the key, but your node is currently scanning the blockchain for any transactions related to that key, causing there to be a delay before it returns. This immediate rescan is the default setting for `z_importkey`, which you can override by adding `false` to the command if you simply want to import the key, i.e. `zcash-cli z_importkey $KEY false`
 
 #### 
 
