@@ -21,7 +21,7 @@ Check your compiler version and ensure that it support C++11. If you're using a 
 
 ## Running Zcashd
 
-#### Zcashd has crashed with the message `std::bad_alloc` or `St13runtime_exception`. What's wrong?
+#### Zcashd crashes with the message `std::bad_alloc` or `St13runtime_exception`.
 
 These messages indicate that your computer has run out of memory for running zcashd. This will most likely happen with mining nodes which require more resources than a full node without running a miner. This can also happen while creating a transaction involving a z-address. You'll need to allocate at least 4GB memory for these transactions.
 
