@@ -15,7 +15,7 @@ The General FAQ has been reorganized and relocated to https://z.cash/support/faq
 
 This means your system does not have enough memory for the building process and has failed. Please allocate at least 4GB of computer memory for this process and try again.
 
-#### Error message: `'runtime_error'` (or other variable) `is not a member of 'std'`
+#### Error message: `'runtime_error'` (or other variable) `is not a member of 'std'. compilation terminated due to -Wfatal-errors.`
 
 Check your compiler version and ensure that it support C++11. If you're using a version of gcc below 4.8.x, you will need to upgrade.
 
