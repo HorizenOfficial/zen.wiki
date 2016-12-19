@@ -4,8 +4,8 @@ The General FAQ has been reorganized and relocated to https://z.cash/support/faq
 
 + 64-bit Linux (easiest with a Debian-based distribution)
 + To build from source, you will need a compiler for C++11. Gcc 6.x and above has full C++11 support, and gcc 4.8 and above supports some but not all features. Zcash will not compile with versions of gcc lower than 4.8.
-+ You may need at least 4GB of RAM to generate shielded transactions.
-+ You may need at least 8GB of RAM to successfully run all of of the tests.
++ At least 4GB of RAM to generate shielded transactions.
++ At least 8GB of RAM to successfully run all of of the tests.
 
 
 ## Building from source
