@@ -10,7 +10,7 @@ The General FAQ has been reorganized and relocated to https://z.cash/support/faq
 
 ## Building from source
 
-If you did not use our build script in `/zcutil`, you will encounter errors. Be sure to build with: 
+If you did not build by running `build.sh`, you will encounter errors. Be sure to build with:
 ```
 $ ./zcutil/build.sh -j$(nproc)
 ```
