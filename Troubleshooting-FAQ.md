@@ -26,7 +26,7 @@ These messages indicate that your computer has run out of memory for running zca
 
 ## RPC Interface
 
-To get help with the RPC interface from the command line, try `zcash-cli help` or `zcash-cli help $COMMAND`. There is also additional documentation under `doc/payment-api.md` in the Zcash codebase.
+To get help with the RPC interface from the command line, try `zcash-cli help` or `zcash-cli help $COMMAND`. There is also additional documentation under `doc/payment-api.md`: https://github.com/zcash/zcash/blob/v1.0.4/doc/payment-api.md
 
 #### `zcash-cli` stops responding after I use the command `z_importkey`
 
