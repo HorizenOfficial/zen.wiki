@@ -25,6 +25,12 @@ Check your compiler version and ensure that it support C++11. If you're using a 
 
 These messages indicate that your computer has run out of memory for running zcashd. This will most likely happen with mining nodes which require more resources than a full node without running a miner. This can also happen while creating a transaction involving a z-address. You'll need to allocate at least 4GB memory for these transactions.
 
+## RPC Interface
+
+#### `zcash-cli` stops responding after I use the command `z_importkey`
+
+The command has added the key, but your node is currently scanning the blockchain for any transactions related to that key, causing there to be a delay before it returns. This immediate rescan is the default setting, which you can override by adding `false` to the command if you simply want to import the key, i.e. `zcash-cli z_importkey $KEY false`
+
 #### 
 
 ## What if my question isn't answered here?
