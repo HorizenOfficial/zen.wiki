@@ -10,6 +10,12 @@ The General FAQ has been reorganized and relocated to https://z.cash/support/faq
 
 ## Building from source
 
+If you did not use our build script in `/zcutil`, you will encounter errors. Be sure to build with: 
+```
+$ ./zcutil/build.sh -j$(nproc)
+```
+(Note: if you don't have nproc, then substitute the number of your processors.)
+
 #### Error message: `g++: internal compiler error: Killed (program cc1plus)`
 
 This means your system does not have enough memory for the building process and has failed. Please allocate at least 4GB of computer memory for this process and try again.
