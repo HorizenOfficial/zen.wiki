@@ -11,11 +11,11 @@ The General FAQ has been reorganized and relocated to https://z.cash/support/faq
 
 ## Building from source
 
-### What should I do when I get the following error when building from source: `g++: internal compiler error: Killed (program cc1plus)`
+#### What should I do when I get the following error when building from source: `g++: internal compiler error: Killed (program cc1plus)`
 
 This means your system does not have enough memory for the building process and has failed. Please allocate at least 4GB of computer memory for this process and try again.
 
-### Zcashd has crashed with the message `std::bad_alloc` or `St13runtime_exception`. What's wrong?
+#### Zcashd has crashed with the message `std::bad_alloc` or `St13runtime_exception`. What's wrong?
 
 These messages indicate that your computer has run out of memory for running zcashd. This will most likely happen with mining nodes which require more resources than a full node without running a miner. This can also happen while creating a transaction involving a z-address. You'll need to allocate at least 4GB memory for these transactions.
 
