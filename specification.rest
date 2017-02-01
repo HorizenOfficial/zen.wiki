@@ -21,7 +21,6 @@ The details of how to integrate the Zerocash cryptographic scheme into a
 Bitcoin consensus protocol are crucial to overall usability, security,
 and performance. Zcash includes important security fixes and functionality
 enhancements relative to Zerocash, as well as a new proof of work.
-This specification is a work in progress.
 
 
 Assigned Numbers
