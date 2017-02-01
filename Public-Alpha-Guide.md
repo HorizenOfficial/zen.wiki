@@ -1,1 +1,1 @@
-**NOTE:** Zcash is now in Beta! So, you almost certainly want the [[Beta Guide]].
+**NOTE:** Zcash has been released! So, you almost certainly want the [[1.0 User Guide]].
