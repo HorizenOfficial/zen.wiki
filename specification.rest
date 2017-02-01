@@ -29,7 +29,7 @@ Assigned Numbers
 Protocol versions
 -----------------
 
-The current version on the testnet is 170002.
+The current version is 170002.
 
 Alert codes
 -----------
