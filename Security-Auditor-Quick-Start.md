@@ -41,9 +41,6 @@ Here's a (currently incomplete) list of the changes we've made to upstream Bitco
 - Collapsed all of the blockheight- and time-triggered soft forking rules to apply to all blocks.
 - Increased the block size to 2MB.
 - Decreased the target block interval to 2.5 minutes.
-- Txid computation has changed:
-  - Tx input sigscripts are skipped over and JoinSplit sigs are zeroed out.
-  - Computation for Coinbase transactions has not changed in order to preserve BIP34 behaviour.
 
 ## Non-consensus Changes
 
