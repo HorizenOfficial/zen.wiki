@@ -8,7 +8,7 @@ Zcash is a fork of [Bitcoin Core](https://github.com/bitcoin/bitcoin) which desc
 
 The code is C++ (compiled with C++11 support), networking, multi-threaded. Various BOOST library features are used throughout the code.
 
-Our core cryptographic dependency containing the zero-knowledge proving system is [libsnark](https://github.com/scipr-lab/libsnark). We currently do not track the latest upstream branch; we use git revision `69f312f149cc4bd8def8e2fed26a7941ff41251d`.
+Our core cryptographic dependency containing the zero-knowledge proving system is [libsnark](https://github.com/scipr-lab/libsnark). We currently do not track the latest upstream branch; we use ~~git revision `69f312f149cc4bd8def8e2fed26a7941ff41251d`~~ the revision specified in https://github.com/zcash/zcash/blob/master/depends/packages/libsnark.mk .
 
 ## Past and Currently-Open Security Issues
 
