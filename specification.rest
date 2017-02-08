@@ -34,8 +34,9 @@ The current version is 170002.
 Alert codes
 -----------
 
-No alerts have been sent. The first alert code will be 1000.
+1001 - 8 Feb 2017 - Priority 1500 - 1.0.3 clients asked to upgrade
 
+1000 - 8 Feb 2017 - Priority 4000 - 1.0.0 - 1.0.2 clients asked to upgrade, RPC put into safe mode.
 
 Bitcoin Developer Reference
 ===========================
