@@ -57,7 +57,7 @@ reservekey.KeepKey();
 
 Remove or comment out that line in both places.
 
-zcashd 1.0.6 will have out-of-the-box support for this using the ``-mineraddress=`` option.
+zcashd 1.0.6 will have out-of-the-box support for mining to a specified address using the ``-mineraddress=`` option.
 
 ### Use P2PKH transactions
 
