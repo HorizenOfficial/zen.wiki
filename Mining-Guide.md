@@ -61,9 +61,9 @@ zcashd 1.0.6 will have out-of-the-box support for this using the ``-mineraddress
 
 ### Use P2PKH transactions
 
-The internal `zcashd` miner inherited from Bitcoin uses P2PK for coinbase transactions. The trend in the Bitcoin blockchain has been to use P2PKH instead; we are considering [changing the internal miner to use P2PKH](https://github.com/zcash/zcash/issues/945), but not for the 1.0 release.
+The internal `zcashd` miner inherited from Bitcoin uses P2PK for coinbase transactions. The trend in the Bitcoin blockchain has been to use P2PKH instead.
 
-If you want to use P2PKH for your coinbase transactions, find the following line in `src/miner.cpp` (in the function `CreateNewBlockWithKey()`):
+zcashd 1.0.6 and later [will use P2PKH by default](https://github.com/zcash/zcash/issues/945). In the meantime, if you want to use P2PKH for your coinbase transactions, find the following line in `src/miner.cpp` (in the function `CreateNewBlockWithKey()`):
 
 ```cpp
 CScript scriptPubKey = CScript() << ToByteVector(pubkey) << OP_CHECKSIG;
