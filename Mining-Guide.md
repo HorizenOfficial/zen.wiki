@@ -57,6 +57,8 @@ reservekey.KeepKey();
 
 Remove or comment out that line in both places.
 
+zcashd 1.0.6 will have out-of-the-box support for this using the ``-mineraddress=`` option.
+
 ### Use P2PKH transactions
 
 The internal `zcashd` miner inherited from Bitcoin uses P2PK for coinbase transactions. The trend in the Bitcoin blockchain has been to use P2PKH instead; we are considering [changing the internal miner to use P2PKH](https://github.com/zcash/zcash/issues/945), but not for the 1.0 release.
