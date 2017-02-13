@@ -1,7 +1,3 @@
-=========
- Roadmap
-=========
-
 The One True Roadmap is the `github zcash milestone list`_.
 
 .. _`github zcash milestone list`: https://github.com/zcash/zcash/milestones
