@@ -40,6 +40,9 @@ wallet implementers, etc…
 Non-Priorities
 --------------
 
+These aren't our priorities for direct engineering work, although we *do*
+prioritize engineering support for others who do work on these things:
+
 - end-user wallets
 - mac/windows/mobile ports
 
