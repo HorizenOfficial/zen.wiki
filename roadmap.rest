@@ -6,12 +6,27 @@ The One True Roadmap is the `github zcash milestone list`_.
 
 .. _`github zcash milestone list`: https://github.com/zcash/zcash/milestones
 
-Goals
-=====
+Priorities
+==========
 
-* Incorporate new Proof-of-Work
-* Implement spec security fixes
-* High-level payment API
-* Secure SNARK parameters
-* External security audit of protocol/crypto
-* External security audit of implementation
+This is a sorted priority list:
+
+#. Security Incident Response (fire-fighting 100% effort as necessary)
+#. User Support & Maintainenance & Infrastructure (fraction of our team-time)
+#. Payment Disclosure
+#. Delegated Proving T (from a t-addr to a z-addr)
+#. XCAT
+#. Core Circuit improvements (improve security, speed, or RAM w/out other degradations)
+#. User-Defined Assets (UDA)
+
+We focus on the first item until:
+
+- it is complete (for discrete goals),
+- we've spent the allocated time/resources (for processes like maintenance),
+- until an item becomes blocked, or
+- we decide to cancel a goal.
+
+Sometimes an item is blocked on prerequisite work, in which case we'll
+insert the prerequisite at the appropriate position. There are some
+really big prerequisites implied here. ;-)
+

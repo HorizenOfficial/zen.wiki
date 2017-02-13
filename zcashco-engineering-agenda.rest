@@ -8,7 +8,7 @@
 * `engineering meeting agenda label`_
 * One of Three Meeting Types:
 
-  #. Big Picture Planning
+  #. Big Picture Planning - check the [[roadmap]] priorities.
   #. Ticket Triage
   #. Current/Next `Milestones`_ Planning
 
