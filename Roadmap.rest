@@ -8,7 +8,7 @@ Priorities
 This is a sorted priority list:
 
 #. Security Incident Response (fire-fighting 100% effort as necessary)
-#. User Support & Maintainenance & Infrastructure (fraction of our team-time)
+#. Continuous Improvement (consistent fraction of our team-time)
 #. Payment Disclosure
 #. Delegated Proving T (from a t-addr to a z-addr)
 #. XCAT
@@ -25,4 +25,21 @@ We focus on the first item until:
 Sometimes an item is blocked on prerequisite work, in which case we'll
 insert the prerequisite at the appropriate position. There are some
 really big prerequisites implied here. ;-)
+
+Continuous Improvement
+----------------------
+
+Continuous improvement includes security improvements, dev support,
+infrastructure improvements, paying off technical debt (refactorings,
+Bitcoin PR ports).
+
+Here "dev support" means we highly prioritize bugs or feature requests
+from users of the current software, which tend to be miners, services,
+wallet implementers, etc…
+
+Non-Priorities
+--------------
+
+- end-user wallets
+- mac/windows/mobile ports
 
