@@ -14,4 +14,4 @@ Unsorted Topic Proposals
 
 - Fee mechanisms/policy
 
-Also see [Previous topical meetings and notes](https://github.com/Electric-Coin-Company/zecc-private/wiki/Engineering-meeting-notes).
+Also see `Previous topical meetings and notes <https://github.com/Electric-Coin-Company/zecc-private/wiki/Engineering-meeting-notes>`_.
