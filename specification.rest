@@ -31,12 +31,17 @@ Protocol versions
 
 The current version is 170002.
 
-Alert codes
------------
+Mainnet Alert Codes
+-------------------
 
 1001 - 8 Feb 2017 - Priority 1500 - 1.0.3 clients asked to upgrade - Message sent: ``Your client is out of date and potentially vulnerable to denial of service. Please update to the most recent version of Zcash (1.0.5). More info at: https://z.cash/support/security.html``
 
 1000 - 8 Feb 2017 - Priority 4000 - 1.0.0 - 1.0.2 clients asked to upgrade, RPC put into safe mode. - Message sent: ``Your client is out of date and potentially vulnerable to blockchain disruption. Update to the most recent version of Zcash (1.0.5) and use -reindex to ensure integrity of your local blockchain state. More info at: https://z.cash/support/security.html``
+
+Testnet Alert Codes
+-------------------
+
+1 - 23 Feb 2017 - Priority 1000, 1.0.0 - 1.0.6 clients received a test message, Message sent: ``This is just a test of the alert system on testnet.  Zcash 1.0.7 will be released soon which upgrades testnet.  Come chat at: https://chat.zcashcommunity.com``
 
 Bitcoin Developer Reference
 ===========================
