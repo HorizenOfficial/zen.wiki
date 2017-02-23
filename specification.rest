@@ -51,6 +51,8 @@ Zcash is based on Bitcoin, so much of the underlying consensus
 protocol is the same.
 
 
-If you can't find it here, try the [FAQ](https://z.cash/support/faq.html) or our `Forum`_.
+If you can't find it here, try the `FAQ`_, our `Forum`_, or our `Community Chat`_.
 
+.. _`FAQ`: https://z.cash/support/faq.html
 .. _`Forum`: https://forum.z.cash
+.. _`Community Chat`: https://chat.zcashcommunity.com/home
