@@ -4,6 +4,9 @@
 
 * Any atypical agenda topics?
 * Organizational Logistics
+
+  + Is the [[topical meeting agenda]] set this week?
+
 * Roadmap Update
 * `engineering meeting agenda label`_
 * One of Three Meeting Types:
