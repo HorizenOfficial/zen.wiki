@@ -6,6 +6,7 @@
 * Organizational Logistics
 
   + Is the [[topical meeting agenda]] set this week?
+  + Are there any ad-hoc team meetings?
 
 * Roadmap Update
 * `engineering meeting agenda label`_
