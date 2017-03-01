@@ -25,4 +25,7 @@ Lastly you can run `zcash-fetch-params` to fetch the zero-knowledge parameters, 
 
 If you're starting from a new virtual machine, sudo may not come installed. See this issue for instructions to get up and running: https://github.com/zcash/zcash/issues/1844
 
+### Tor
+
+The repository also accessible via Tor, after installing the `apt-transport-tor` package at http://zcaptnv5ljsxpnjt.onion/.
  
