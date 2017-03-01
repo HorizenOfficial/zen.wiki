@@ -27,5 +27,5 @@ If you're starting from a new virtual machine, sudo may not come installed. See 
 
 ### Tor
 
-The repository also accessible via Tor, after installing the `apt-transport-tor` package at http://zcaptnv5ljsxpnjt.onion/.
+The repository also accessible via Tor, after installing the `apt-transport-tor` package at zcaptnv5ljsxpnjt.onion.
  
