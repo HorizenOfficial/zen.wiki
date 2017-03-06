@@ -5,12 +5,10 @@
 Topics Queue
 ============
 
-#. 2017-03-07 Flexible Transactions and segwit
-#. 2017-03-14 Fee mechanisms/policy
-
+#. 2017-03-07 Fee mechanisms/policy
+#. 2017-03-14 RPC interface design (addresses as money buckets)
+ 
 Unsorted Topic Proposals
 ========================
-
-- RPC interface design (addresses as money buckets)
  
 Also see `Previous topical meetings and notes <https://github.com/Electric-Coin-Company/zecc-private/wiki/Engineering-meeting-notes>`_.
