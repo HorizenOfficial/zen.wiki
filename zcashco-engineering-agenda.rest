@@ -12,9 +12,11 @@
 * `engineering meeting agenda label`_
 * One of Three Meeting Types:
 
-  #. Big Picture Planning - check the [[roadmap]] priorities.
+  #. Big Picture Planning - check the [[roadmap]] priorities
   #. Ticket Triage
   #. Current/Next `Milestones`_ Planning
+
+    * ensure the next release has manager/buddy.
 
 .. _`Milestones`: https://github.com/zcash/zcash/milestones
 
