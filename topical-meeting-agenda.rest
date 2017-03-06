@@ -5,9 +5,9 @@
 Topics Queue
 ============
 
-#. 2017-03-07 Fee mechanisms/policy
+#. 2017-03-07 RPC interface design (addresses as money buckets)
 #. 2017-03-14 XCAT next steps
-#. 2017-03-21 RPC interface design (addresses as money buckets)
+#. 2017-03-21 Fee mechanisms/policy
  
 Unsorted Topic Proposals
 ========================
