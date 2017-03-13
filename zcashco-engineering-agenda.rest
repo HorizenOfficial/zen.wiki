@@ -13,7 +13,7 @@
 * One of Three Meeting Types:
 
   #. Big Picture Planning - check the [[roadmap]] priorities
-  #. Ticket Triage
+  #. Ticket Triage - empty `needs prioritization label <https://github.com/zcash/zcash/labels/needs%20prioritization>`_
   #. Current/Next `Milestones`_ Planning
 
     * ensure the next release has manager/buddy.
