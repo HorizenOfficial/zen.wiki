@@ -27,4 +27,4 @@ If you're starting from a new virtual machine, sudo may not come installed. See 
 
 ### Tor
 
-The repository is also accessible via Tor, after installing the `apt-transport-tor` package, at the address zcaptnv5ljsxpnjt.onion. Use the following pattern in your sources.list file: `deb [arch=amd64] tor+http://zcaptnv5ljsxpnjt.onion/ jessie main unstable main`
+The repository is also accessible via Tor, after installing the `apt-transport-tor` package, at the address zcaptnv5ljsxpnjt.onion. Use the following pattern in your sources.list file: `deb [arch=amd64] tor+http://zcaptnv5ljsxpnjt.onion/ jessie main`
