@@ -43,6 +43,8 @@ Testnet Alert Codes
 
 1 - 23 Feb 2017 - Priority 1000, 1.0.0 - 1.0.6 clients received a test message, Message sent: ``This is just a test of the alert system on testnet.  Zcash 1.0.7 will be released soon which upgrades testnet.  Come chat at: https://chat.zcashcommunity.com``
 
+2 - 16 Mar 2017 - Priority 1500, 1.0.0 - 1.0.6 clients received a message: ``Action required: Testnet will upgrade at block 53127. Upgrade to Zcash 1.0.7 to avoid being left on a chain fork. Download: https://z.cash/download.html``
+
 Bitcoin Developer Reference
 ===========================
 https://bitcoin.org/en/developer-reference
