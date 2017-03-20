@@ -2,9 +2,9 @@
  Weekly Engineering Meeting Agenda
 ===================================
 
-* Any atypical agenda topics?
 * Organizational Logistics
 
+  + unusual announcements?
   + Is the [[topical meeting agenda]] set this week?
   + Are there any ad-hoc team meetings?
 
