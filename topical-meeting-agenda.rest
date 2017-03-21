@@ -6,7 +6,7 @@ Topics Queue
 ============
 
 #. 2017-03-28 XCAT next steps
-#. 2017-04-04 Roadmap for Sapling - Part I
+#. 2017-04-04 "HF1" - Protocol Safety Hardfork (pre-Sapling)
 #. 2017-04-11 Replacing BerkeleyDB
 
 Unsorted Topic Proposals
