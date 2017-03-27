@@ -1,6 +1,7 @@
-The One True Roadmap is the `github zcash milestone list`_. See also our blog post on the [Near Future of Zcash](https://z.cash/blog/the-near-future-of-zcash.html).
+The One True Roadmap is the `github zcash milestone list`_. See also our blog post on the `Near Future of Zcash`_.
 
 .. _`github zcash milestone list`: https://github.com/zcash/zcash/milestones
+.. _`Near Future of Zcash`: https://z.cash/blog/the-near-future-of-zcash.html
 
 Priorities
 ==========
