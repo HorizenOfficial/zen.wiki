@@ -6,8 +6,9 @@ Topics Queue
 ============
 
 #. 2017-03-28 XCAT next steps [meeting cancelled due to travel -- need to reschedule XCAT]
-#. 2017-04-04 "HF1" - Protocol Safety Hardfork (pre-Sapling)
-#. 2017-04-11 Replacing BerkeleyDB
+#. 2017-04-04 1.0.8 Release and Monitoring Post-Mortem
+#. 2017-04-11 "HF1" - Protocol Safety Hardfork (pre-Sapling)
+#. 2017-04-18 Replacing BerkeleyDB
 
 Unsorted Topic Proposals
 ========================
