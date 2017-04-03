@@ -10,13 +10,18 @@
 
 * Roadmap Update
 * `engineering meeting agenda label`_
-* One of Three Meeting Types:
+* One of Three Meeting Types (old three-week cycle 1.0.0 to 1.0.9):
 
   #. Big Picture Planning - check the [[roadmap]] priorities
   #. Ticket Triage - empty `needs prioritization label <https://github.com/zcash/zcash/labels/needs%20prioritization>`_ and review "non-release / feature selection" `milestones <https://github.com/zcash/zcash/milestones/>`_
   #. `Current/Next Milestone <https://github.com/zcash/zcash/milestones>`_ Planning
 
     * ensure the next release has manager/buddy.
+
+* New Rotating Agenda (four week cycle starting 1.0.10):
+
+  #. Sapling planning
+  #. Current/Next release
 
 .. _`engineering meeting agenda label`: https://github.com/zcash/zcash/labels/engineering%20meeting%20agenda
 
