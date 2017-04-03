@@ -21,6 +21,7 @@
 * New Rotating Agenda (four week cycle starting 1.0.10):
 
   #. Sapling planning
+  #. Priorities Planning
   #. Current/Next release
 
 .. _`engineering meeting agenda label`: https://github.com/zcash/zcash/labels/engineering%20meeting%20agenda
