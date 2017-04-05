@@ -7,6 +7,12 @@ The General FAQ has been reorganized and relocated to https://z.cash/support/faq
 + At least 4GB of RAM to generate shielded transactions.
 + At least 8GB of RAM to successfully run all of of the tests.
 
+Zcash runs on port numbers that are 100 less than the corresponding Bitcoin port number. They are:
+
++ 8232 for mainnet RPC
++ 8233 for mainnet peer-to-peer network
++ 18232 for testnet RPC
++ 18233 for testnet peer-to-peer network
 
 ## Building from source
 
