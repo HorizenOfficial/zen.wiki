@@ -11,6 +11,12 @@ to mark that transition.
 
 Note: This page refers to people by their `chat.zcashcommunity.com` handles.
 
+Discussion
+----------
+
+Discussion about this is happening in
+`#zcash-dev <https://chat.zcashcommunity.com/channel/zcash-dev>`_.
+
 ZECC and Open Development
 =========================
 
