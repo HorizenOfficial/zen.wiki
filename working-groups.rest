@@ -76,8 +76,20 @@ for this team is to publicly highlight that contention.
 
 **Members:** ???
 
-Proposed Team
-=============
+Sapling
+-------
+
+Design and deploy the Sapling protocol upgrade.
+
+**Coordinator:** @sean
+
+**Assistant:** @ariel, @daira
+
+**Member:** @nathan
+
+
+Proposed Working Groups 
+=======================
 
 Roadmap
 -------
