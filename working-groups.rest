@@ -1,13 +1,11 @@
-=============
- Zcash Teams
-=============
+======================
+ Zcash Working Groups
+======================
 
 Zcash development, operations, collaborations, and related events are accomplished by
-teams.
+working groups.
 
-**STATUS:** Proposal - the teams, roles, and memberships on this page are currently
-just a proposal. If it seems like this idea has support, we will update this paragraph
-to mark that transition.
+**STATUS:** alpha - we're trying out this new structure during April 2017, then we'll review how it's working out in May.
 
 Note: This page refers to people by their `chat.zcashcommunity.com` handles.
 
@@ -31,7 +29,7 @@ collaboration. This team organization is a vehicle to aide that transition.
 Generic Roles
 =============
 
-Each team has a `coordinator`, one or more `assistants`, and `members`.
+Each working group has a `coordinator`, one or more `assistants`, and `members`.
 
 The `coordinator` is responsible for that team's logistics and function. Note that
 a coordinator doesn't need to be a specialist in a team's domain so long as they can
@@ -77,6 +75,9 @@ for this team is to publicly highlight that contention.
 **Assistant:** @zooko
 
 **Members:** ???
+
+Proposed Team
+=============
 
 Roadmap
 -------
