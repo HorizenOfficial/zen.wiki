@@ -6,7 +6,8 @@ Topics Queue
 ============
 
 #. 2017-04-11 "HF1" - Protocol Safety Hardfork (pre-Sapling)
-#. 2017-04-18 XCAT next steps [meeting cancelled due to travel -- need to reschedule XCAT]
+#. 2017-04-18 Release Lifecycle, end-of-lifing old versions for sanity and safety
+#. 2017-04-18 XCAT next steps **[meeting cancelled due to travel -- need to reschedule XCAT]**
 #. 2017-04-25 Replacing BerkeleyDB
 #. 2017-05-02 RPC roadmapping: how should it evolve?
 
