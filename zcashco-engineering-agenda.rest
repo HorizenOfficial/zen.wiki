@@ -26,3 +26,14 @@
 
 .. _`engineering meeting agenda label`: https://github.com/zcash/zcash/labels/engineering%20meeting%20agenda
 
+* Meetings Wishlist
+
+  - protocol upgrade logistics meeting
+  - pre-upgrade priorities: xcat, payment disclosure, payment offloading
+  - upcoming release meeting
+  - monthly general retrospective
+
+* Wishlist Working Groups (formerly called teams by nathan)
+
+  - protocol upgrade
+  - zcashd
