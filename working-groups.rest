@@ -85,7 +85,7 @@ Design and deploy the Sapling protocol upgrade.
 
 **Assistant:** @ariel, @daira
 
-**Member:** @nathan
+**Member:** @nathan @str4d
 
 
 Proposed Working Groups 
@@ -112,6 +112,18 @@ Release
 The release team defines and executes the release process of the `zcashd` software, selects pull requests for inclusion in the `zcashd` software, ensures that the release *quality* and *schedule* are consistent, and packages software.
 
 **Coordinator:** @nathan
+
+**Assistant:** ???
+
+**Members:** ???
+
+
+API
+---
+
+The API working group designs new APIs (RPC methods etc.), deprecates old ones, and ensures that the overall API is self-consistent and usable.
+
+**Coordinator:** ???
 
 **Assistant:** ???
 
