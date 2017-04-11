@@ -21,6 +21,8 @@ Not yet in stone:
 Assumptions
 ===========
 
+*Note: These are not necessarily realistic, and we should anticipate each of these assumptions not holding.*
+
 - Technical:
 
   + HF0 is a 'dumb-as-dirt' feature so that most of our effort is on upgrade work.
