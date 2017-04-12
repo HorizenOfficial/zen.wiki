@@ -74,3 +74,7 @@ Change it to:
 ```cpp
 CScript scriptPubKey = CScript() << OP_DUP << OP_HASH160 << ToByteVector(pubkey.GetID()) << OP_EQUALVERIFY << OP_CHECKSIG;
 ```
+
+### Joining a mining pool 
+
+If you're planning on solo mining, you're most likely to succeed if you join an existing mining pool. See this community-maintained [list of mining pools](https://www.zcashcommunity.com/mining/mining-pools/) for options and instructions.
