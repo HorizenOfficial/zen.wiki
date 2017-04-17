@@ -5,9 +5,12 @@
 Zcash development, operations, collaborations, and related events are accomplished by
 working groups.
 
-**STATUS:** alpha - we're trying out this new structure during April 2017, then we'll review how it's working out in May.
+**STATUS:** alpha - we're trying out this new structure during April 2017,
+then we'll review how it's working out in May.
 
 Note: This page refers to people by their `chat.zcashcommunity.com` handles.
+
+.. contents::
 
 Discussion
 ----------
