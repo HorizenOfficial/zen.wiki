@@ -1,0 +1,54 @@
+================
+ Release Policy
+================
+
+Schedule
+========
+
+- monthly releases on the third Tuesday of each Month
+- starting with the 1.0.9 release, intended for 2017-05-16
+
+Roles
+=====
+
+Releases are managed by a release coordinator. The continuous integration
+and packaging infrastructor is managed by a CI coordinator. See the
+[[working groups]] page for those roles.
+
+Deprecation
+===========
+
+**Status:** This idea needs reinfement and is not yet active.
+
+We'd like to introduce a consistent official deprecation policy, such
+that we stop supporting releases which are sufficiently old.
+
+Release Candidates
+==================
+
+**Status:** This idea needs reinfement and is not yet active.
+
+- released some time (how long?) prior to official release dates.
+- has a version `X.Y.Z-rcN` for an upcoming release `X.Y.Z`. (**FIXME:** Define what the debian package version is, link to that here.)
+- follows identical release process
+
+  + the only differences, ideally, are:
+
+    * the version is different.
+    * we don't post a blog announcement (but we still announce it in ``#zcash-dev`` and the forum).
+
+  + similarities include:
+
+    * same github, git, CI, deterministic build, and packaging flow
+    * same deployments (eg testnet)
+
+Interleaved CI Deployments
+==========================
+
+**Status:** This idea needs reinfement and is not yet active.
+
+- Two CI environments: experimental and production
+- Production environment defines release process.
+- Production environment is only changed with explicit releases on known
+  dates interleaved with releases. (Maybe 1st Tuesday of each month?)
+
