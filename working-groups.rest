@@ -8,56 +8,15 @@ working groups.
 **STATUS:** alpha - we're trying out this new structure during April 2017,
 then we'll review how it's working out in May.
 
+Discussion about this is happening in
+`#zcash-dev <https://chat.zcashcommunity.com/channel/zcash-dev>`_.
+
 Note: This page refers to people by their `chat.zcashcommunity.com` handles.
 
 .. contents::
 
-Discussion
-----------
-
-Discussion about this is happening in
-`#zcash-dev <https://chat.zcashcommunity.com/channel/zcash-dev>`_.
-
-ZECC and Open Development
-=========================
-
-ZECC (the Zerocoin Electric Coin Company, often called "ZcashCo" or "the Zcash Company")
-is the current locus of Zcash development. ZECC has an explicit goal to transition
-Zcash protocol and software development into an open collaboration.
-
-That process is ongoing. In the short term ZECC controls development in a
-top-down hierarchical manner, whereas in the future development will be an open
-collaboration. This team organization is a vehicle to aide that transition.
-
-Generic Roles
-=============
-
-Each working group has a `coordinator`, one or more `assistants`, and `members`.
-
-The `coordinator` is responsible for that team's logistics and function. Note that
-a coordinator doesn't need to be a specialist in a team's domain so long as they can
-delegate effectively. Their primary focus is entirely logistical.
-
-The `assistant` assumes all of the same responsibilities as the coordinator whenever
-the coordinator is unavailable. Some teams might have multiple assistants, so long
-as their 'precedence' is always clearly established. Assistants provide an explicit
-redundant fallback mechanism. Every team has at least one assistant.
-
-A `member` is anyone who volunteers to contribute to that teams function. This is the
-list of people to make requests to, for example, or to invite to meetings related to
-that team function.
-
-Selecting Roles
----------------
-
-Presently these roles are established in an informal, centralized process. Teams are
-organized by the Org Team. Please feel free to ask the Org Team coordinator to join
-any particular team.
-
-Anywhere there are '???' we need volunteers!
-
-Teams
-=====
+Working Groups
+==============
 
 Org Team
 --------
@@ -73,140 +32,82 @@ representing the ZECC company. ZECC has two explicit goals:
 There may be contention between these goals. In that case, the most important priority
 for this team is to publicly highlight that contention.
 
-**Coordinator:** @nathan
+**Coordinators:** @nathan, @zooko
 
-**Assistant:** @zooko
+**Members:** …
 
-**Members:** ???
 
-Sapling
--------
+Protocol
+--------
 
 Design and deploy the Sapling protocol upgrade.
 
-**Coordinator:** @sean
+**Coordinators:** @sean, @ariel, @daira
 
-**Assistant:** @ariel, @daira
-
-**Member:** @nathan @str4d
-
-
-Proposed Working Groups 
-=======================
-
-Roadmap
--------
-
-The roadmap team performs feature selection, long term planning, and
-scheduling. As development shifts away from ZECC towards a Foundation-affiliated
-process, the decision making around the roadmap may change notably, including scope,
-time-horizon, and selection criteria.
-
-**Coordinator:** @nathan
-
-**Assistant:** @zooko
-
-**Members:** ???
+**Members:** @nathan, @str4d
 
 
 Release
 -------
 
-The release team defines and executes the release process of the `zcashd` software, selects pull requests for inclusion in the `zcashd` software, ensures that the release *quality* and *schedule* are consistent, and packages software.
+The release team defines and executes the release process of the `zcashd`
+software, selects pull requests for inclusion in the `zcashd` software,
+ensures that the release *quality* and *schedule* are consistent, and
+packages software.
 
-**Coordinator:** @nathan
-
-**Assistant:** ???
-
-**Members:** ???
-
-
-API
----
-
-The API working group designs new APIs (RPC methods etc.), deprecates old ones, and ensures that the overall API is self-consistent and usable.
-
-**Coordinator:** ???
-
-**Assistant:** ???
+**Coordinators:** @nathan
 
 **Members:** ???
 
 
-Packaging and Porting
----------------------
+Proposed Working Groups
+=======================
 
-The packaging and porting team works to make the Zcash software available to more
-platforms.
+Ping @nathan if you'd like to make any of these happen or propose new ones:
 
-**Coordinator:** ???
-
-**Assistant:** ???
-
-**Members:** ???
-
-
-Documentation & User Support
-----------------------------
-
-Writing user documentation. Helping with user support.
-
-**Coordinator:** ???
-
-**Assistant:** ???
-
-**Members:** ???
+- Roadmap
+- API
+- Packaging and Porting
+- Documentation & User Support
+- Development Infrastructure
+- Network Infrastructure
+- Community Engagement
 
 
-DevInfra
---------
+Background
+==========
 
-The DevInfra team develops and operates development infrastructure for Zcash, including continuous integration, build and packaging, benchmarking, repository management, and github↔chat bots.
+ZECC and Open Development
+-------------------------
 
-**Coordinator:** ???
+ZECC (the Zerocoin Electric Coin Company, often called "ZcashCo" or "the Zcash Company")
+is the current locus of Zcash development. ZECC has an explicit goal to transition
+Zcash protocol and software development into an open collaboration.
 
-**Assistant:** ???
+That process is ongoing. In the short term ZECC controls development in a
+top-down hierarchical manner, whereas in the future development will be an open
+collaboration. This team organization is a vehicle to aide that transition.
 
-**Members:** ???
+Generic Roles
+-------------
 
+Each working group has `coordinators` and other `members`.
 
-NetInfra
---------
+The `coordinators` are defined in a well-known unambiguous ordering,
+so that at any point in time there's a single well-known `lead
+coordinator`. Whenever the `lead coordinator` is unavailable, the next
+in the list assumes that role, and so on.
 
-The NetInfra team coordinates among infrastructure operators, builds and maintains
-tools for the infrastructure, and operates some of the infrastructure. Importantly,
-this team does not operate all of the infrastructure because of decentralization.
+A `member` is anyone who volunteers to contribute to that teams function. This is the
+list of people to make requests to, for example, or to invite to meetings related to
+that team function.
 
-The network infrastructure encompasses mainnet and one or more testnets. It includes
-components such as well-known introducer nodes, DNS bootstrap nodes, monitoring systems
-(such as chain-fork detectors), block explorers, mining infrastructure, full nodes,
-web wallets, API services, and more. Coordinating among the operators of these different
-parts of infrastructure is crucial.
+Selecting Roles
+~~~~~~~~~~~~~~~
 
-**Coordinator:** ???
+Presently these roles are established in an informal, centralized process. Teams are
+organized by the Org Team. Please feel free to ask the Org Team coordinator to join
+any particular team.
 
-**Assistant:** ???
+Anywhere there are '???' we need volunteers!
 
-**Members:** ???
-
-
-Community Services
-------------------
-
-Possible functions: operating infrastructure for the community, eg. chat,
-forums. Gathering resources for users. Coordinating events.
-
-**Coordinator:** ???
-
-**Assistant:** ???
-
-**Members:** ???
-
-
-Other Teams
-===========
-
-This page might be missing teams or there may be collaborations that are best done
-outside the scope of this page (perhaps to be less affiliated with ZECC in the short
-term). If you have ideas for new teams to form, or wish to link to other teams, ping
-the Org Team here.
