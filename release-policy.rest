@@ -18,7 +18,15 @@ and packaging infrastructor is managed by a CI coordinator. See the
 Release Lifecycle
 =================
 
-**States:** planned, release candidates, released, deprecated
+**States:** planned → release candidates → active release → deprecated
+
+We do time-based releases, so a planned release is primarily defined by a target release date more than a specific feature set. If features aren't ready by a cut-off date, they are postponed.
+
+A `release candidate` here is a target for pre-release testing. (We haven't committed to whether this has it's own version, packaging, etc… or if it's a concept internal to our testing infrastructure.)
+
+An `active release` version is available to the public. We aim to provide some level of support for all active releases on our target platforms. (TODO: Define that level of support.)
+
+We do not offer support for a `deprecated` release and we strongly advise users to upgrade those versions.
 
 **Deprecation Timeline:** We don't promise to support any release longer than 4 months from its release date.
 
