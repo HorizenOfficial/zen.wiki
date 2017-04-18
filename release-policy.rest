@@ -20,7 +20,7 @@ Release Lifecycle
 
 **States:** planned → release candidates → active release → deprecated
 
-We do time-based releases, so a planned release is primarily defined by a target release date more than a specific feature set. If features aren't ready by a cut-off date, they are postponed.
+We do time-based releases, so a `planned release` is primarily defined by a target release date more than a specific feature set. If features aren't ready by a cut-off date, they are postponed.
 
 A `release candidate` here is a target for pre-release testing. (We haven't committed to whether this has it's own version, packaging, etc… or if it's a concept internal to our testing infrastructure.)
 
