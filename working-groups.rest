@@ -72,6 +72,7 @@ Ping @nathan if you'd like to make any of these happen or propose new ones:
 - Development Infrastructure
 - Network Infrastructure
 - Community Engagement
+- Berkeley DB replacement (@daira, @bitcartel)
 
 
 Background
