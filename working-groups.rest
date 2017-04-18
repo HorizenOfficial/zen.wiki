@@ -18,10 +18,10 @@ Note: This page refers to people by their `chat.zcashcommunity.com` handles.
 Working Groups
 ==============
 
-Org Team
---------
+Meta
+----
 
-This "meta-team" organizes other teams. For now this function is handled by @nathan
+This "meta-working-group" organizes other working groups. For now this function is handled by @nathan
 representing the ZECC company. ZECC has two explicit goals:
 
 1. Keep Zcash protocol development and software development on track, making progress
