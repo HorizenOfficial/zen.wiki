@@ -59,6 +59,14 @@ packages software.
 
 **Members:** ???
 
+Infrastructure
+--------------
+
+The infrastructure team works on the automation and deployment of all ZECC-hosted services and systems, and monitoring thereof.
+
+**Coordinators:** @kevin
+
+**Members:** @nathan
 
 Proposed Working Groups
 =======================
