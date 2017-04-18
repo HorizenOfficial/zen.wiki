@@ -39,7 +39,7 @@ Interleaved CI Deployments
 
 **Status:** This idea needs reinfement and is not yet active.
 
-- Two CI environments: experimental and production
+- Two CI [[environments]]: developmental and production
 - Production environment defines release process.
 - Production environment is only changed with explicit releases on known
   dates interleaved with releases. (Maybe 1st Tuesday of each month?)
