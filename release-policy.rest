@@ -18,13 +18,13 @@ and packaging infrastructor is managed by a CI coordinator. See the
 Release Lifecycle
 =================
 
-**Status:** This idea needs reinfement and is not yet active.
-
 **States:** planned, release candidates, released, deprecated
 
 **Deprecation Timeline:** We don't promise to support any release longer than 4 months from its release date.
 
 **Note:** We are actively considering adding an 'auto-senescence' feature to halt nodes when they detect they are older than this threshold. See `#2274 <https://github.com/zcash/zcash/issues/2274>`_.
+
+**Packaging Issue:** This schedule means we can't fit into some platforms, such as the standard debian stable distribution. We'll update our target platforms based on this policy moving forward.
 
 Release Candidates
 ==================
