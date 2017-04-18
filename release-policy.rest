@@ -26,7 +26,7 @@ A `release candidate` here is a target for pre-release testing. (We haven't comm
 
 An `active release` version is available to the public. We aim to provide some level of support for all active releases on our target platforms. (TODO: Define that level of support.)
 
-We do not offer support for a `deprecated` release and we strongly advise users to upgrade those versions.
+We do not offer support for a `deprecated` release and we strongly advise users to upgrade those versions. We do offer support for upgrading.
 
 **Deprecation Timeline:** We don't promise to support any release longer than 4 months from its release date.
 
