@@ -34,8 +34,8 @@ We do not offer support for a `deprecated` release and we strongly advise users 
 
 **Packaging Issue:** This schedule means we can't fit into some platforms, such as the standard debian stable distribution. We'll update our target platforms based on this policy moving forward.
 
-Interleaved CI Deployments
-==========================
+Interleaved CI Releases
+=======================
 
 - Two CI [[environments]]: developmental and production
 - Production environment defines release process.
