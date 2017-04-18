@@ -26,25 +26,6 @@ Release Lifecycle
 
 **Packaging Issue:** This schedule means we can't fit into some platforms, such as the standard debian stable distribution. We'll update our target platforms based on this policy moving forward.
 
-Release Candidates
-==================
-
-**Status:** This idea needs reinfement and is not yet active.
-
-- released some time (how long?) prior to official release dates.
-- has a version `X.Y.Z-rcN` for an upcoming release `X.Y.Z`. (**FIXME:** Define what the debian package version is, link to that here.)
-- follows identical release process
-
-  + the only differences, ideally, are:
-
-    * the version is different.
-    * we don't post a blog announcement (but we still announce it in ``#zcash-dev`` and the forum).
-
-  + similarities include:
-
-    * same github, git, CI, deterministic build, and packaging flow
-    * same deployments (eg testnet)
-
 Interleaved CI Deployments
 ==========================
 
@@ -55,3 +36,11 @@ Interleaved CI Deployments
 - Production environment is only changed with explicit releases on known
   dates interleaved with releases. (Maybe 1st Tuesday of each month?)
 
+Other Unadopted Proposals
+=========================
+
+These are brainstorms we haven't adopted yet:
+
+- 'release preview' style (Nathan formerly called these 'release candidates'): An early, unannounced release with a clear `-rcN` version suffix. Early adopters can play with it. If there are no "sufficiently big" bugs by a timeout/deadline, that becomes the next stable release.
+- frequent vs stable channels: release most frequent updates, and every N (or T time) the next release is a 'stable' release. Some users stick to stable only updates, but those who want newer features use the frequent channel. (This is similar to debian stable/testing.)
+- Str4d mentions this: http://nvie.com/posts/a-successful-git-branching-model/
