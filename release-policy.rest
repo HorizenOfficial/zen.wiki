@@ -24,7 +24,7 @@ Release Lifecycle
 
 **Deprecation Timeline:** We don't promise to support any release longer than 4 months from its release date.
 
-**Note:** We are actively considering adding an 'auto-senescence' feature to halt nodes when they detect they are older than this threshold. See #2274.
+**Note:** We are actively considering adding an 'auto-senescence' feature to halt nodes when they detect they are older than this threshold. See `#2274 <https://github.com/zcash/zcash/issues/2274>`_.
 
 Release Candidates
 ==================
