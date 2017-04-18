@@ -15,13 +15,16 @@ Releases are managed by a release coordinator. The continuous integration
 and packaging infrastructor is managed by a CI coordinator. See the
 [[working groups]] page for those roles.
 
-Deprecation
-===========
+Release Lifecycle
+=================
 
 **Status:** This idea needs reinfement and is not yet active.
 
-We'd like to introduce a consistent official deprecation policy, such
-that we stop supporting releases which are sufficiently old.
+**States:** planned, release candidates, released, deprecated
+
+**Deprecation Timeline:** We don't promise to support any release longer than 4 months from its release date.
+
+**Note:** We are actively considering adding an 'auto-senescence' feature to halt nodes when they detect they are older than this threshold. See #2274.
 
 Release Candidates
 ==================
