@@ -37,8 +37,6 @@ We do not offer support for a `deprecated` release and we strongly advise users 
 Interleaved CI Deployments
 ==========================
 
-**Status:** This idea needs reinfement and is not yet active.
-
 - Two CI [[environments]]: developmental and production
 - Production environment defines release process.
 - Production environment is only changed with explicit releases on known
