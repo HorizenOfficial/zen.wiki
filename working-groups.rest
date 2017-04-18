@@ -62,11 +62,20 @@ packages software.
 Development Infrastructure
 --------------------------
 
-The infrastructure team manages development infrastructure including continunuous integration, performance measurement, and packaging systems.
+The DevInfra working group manages development infrastructure including continunuous integration, performance measurement, and packaging systems.
 
 **Coordinators:** @kevin
 
 **Members:** @nathan
+
+Network Infrastructure
+----------------------
+
+The NetInfra working group manages development and operation of infrastructure for the Zcash blockchain, including monitoring systems, community faucets and explorers, bootstrap nodes, Tor nodes, and so on.
+
+**Coordinators:** @kevin
+
+**Members:** …
 
 Proposed Working Groups
 =======================
