@@ -48,6 +48,7 @@ Infrastructure Desiderata
 - we can continue merging new PRs for the next release even while 'grinding' on the upcoming release candidate.
 - release process is as automated as possible.
 - package deployments are as automated as possible.
+- people outside ZcashCo can securely use the CI.
 
 Other Unadopted Proposals
 =========================
