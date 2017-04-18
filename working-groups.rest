@@ -55,7 +55,7 @@ software, selects pull requests for inclusion in the `zcashd` software,
 ensures that the release *quality* and *schedule* are consistent, and
 packages software.
 
-**Coordinators:** @nathan
+**Coordinators:** @nathan, @daira
 
 **Members:** ???
 
