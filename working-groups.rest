@@ -59,10 +59,10 @@ packages software.
 
 **Members:** ???
 
-Infrastructure
---------------
+Development Infrastructure
+--------------------------
 
-The infrastructure team works on the automation and deployment of all ZECC-hosted services and systems, and monitoring thereof.
+The infrastructure team manages development infrastructure including continunuous integration, performance measurement, and packaging systems.
 
 **Coordinators:** @kevin
 
