@@ -13,5 +13,7 @@ Topics Queue
 
 Unsorted Topic Proposals
 ========================
+
+* Viewing keys
  
 Also see `Previous topical meetings and notes <https://github.com/Electric-Coin-Company/zecc-private/wiki/Engineering-meeting-notes>`_.
