@@ -28,7 +28,7 @@ An `active release` version is available to the public. We aim to provide some l
 
 We do not offer support for a `deprecated` release and we strongly advise users to upgrade those versions. We do offer support for upgrading.
 
-**Deprecation Timeline:** We don't promise to support any release longer than 4 months from its release date.
+**Deprecation Timeline:** We don't promise to support any release longer than 4 months from its release date. Specifically the deprecation date is the 4th such third-Tuesday after that version's release date. This is true even if newer releases adopt a new schedule.
 
 **Note:** We are actively considering adding an 'auto-senescence' feature to halt nodes when they detect they are older than this threshold. See `#2274 <https://github.com/zcash/zcash/issues/2274>`_.
 
