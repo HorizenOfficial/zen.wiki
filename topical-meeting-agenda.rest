@@ -7,13 +7,14 @@ Topics Queue
 
 #. 2017-04-11 "HF1" - Protocol Safety Hardfork (pre-Sapling)
 #. 2017-04-18 Release Lifecycle, end-of-lifing old versions for sanity and safety
-#. 2017-04-18 XCAT next steps **[meeting cancelled due to travel -- need to reschedule XCAT]**
-#. 2017-04-25 CI improvements - incl. Dev CI deployment
+#. 2017-04-25 1.0.8-1 Post-Mortem
 #. 2017-05-02 RPC roadmapping: how should it evolve?
 
 Unsorted Topic Proposals
 ========================
 
 * Viewing keys
- 
+* XCAT (was cancelled due to travel)
+* CI improvements - incl. Dev CI deployment - was bumped by 1.0.8-1 Post-Mortem which overlaps a bit.
+
 Also see `Previous topical meetings and notes <https://github.com/Electric-Coin-Company/zecc-private/wiki/Engineering-meeting-notes>`_.
