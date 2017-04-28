@@ -77,6 +77,16 @@ The NetInfra working group manages development and operation of infrastructure f
 
 **Members:** …
 
+Berkeley DB Replacement
+-----------------------
+
+The Berkeley DB Replacement working group manages the migration of the wallet database format from BerkeleyDB
+to SQLite.  The goal is improve reliability. The transition should be as seamless as possible for users.
+
+**Coordinators:** @daira @bitcartel
+
+**Members:**
+
 Proposed Working Groups
 =======================
 
@@ -89,7 +99,7 @@ Ping @nathan if you'd like to make any of these happen or propose new ones:
 - Development Infrastructure
 - Network Infrastructure
 - Community Engagement
-- Berkeley DB replacement (@daira, @bitcartel)
+- Berkeley DB Replacement
 
 
 Background
