@@ -1,5 +1,7 @@
 # Zcash Mining Guide
 
+Translations available [here](https://github.com/zcash/zcash-docs).
+
 Welcome! This guide is intended to get you mining Zcash, a.k.a. "ZEC", on the Zcash mainnet. The unit for mining is Sol/s (Solutions per second).
 
 If you run into snags, please let us know. There's plenty of work needed to make this usable and your input will help us prioritize the worst sharpest edges earlier. For user help, we recommend using our forum:
