@@ -14,5 +14,6 @@ Our supported platforms policy is as follows, largely inspired by the `Tahoe-LAF
   #. Ex: if the pre-release test suite fails only on debian, the release is blocked on all platforms.
 
 - Furthermore, for pre-release testing, we should run tests of candidate packages on default systems which don't even have developer tools, unless those tools come by default on that platform.
+- For platforms which have frequent updates, such as *debian testing*, we should upgrade all installed packages on the builders during each `CI deployment`.
 
 By contrast `unsupported platforms` do not block progress. These may still have buildbot builders, partial test suites. Unsupported platforms should still use default configurations, or be appropriately named to distinguish their uniqueness.
