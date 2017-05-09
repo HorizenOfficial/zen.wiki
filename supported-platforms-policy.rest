@@ -11,7 +11,7 @@ Our supported platforms policy is as follows, largely inspired by the `Tahoe-LAF
 - if build/testing for a supported platform fails, this blocks progress on all platforms.
 
   #. Ex: if the merge-acceptance test suite fails only on osx, but not other platforms, a merge should fail.
-  #. Ex: if the pre-release test suite fails only on debian
+  #. Ex: if the pre-release test suite fails only on debian, the release is blocked on all platforms.
 
 - Furthermore, for pre-release testing, we should run tests of candidate packages on default systems which don't even have developer tools, unless those tools come by default on that platform.
 
