@@ -4,6 +4,8 @@
 
 This policy is new as of 2017-05-09.
 
+.. contents::
+
 Milestones
 ==========
 
