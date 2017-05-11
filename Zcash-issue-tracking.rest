@@ -124,3 +124,9 @@ identify and clean up those labels since they are technical debt.
   notification. Also, the purpose should be evident entirely from
   the name. This is tricky, and it's often the case that different people
   will begin using labels differently to represent different things.
+
+Deprecated labels
+~~~~~~~~~~~~~~~~~
+
+* ``user support`` -> User Support project
+* ``user follow-up`` -> User Support project, Follow-up column
