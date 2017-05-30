@@ -7,6 +7,7 @@ Topics Queue
 
 #. 2017-05-16 Payment Disclosure Demo + various tickets.
 #. 2017-05-23 XCAT
+#. 2017-05-30 Block/Transaction validation efficiency; mempool protections; merge tool(?)
 
 Unsorted Topic Proposals
 ========================
