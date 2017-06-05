@@ -1,0 +1,87 @@
+.. contents::
+
+Sapling planning Meeting 6/5
+====================================================
+Intro
+++++++
+- Agenda: https://github.com/zcash/zcash/wiki/Sapling-Planning
+- Additional working group meetings (crypto focused)
+- Sapling channel on rocketchat
+- Zooko will void features based on UX impact
+
+Key plurality/pub key diversification
++++++++++++++++++++++++++++++++++++++
+- `#570 <https://github.com/zcash/zcash/issues/570>`_
+- multiple payment addresses for given spending key 
+- exchanges like multiple payment addresses
+- identity separation from spending ability
+- Zooko previously mentioned hesitation for UX purposes
+
+  - option of multiple public keys could be confusing
+  - Daira thinks it's simpler for users - don't have to think about linkability
+  - multiple distinct addresses might not alleviate performance addresses
+  - perhaps twice as large key size + performance issues
+  - backup and restore
+  - export + import
+  - payment requests
+  - stealth addresses
+- different interfaces can augment basic fundamental UX vs more advanced UX
+- opsec implications
+- how indistinguishable current addresses are (making users aware of how groups of addresses associate with a spending key)
+- z_listaddresses is used to show addresses in wallet
+
+Multi-sig
++++++++++
+- `#782 <https://github.com/zcash/zcash/issues/782>`_
+- protocol gets threshold sigs for free (Zooko doesn't like b/c need to be interactively built)
+- privacy properties of threshold vs merkle construction 
+
+  - both hide subset of keys signing
+  - max size of group
+- bitcoin multisig mostly used by businesses, not end-users
+- elegant to implement multisig by piggybacking off of pay to verification key style payments
+
+  - need to satisfy zksnark
+  - allows private multisig, bolt, timelocked funds #344, etc
+  - separate from zkproof
+  - easier to implement, audit, prove
+  - need separate parameters 
+  - shielded xcat
+
+viewing keys + proof of payment
++++++++++++++++++++++++++++++++
+- viewing keys: `#406 <https://github.com/zcash/zcash/issues/406>`_
+- proof of payment: `#737 <https://github.com/zcash/zcash/issues/737>`_
+- restart process + separate meeting for greater selective disclosure
+- currently incoming viewing keys, potentially performance problem with outgoing
+- totality - viewing key is associated with every payment
+- selective disclosure of transactions
+
+  - current work uses same onetime use-key for both outgoing (ie, payment + change)
+- disclose memo fields w/o disclosing other data (not necessarily hard to do in the future)
+- different proof for spends + sending gives performance improvements + single ephemeral key per send
+
+  - construct 2 proofs - one for spend, one for change
+  - `#2171 <https://github.com/zcash/zcash/issues/2171>`_
+  - currently JS have 2 inputs + 2 outputs
+  - 1 circuit for spending token (structure of commitment + balances) + second one for sending payment
+  - splits cleanly, more complicated for UIT
+  - privacy perspective - leaking output (close to Monero ringCT - dummy outputs)
+  - dummy outputs are cheap (much smaller in computation than input side)
+  - empirical analysis 
+  - default gives better anonymity set
+  - current privacy leak when mixing js with transparent inputs/outputs
+- usability: privacy nob
+
+  - best privacy by default
+  - privacy button vs not-privacy button
+  - if we want to maintain status quo force all js to have 2 output fields
+  - needs fixed distribution
+  - poor usability + distinguishing users
+
+UIT
++++
+- `#2424 <https://github.com/zcash/zcash/issues/2424`_
+- splitting circuit makes significantly easier
+- add additional field to commitment 
+- discuss more in future meeting
