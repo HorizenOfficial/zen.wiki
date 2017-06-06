@@ -52,32 +52,14 @@ Coins are mined into a t-addr (transparent address), but can only be spent to a 
 
 If you're mining by yourself or at home, you're most likely to succeed if you join an existing mining pool. See this community-maintained [list of mining pools](https://www.zcashcommunity.com/mining/mining-pools/) for further instructions.
 
-## Modifications
+
+### P2PKH transactions
+
+The internal `zcashd` miner inherited from Bitcoin used P2PK for coinbase transactions, but Zcash 1.0.6 and later [use P2PKH by default](https://github.com/zcash/zcash/issues/945), following the trend for Bitcoin.
+
+
+## Configuration options
 
 ### Mine to a single address
 
-The internal `zcashd` miner uses a new transparent address for each mined block. If you want to instead use the same address for every mined block, find the following line in both `src/miner.cpp` (in the function `ProcessBlockFound()`) and `src/wallet/wallet.cpp` (in the function `CommitTransaction()`):
-
-```cpp
-reservekey.KeepKey();
-```
-
-Remove or comment out that line in both places.
-
-zcashd 1.0.6 will have out-of-the-box support for mining to a specified address using the ``-mineraddress=`` option.
-
-### Use P2PKH transactions
-
-The internal `zcashd` miner inherited from Bitcoin uses P2PK for coinbase transactions. The trend in the Bitcoin blockchain has been to use P2PKH instead.
-
-zcashd 1.0.6 and later [will use P2PKH by default](https://github.com/zcash/zcash/issues/945). In the meantime, if you want to use P2PKH for your coinbase transactions, find the following line in `src/miner.cpp` (in the function `CreateNewBlockWithKey()`):
-
-```cpp
-CScript scriptPubKey = CScript() << ToByteVector(pubkey) << OP_CHECKSIG;
-```
-
-Change it to:
-
-```cpp
-CScript scriptPubKey = CScript() << OP_DUP << OP_HASH160 << ToByteVector(pubkey.GetID()) << OP_EQUALVERIFY << OP_CHECKSIG;
-```
+The internal `zcashd` miner uses a new transparent address for each mined block. If you want to instead use the same address for every mined block, use the ``-mineraddress=`` option available in Zcash 1.0.6 and later.
