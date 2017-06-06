@@ -9,6 +9,7 @@ Topics Queue
 #. 2017-05-23 XCAT
 #. 2017-05-30 Block/Transaction validation efficiency; mempool protections; merge tool(?)
 #. 2017-06-06 Project Beswick
+#. 2017-06-13 Existing Database Design / Implementation Overview - *Simon & Daira*
 
 Unsorted Topic Proposals
 ========================
