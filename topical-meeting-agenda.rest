@@ -9,11 +9,12 @@ Topics Queue
 #. 2017-05-23 XCAT
 #. 2017-05-30 Block/Transaction validation efficiency; mempool protections; merge tool(?)
 #. 2017-06-06 Project Beswick
-#. 2017-06-13 Existing Database Design / Implementation Overview - *Simon & Daira*
+#. 2017-06-13 Infrastructure knowledge-share 
 
 Unsorted Topic Proposals
 ========================
 
+* Existing Database Design / Implementation Overview - *Simon & Daira*
 * Experimental Features (maybe use payment disclosure as a good case).
 * Database Migrations
 * Viewing keys - (Per txn? Recipient attestation?)
