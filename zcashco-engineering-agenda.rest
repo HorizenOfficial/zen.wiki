@@ -9,7 +9,7 @@
   + Are there any ad-hoc team meetings?
 
 * Roadmap Update
-* `engineering meeting agenda label`_
+* `engineering meeting agenda label`_ (deprecated?)
 * One of Three Meeting Types (old three-week cycle 1.0.0 to 1.0.9):
 
   #. Big Picture Planning - check the [[roadmap]] priorities
