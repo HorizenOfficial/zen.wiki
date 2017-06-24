@@ -27,7 +27,7 @@ If you're starting from a new virtual machine, sudo may not come installed. See 
 
 #### libgomp1 or libstdc++6 version problems
 
-These libraries are provided with gcc/g++. If you see errors related to updating them, you may need to upgrade your gcc/g++ packages to at least version 4.9 or later. First check which version you have using ``g++ --version``; if it is before 4.9 then you will need to upgrade.
+These libraries are provided with gcc/g++. If you see errors related to updating them, you may need to upgrade your gcc/g++ packages to version 4.9 or later. First check which version you have using ``g++ --version``; if it is before 4.9 then you will need to upgrade.
 
 On Ubuntu Trusty, you can install gcc/g++ 4.9 as follows:
 
