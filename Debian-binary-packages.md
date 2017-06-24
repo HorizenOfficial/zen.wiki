@@ -31,11 +31,9 @@ These libraries are provided with gcc/g++. If you see errors related to updating
 
 On Ubuntu Trusty, you can install gcc/g++ 4.9 as follows:
 
-```
-$ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-$ sudo apt-get update
-$ sudo apt-get install g++-4.9
-```
+    sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+    sudo apt-get update
+    sudo apt-get install g++-4.9
 
 ### Tor
 
