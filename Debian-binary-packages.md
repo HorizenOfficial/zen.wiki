@@ -25,6 +25,18 @@ Lastly you can run `zcash-fetch-params` to fetch the zero-knowledge parameters, 
 
 If you're starting from a new virtual machine, sudo may not come installed. See this issue for instructions to get up and running: https://github.com/zcash/zcash/issues/1844
 
+#### libgomp1 or libstdc++6 version problems
+
+These libraries are provided with gcc/g++. If you see errors related to updating them, you may need to upgrade your gcc/g++ packages to at least version 4.9 or later. First check which version you have using ``g++ --version``; if it is before 4.9 then you will need to upgrade.
+
+On Ubuntu Trusty, you can install gcc/g++ 4.9 as follows:
+
+```
+$ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+$ sudo apt-get update
+$ sudo apt-get install g++-4.9
+```
+
 ### Tor
 
 The repository is also accessible via Tor, after installing the `apt-transport-tor` package, at the address zcaptnv5ljsxpnjt.onion. Use the following pattern in your sources.list file: `deb [arch=amd64] tor+http://zcaptnv5ljsxpnjt.onion/ jessie main`
