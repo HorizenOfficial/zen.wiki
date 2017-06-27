@@ -2,6 +2,30 @@
  Topical Meeting Agenda
 ========================
 
+Common Agenda
+=============
+
+Most Topical Meetings reuse this common agenda:
+
+#. Clarify the topic and describe take-away goals. (~1 minute)
+#. Summarize the status of the topical area: (~4 minutes)
+
+   * If it's new to most of the audience give an intro/overview.
+   * If it's familiar to most give a summary of recent progress.
+
+#. Main agenda - defined by meeting MC. ~40 minutes.
+#. Conclusion: ~5 minutes
+
+   * Were the meeting goals in step 1 met?
+   * Are the follow up tasks and owners clear?
+   * Any parting thoughts.
+
+MC tips
+-------
+
+- If any subtopic takes too much time and is important to make progress
+  on, spin off a follow up meeting with a focused group.
+
 Topics Queue
 ============
 
