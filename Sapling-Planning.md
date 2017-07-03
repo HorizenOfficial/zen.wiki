@@ -1,3 +1,21 @@
+# Meeting 2017-07-03
+
+**Agenda:**
+
+1. When is the next meeting? (August 7)
+2. When is the next Sapling working group meeting? (TBD, contact sean@z.cash and invite your friends!)
+3. Topics:
+   * BLS12-381 (https://github.com/zcash/zcash/issues/2502)
+   * Groth16 (https://github.com/zcash/zcash/issues/2465)
+      * pay-to-verification-key indistinguishability (https://github.com/zcash/zcash/issues/2425)
+      * Simpler MPC (https://github.com/zcash/zcash/issues/2247)
+   * Bellman prototype of circuits
+      * Implementation of new multiexp algorithm
+      * Streamed proving
+      * Prototype of embedded curve (for CRH)
+      * Prototype of MiMC
+4. Review of tickets: https://github.com/zcash/zcash/projects/7
+
 # Meeting 2017-06-05
 
 No decisions are being made today, just brainstorming.
