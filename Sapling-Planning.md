@@ -16,6 +16,8 @@
       * Prototype of MiMC
 4. Review of tickets: https://github.com/zcash/zcash/projects/7
 
+Meeting notes: https://github.com/zcash/zcash/wiki/Sapling-planning-notes#sapling-planning-meeting-7-3
+
 # Meeting 2017-06-05
 
 No decisions are being made today, just brainstorming.
@@ -28,4 +30,4 @@ No decisions are being made today, just brainstorming.
 4. Selective disclosure: viewing keys ([#406](https://github.com/zcash/zcash/issues/406)), proof of payment ([#737](https://github.com/zcash/zcash/issues/737))
 5. User issued tokens ([#2424](https://github.com/zcash/zcash/issues/2424))
 
-Notes from meeting: https://github.com/zcash/zcash/wiki/Sapling-planning-notes
+Meeting notes: https://github.com/zcash/zcash/wiki/Sapling-planning-notes#sapling-planning-meeting-6-5
