@@ -44,5 +44,6 @@ Unsorted Topic Proposals
 * Viewing keys - (Per txn? Recipient attestation?)
 * Security Issue Postmortem
 * CI improvements - incl. Dev CI deployment - was bumped by 1.0.8-1 Post-Mortem which overlaps a bit.
+* Porting PRs from upstream
 
 Also see `Previous topical meetings and notes <https://github.com/Electric-Coin-Company/zecc-private/wiki/Engineering-meeting-notes>`_.
