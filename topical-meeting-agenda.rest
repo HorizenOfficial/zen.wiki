@@ -46,9 +46,8 @@ Topics Queue
 Unsorted Topic Proposals
 ========================
 
-* Database Reliability - needs an owner!
+* Database Reliability / Database Migration - needs an owner!
 * Experimental Features (maybe use payment disclosure as a good case).
-* Database Migrations
 * Viewing keys - (Per txn? Recipient attestation?)
 * Security Issue Postmortem
 * Porting PRs from upstream
