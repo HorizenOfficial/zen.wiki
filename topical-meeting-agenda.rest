@@ -35,6 +35,7 @@ Topics Queue
 #. 2017-06-06 Project Beswick
 #. 2017-06-13 Infrastructure knowledge-share 
 #. 2017-07-11 Existing Database Design / Implementation Overview - *Simon & Daira*
+#. 2017-07-25 CI Improvements - *Nathan-ish*
 
 Unsorted Topic Proposals
 ========================
@@ -43,7 +44,6 @@ Unsorted Topic Proposals
 * Database Migrations
 * Viewing keys - (Per txn? Recipient attestation?)
 * Security Issue Postmortem
-* CI improvements - incl. Dev CI deployment - was bumped by 1.0.8-1 Post-Mortem which overlaps a bit.
 * Porting PRs from upstream
 
 Also see `Previous topical meetings and notes <https://github.com/Electric-Coin-Company/zecc-private/wiki/Engineering-meeting-notes>`_.
