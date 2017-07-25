@@ -46,12 +46,10 @@ Topics Queue
 Unsorted Topic Proposals
 ========================
 
-* Database Reliability / Database Migration - needs an owner!
+* Database Reliability / Database Migration - *Daira*
 * Experimental Features (maybe use payment disclosure as a good case).
 * Viewing keys - (Per txn? Recipient attestation?)
 * Security Issue Postmortem
 * Porting PRs from upstream
-* Sapling: Pay-to-Verification-Key
-* Sapling: asymmetric payment construction (#2277)
 
 Also see `Previous topical meetings and notes <https://github.com/Electric-Coin-Company/zecc-private/wiki/Engineering-meeting-notes>`_.
