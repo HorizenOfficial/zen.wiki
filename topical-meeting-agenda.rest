@@ -36,14 +36,23 @@ Topics Queue
 #. 2017-06-13 Infrastructure knowledge-share 
 #. 2017-07-11 Existing Database Design / Implementation Overview - *Simon & Daira*
 #. 2017-07-25 CI Improvements - *Nathan-ish*
+#. 2017-08-01 XCAT - *Jay & Ariel*
+#. 2017-08-08 Pay-To-Verification-Key - *Sean*
+#. 2017-08-15 What's left for Payment Disclosure? - *Simon*
+#. 2017-08-22
+#. 2017-08-29
+
 
 Unsorted Topic Proposals
 ========================
 
+* Database Reliability - needs an owner!
 * Experimental Features (maybe use payment disclosure as a good case).
 * Database Migrations
 * Viewing keys - (Per txn? Recipient attestation?)
 * Security Issue Postmortem
 * Porting PRs from upstream
+* Sapling: Pay-to-Verification-Key
+* Sapling: asymmetric payment construction (#2277)
 
 Also see `Previous topical meetings and notes <https://github.com/Electric-Coin-Company/zecc-private/wiki/Engineering-meeting-notes>`_.
