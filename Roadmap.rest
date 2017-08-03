@@ -11,10 +11,10 @@ This is a sorted priority list:
 #. Security Incident Response (fire-fighting 100% effort as necessary)
 #. Continuous Improvement (consistent fraction of our team-time)
 #. Payment Disclosure
-#. Delegated Proving T (from a t-addr to a z-addr)
+#. Payment Offloading (technical name: Delegated Proving T)
 #. XCAT
 #. Core Circuit improvements (improve security, speed, or RAM w/out other degradations)
-#. User-Defined Assets (UDA)
+#. User Issued Tokens (was "User-Defined Assets / UDA")
 
 We focus on the first item until:
 
