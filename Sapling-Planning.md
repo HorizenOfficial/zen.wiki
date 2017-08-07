@@ -1,3 +1,11 @@
+# Meeting 2017-08-07
+
+**Agenda:**
+1. When is the next meeting? (September 5)
+2. Topics:
+   * Awesome pre-announcement.
+   * pay-to-verification-key presentation
+
 # Meeting 2017-07-03
 
 **Agenda:**
