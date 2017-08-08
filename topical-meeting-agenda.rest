@@ -7,6 +7,7 @@ Common Agenda
 
 Most Topical Meetings reuse this common agenda:
 
+#. Select upcoming topics for at least the next two weeks.
 #. Clarify the topic and describe take-away goals. (~1 minute)
 #. Summarize the status of the topical area: (~4 minutes)
 
