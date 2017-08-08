@@ -39,7 +39,7 @@ Topics Queue
 #. 2017-07-25 CI Improvements - *Nathan-ish*
 #. 2017-08-01 XCAT - *Jay & Ariel*
 #. 2017-08-08 1.0.11 release planning - *Nathan*
-#. 2017-08-15 HF0 - *Nathan*
+#. 2017-08-15 HF0 Wishlist Ticket Review - *Nathan*
 #. 2017-08-22 Bitcore support, TREZOR, insight, etc… - *Str4d* (Unconfirmed)
 #. 2017-09-05
 #. 2017-09-12 Database Reliability / Database Migration - *Daira*
