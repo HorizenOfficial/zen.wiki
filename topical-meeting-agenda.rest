@@ -38,16 +38,17 @@ Topics Queue
 #. 2017-07-11 Existing Database Design / Implementation Overview - *Simon & Daira*
 #. 2017-07-25 CI Improvements - *Nathan-ish*
 #. 2017-08-01 XCAT - *Jay & Ariel*
-#. 2017-08-08 1.0.11 release planning
-#. 2017-08-15 What's left for Payment Disclosure? - *Simon*
-#. 2017-08-22
-#. 2017-08-29
+#. 2017-08-08 1.0.11 release planning - *Nathan*
+#. 2017-08-15 HF0 - *Nathan*
+#. 2017-08-22 Bitcore support, TREZOR, insight, etc… - *Str4d* (Unconfirmed)
+#. 2017-09-05
+#. 2017-09-12 Database Reliability / Database Migration - *Daira*
+
 
 
 Unsorted Topic Proposals
 ========================
 
-* Database Reliability / Database Migration - *Daira*
 * Experimental Features (maybe use payment disclosure as a good case).
 * Viewing keys - (Per txn? Recipient attestation?)
 * Security Issue Postmortem
