@@ -41,8 +41,9 @@ Topics Queue
 #. 2017-08-08 1.0.11 release planning - *Nathan*
 #. 2017-08-15 HF0 Wishlist Ticket Review - *Nathan*
 #. 2017-08-22 Bitcore support, TREZOR, insight, etc… - *Str4d*
-#. 2017-09-05
+#. 2017-09-05 Sapling planning - *Sean* (eng meeting bumped one day due to company holiday)
 #. 2017-09-12 Database Reliability / Database Migration - *Daira*
+#. 2017-09-19 Documentation - *Paige*
 
 
 
