@@ -6,6 +6,13 @@
    * Progress on implementations and papers
    * Auditing
    * Timelines / feature selection
+3. Takeaways:
+   * PRIORITY: "Skeleton implementation"/"PoC" of next protocol based on minimal changes
+   * PRIORITY: Auditing process for pairing crate
+   * PRIORITY: Inter-operability testing for pairing crate, automated benchmarking
+   * MPC paper/implementations are almost done; presentation next week
+   * Work being done on new zerocash v. next protocol paper, should have more concrete options available next month
+   * Implementation work on pay-to-verification-key
 
 # Meeting 2017-08-07
 
