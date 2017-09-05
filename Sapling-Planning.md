@@ -1,3 +1,12 @@
+# Meeting 2017-09-05
+
+**Agenda:**
+1. When is the next meeting? (October 3)
+2. Topics:
+   * Progress on implementations and papers
+   * Auditing
+   * Timelines / feature selection
+
 # Meeting 2017-08-07
 
 **Agenda:**
