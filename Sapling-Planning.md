@@ -1,7 +1,7 @@
 # Meeting 2017-09-05
 
 **Agenda:**
-1. When is the next meeting? (October 3)
+1. When is the next meeting? ~~(October 3)~~ changed to September 25
 2. Topics:
    * Progress on implementations and papers
    * Auditing
