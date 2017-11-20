@@ -6,15 +6,15 @@ This is provisional and may be totally inaccurate.
 - 2018-03-12 v1.0.13 autosenescence
 - 2018-03-26 v1.1.0 release
 - 2018-04-23 v1.0.14 autosenescence
-- 2018-05-07 NU0 ACTIVATE
 - 2018-05-07 v1.1.1 release
 - 2018-06-04 v1.0.15 autosenescence
 - 2018-06-18 v2.0.0 release
+- 2018-06-25 NU0 ACTIVATE
 - 2018-07-16 v1.1.0 autosenescence
-- 2018-07-30 Sapling ACTIVATE
 - 2018-07-30 v2.0.1 release
 - 2018-08-27 v1.1.1 autosenescence
 - 2018-09-10 v2.0.2 release
+- 2018-09-17 Sapling ACTIVATE
 - 2018-10-08 v2.0.0 autosenescence
 - 2018-10-22 v2.0.3 release
 - 2018-11-19 v2.0.1 autosenescence
