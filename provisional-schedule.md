@@ -1,3 +1,5 @@
+This is provisional and may be totally inaccurate.
+
 - 2017-11-20 v1.0.13 release
 - 2018-01-01 v1.0.14 release
 - 2018-02-12 v1.0.15 release
