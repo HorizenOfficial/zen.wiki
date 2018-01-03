@@ -19,11 +19,11 @@ distinct features.
 Testing
 -------
 
-Add unit tests for zcash under `./src/gtest`. 
+Add unit tests for zcash under ``./src/gtest``. 
 
-To list all tests, run `./src/zcash-gtest --gtest_list_tests`.
+To list all tests, run ``./src/zcash-gtest --gtest_list_tests``.
 
-To run a subset of tests, use a regular expression with the flag `--gtest_filter`. Example:
+To run a subset of tests, use a regular expression with the flag ``--gtest_filter``. Example:
 
 ```
 ./src/zcash-gtest --gtest_filter=DeprecationTest.*
