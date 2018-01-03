@@ -16,6 +16,19 @@ distinct features.
 .. _`Bitcoin Core`: https://github.com/bitcoin/bitcoin
 .. _`Zcash protocol`: https://github.com/zcash/zips/blob/master/protocol/protocol.pdf
 
+Testing
+-------
+
+Add unit tests for zcash under `./src/gtest`. 
+
+To list all tests, run `./src/zcash-gtest --gtest_list_tests`.
+
+To run a subset of tests, use a regular expression with the flag `--gtest_filter`. Example:
+
+```
+./src/zcash-gtest --gtest_filter=DeprecationTest.*
+```
+
 Zkbot
 -----
 
