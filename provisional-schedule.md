@@ -1,7 +1,7 @@
 This is provisional and may be totally inaccurate.
 
-- 2017-11-20 v1.0.13 release
-- 2018-01-01 v1.0.14 release
+- _2017-11-20 v1.0.13 release_
+- _2018-01-01 v1.0.14 release_
 - 2018-02-12 v1.0.15 release
 - 2018-03-12 v1.0.13 autosenescence
 - 2018-03-26 v1.1.0 release
