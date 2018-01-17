@@ -30,6 +30,10 @@ This means your system does not have enough memory for the building process and 
 
 Check your compiler version and ensure that it support C++11. If you're using a version of gcc below 4.8.x, you will need to upgrade.
 
+#### Error message: gtest failing with undefined reference
+
+If you are developing on different branches of Zcash, there may be an issue with different versions of linked libraries. Try `make clean` and build again.
+
 ## Running Zcashd
 
 #### Trying to start Zcashd for the first time, it fails with `could not load param file at /home/rebroad/.zcash-params/sprout-verifying.key`
