@@ -1,3 +1,6 @@
+Note: this page is only for historical reference. HF0 became Network Upgrade 0, codenamed Overwinter, which is currently in development and planned to activate in June 2018.
+
+
 ===========
  Hardforks
 ===========
