@@ -1,3 +1,5 @@
+Note: this page is stale and has not been updated since September, but work on Sapling is continuing apace!
+
 # Meeting 2017-09-05
 
 **Agenda:**
