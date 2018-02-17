@@ -2,12 +2,12 @@ This is provisional and may be totally inaccurate.
 
 - _2017-11-20 v1.0.13 release_
 - _2018-01-01 v1.0.14 release_
-- 2018-02-12 v1.0.15 release
+- 2018-02-20 v1.0.15 release
 - 2018-03-12 v1.0.13 autosenescence
 - 2018-03-26 v1.1.0 release
 - 2018-04-23 v1.0.14 autosenescence
 - 2018-05-07 v1.1.1 release
-- 2018-06-04 v1.0.15 autosenescence
+- 2018-06-12 v1.0.15 autosenescence
 - 2018-06-18 v2.0.0 release
 - 2018-06-25 NU0 ACTIVATE
 - 2018-07-16 v1.1.0 autosenescence
