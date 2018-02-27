@@ -40,3 +40,4 @@ Developer information lives on the [[ZenCash-development]] page.
 
 .. _`Bitcoin Core`: https://github.com/bitcoin/bitcoin
 .. _`Zerocash protocol`: https://zerocash-project.org
+.. _`Zcash`: https://github.com/zcash/zcash
