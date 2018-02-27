@@ -1,29 +1,26 @@
-Zcash Company operates a package repository for 64-bit Debian-based distributions. If you'd like to try out the binary packages, you can set it up on your system and install Zcash from there.
+The Zen Blockchain Foundation operates a package repository for 64-bit Debian-based distributions. If you'd like to try out the binary packages, you can set it up on your system and install ZenCash from there.
 
 First install the following dependency so you can talk to our repository using HTTPS:
 
-    sudo apt-get install apt-transport-https
+    sudo apt-get install apt-transport-https lsb-release
 
-Next add the Zcash master signing key to apt's trusted keyring:
+Next add the ZenCash master signing key to apt's trusted keyring:
 
-    wget -qO - https://apt.z.cash/zcash.asc | sudo apt-key add -
-
-Fingerprint: F1E2 1403 7E94 E950 BA85 77B2 63C4 A216 9C1B 2FA2
+    gpg --keyserver ha.pool.sks-keyservers.net --recv 219F55740BBF7A1CE368BA45FB7053CE4991B669
+    gpg --export 219F55740BBF7A1CE368BA45FB7053CE4991B669 | sudo apt-key add -
 
 Add the repository to your sources:
 
-    echo "deb [arch=amd64] https://apt.z.cash/ jessie main" | sudo tee /etc/apt/sources.list.d/zcash.list
+    echo 'deb https://zencashofficial.github.io/repo/ '$(lsb_release -cs)' main' | sudo tee --append /etc/apt/sources.list.d/zen.list
 
 Finally, update the cache of sources and install Zcash:
 
-    sudo apt-get update && sudo apt-get install zcash
+    sudo apt-get update && sudo apt-get install zen
 
-Lastly you can run `zcash-fetch-params` to fetch the zero-knowledge parameters, and set up `~/.zcash/zcash.conf` before running Zcash as your local user, as documented in the [User Guide](https://github.com/zcash/zcash/wiki/1.0-User-Guide).
+Lastly you can run `zen-fetch-params` to fetch the zero-knowledge parameters, and set up `~/.zen/zen.conf` before running ZenCash as your local user, as documented in the [User Guide](https://github.com/ZencashOfficial/zen/wiki/1.0-User-Guide).
 
 ### Troubleshooting
-**Note:** Only x86-64 processors are supported.
-
-If you're starting from a new virtual machine, sudo may not come installed. See this issue for instructions to get up and running: https://github.com/zcash/zcash/issues/1844
+**Note:** Only x86-64 and aarch64/arm64 processors are supported.
 
 #### libgomp1 or libstdc++6 version problems
 
@@ -34,7 +31,8 @@ On Ubuntu Trusty, you can install gcc/g++ 4.9 as follows:
     sudo add-apt-repository ppa:ubuntu-toolchain-r/test
     sudo apt-get update
     sudo apt-get install g++-4.9
+    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.9 40
+    sudo update-alternatives --install /usr/bin/cpp cpp /usr/bin/cpp-4.9 40
+    sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.9 40
 
-### Tor
 
-The repository is also accessible via Tor, after installing the `apt-transport-tor` package, at the address zcaptnv5ljsxpnjt.onion. Use the following pattern in your sources.list file: `deb [arch=amd64] tor+http://zcaptnv5ljsxpnjt.onion/ jessie main`
