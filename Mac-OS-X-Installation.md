@@ -1,5 +1,3 @@
-## Mac OS X Installation
-
 First off you need Apple's Xcode (at least version 7, preferably 8.x or later) and the Xcode Command Line Tools:
 
 [Xcode page at iTunes](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
