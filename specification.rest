@@ -3,9 +3,9 @@
 ============
 
 
-ZenCash
+Horizen
 =====
-ZenCash is an implementation of the Zerocash cryptographic protocol operating over a block chain provided by a fork of the Bitcoin source code. Sitting between the two is the ZenCash protocol itself.
+Horizen is an implementation of the Zerocash cryptographic protocol operating over a block chain provided by a fork of the Bitcoin source code. Sitting between the two is the Horizen protocol itself.
 
 
 Zerocash
@@ -13,16 +13,16 @@ Zerocash
 Zerocash is a peer-reviewed cryptographic protocol providing decentralized anonymous e-cash on top of a block chain. The details of this protocol, along with a proof of security, can be found at http://zerocash-project.org/paper.
 
 
-ZenCash Protocol
+Horizen Protocol
 ==============
-ZenCash if a fork of Zcash and the Zcash protocol spec is valid for it as well with one notable exception, ZenCash implements BIP-115 replay protection.
+Horizen if a fork of Zcash and the Zcash protocol spec is valid for it as well with one notable exception, Horizen implements BIP-115 replay protection.
 
 https://github.com/bitcoin/bips/blob/master/bip-0115.mediawiki
 https://github.com/zcash/zips/blob/master/protocol/protocol.pdf
 
 The details of how to integrate the Zerocash cryptographic scheme into a
 Bitcoin consensus protocol are crucial to overall usability, security,
-and performance. ZenCash includes important security fixes and functionality
+and performance. Horizen includes important security fixes and functionality
 enhancements relative to Zerocash, as well as a new proof of work.
 
 
@@ -30,7 +30,7 @@ Bitcoin Developer Reference
 ===========================
 https://bitcoin.org/en/developer-reference
 
-ZenCash is based on Bitcoin, so much of the underlying consensus
+Horizen is based on Bitcoin, so much of the underlying consensus
 protocol is the same.
 
 
