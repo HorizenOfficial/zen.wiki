@@ -1,10 +1,10 @@
-The Zen Blockchain Foundation operates a package repository for 64-bit Debian-based distributions. If you'd like to try out the binary packages, you can set it up on your system and install ZenCash from there.
+The Zen Blockchain Foundation operates a package repository for 64-bit Debian-based distributions. If you'd like to try out the binary packages, you can set it up on your system and install Horizen from there.
 
 First install the following dependency so you can talk to our repository using HTTPS:
 
     sudo apt-get install apt-transport-https lsb-release
 
-Next add the ZenCash master signing key to apt's trusted keyring:
+Next add the Horizen master signing key to apt's trusted keyring:
 
     gpg --keyserver ha.pool.sks-keyservers.net --recv 219F55740BBF7A1CE368BA45FB7053CE4991B669
     gpg --export 219F55740BBF7A1CE368BA45FB7053CE4991B669 | sudo apt-key add -
@@ -17,7 +17,7 @@ Finally, update the cache of sources and install Zcash:
 
     sudo apt-get update && sudo apt-get install zen
 
-Lastly you can run `zen-fetch-params` to fetch the zero-knowledge parameters, and set up `~/.zen/zen.conf` before running ZenCash as your local user, as documented in the [User Guide](https://github.com/ZencashOfficial/zen/wiki/1.0-User-Guide).
+Lastly you can run `zen-fetch-params` to fetch the zero-knowledge parameters, and set up `~/.zen/zen.conf` before running Horizen as your local user, as documented in the [User Guide](https://github.com/ZencashOfficial/zen/wiki/1.0-User-Guide).
 
 ### Troubleshooting
 **Note:** Only x86-64 and aarch64/arm64 processors are supported.
