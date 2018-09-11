@@ -1,10 +1,10 @@
 About
 =====
 
-A wiki for everything related to ZenCash design and implementation.
+A wiki for everything related to Horizen design and implementation.
 
 This repository is a fork of `Zcash`_ which contains protocol
-changes to support the `Zerocash protocol`_. This implements the ZenCash
+changes to support the `Zerocash protocol`_. This implements the Horizen
 cryptocurrency, which maintains a separate ledger from the Bitcoin
 network, for several reasons, the most immediate of which is that the
 consensus protocol is different.
@@ -20,7 +20,7 @@ Getting Involved
 Chat
 ~~~~
 
-ZenCash development is an open collaborative process. If you'd like to
+Horizen development is an open collaborative process. If you'd like to
 contribute, join our `Discord <https://discord.gg/CEbKY9w/>`_
 and check out some of these channels:
 
